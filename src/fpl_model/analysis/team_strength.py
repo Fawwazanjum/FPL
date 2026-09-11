@@ -155,22 +155,23 @@ def compute_team_strength(conn: sqlite3.Connection) -> dict[int, TeamStrengthRes
 
     attack_index_raw = {tid: attack_xg.get(tid, 0.0) for tid in team_ids}
     defense_index_raw = {tid: -defense_xgc.get(tid, 0.0) for tid in team_ids}
-    attack_z = _zscores(attack_index_raw)
-    defense_z = _zscores(defense_index_raw)
+    attack_z_live = _zscores(attack_index_raw)
+    defense_z_live = _zscores(defense_index_raw)
 
-    # Strength-of-schedule: credit/discount each team's raw z-score by the
+    # Strength-of-schedule: credit/discount each team's LIVE z-score by the
     # average PRE-adjustment strength of who they've actually played —
     # attack gets adjusted by opponents' defense_z faced, defense by
-    # opponents' attack_z faced. See SOS_SENSITIVITY docstring.
+    # opponents' attack_z faced. See SOS_SENSITIVITY docstring. This is
+    # inherently a live-data-only concept (there's no "prior" for a schedule
+    # not yet played), so it stays keyed off attack_z_live/defense_z_live,
+    # not the blended result below.
     opponents_faced = _opponents_faced_by_team(conn)
-    attack_sos = _strength_of_schedule_adjustment(team_ids, opponents_faced, defense_z)
-    defense_sos = _strength_of_schedule_adjustment(team_ids, opponents_faced, attack_z)
-    attack_z = {tid: attack_z.get(tid, 0.0) + SOS_SENSITIVITY * attack_sos.get(tid, 0.0) for tid in team_ids}
-    defense_z = {tid: defense_z.get(tid, 0.0) + SOS_SENSITIVITY * defense_sos.get(tid, 0.0) for tid in team_ids}
+    attack_sos = _strength_of_schedule_adjustment(team_ids, opponents_faced, defense_z_live)
+    defense_sos = _strength_of_schedule_adjustment(team_ids, opponents_faced, attack_z_live)
 
     # FPL's own home/away ratings, z-scored the same way as the xG-based
-    # indices above so they're on a comparable scale for xpts.py to blend.
-    # These need no in-season shrinkage — they're not derived from this
+    # indices above so they're on a comparable scale to blend against. These
+    # need no in-season shrinkage themselves — they're not derived from this
     # season's (thin, early) sample, they're FPL's pre-existing rating.
     attack_home_raw = {tid: (venue_strength[tid]["strength_attack_home"] or 0) for tid in team_ids if tid in venue_strength}
     attack_away_raw = {tid: (venue_strength[tid]["strength_attack_away"] or 0) for tid in team_ids if tid in venue_strength}
@@ -181,6 +182,21 @@ def compute_team_strength(conn: sqlite3.Connection) -> dict[int, TeamStrengthRes
     defense_home_z = _zscores(defense_home_raw)
     defense_away_z = _zscores(defense_away_raw)
 
+    # BUG FIX (caught by a user's "the model feels reactionary to single-game
+    # swings" complaint — see memory: fpl-model-project): attack_index and
+    # defense_index previously shrank the live z-score toward a flat neutral
+    # ZERO as games_played grew from 0, i.e. every team looked identically
+    # average until enough live games accumulated, regardless of actually
+    # known quality — Man City rated the same as a newly-promoted side after
+    # 1-2 games. Individual PLAYER stats already blend a real multi-season
+    # prior (see xpts.py/rate_blend.py); team-level context had none at all.
+    # Now shrinks toward FPL's own preseason attack/defense rating (averaged
+    # across home/away) instead of toward nothing — early-season ratings
+    # stay damped (appropriately cautious about a thin sample) but are
+    # anchored to real known team quality instead of a blank slate.
+    attack_prior_z = {tid: (attack_home_z.get(tid, 0.0) + attack_away_z.get(tid, 0.0)) / 2 for tid in team_ids}
+    defense_prior_z = {tid: (defense_home_z.get(tid, 0.0) + defense_away_z.get(tid, 0.0)) / 2 for tid in team_ids}
+
     results: dict[int, TeamStrengthResult] = {}
     for tid in team_ids:
         gf = goals_for.get(tid, 0)
@@ -189,6 +205,10 @@ def compute_team_strength(conn: sqlite3.Connection) -> dict[int, TeamStrengthRes
         xgc = defense_xgc.get(tid, 0.0)
         n = games_played.get(tid, 0)
         shrink = n / (n + TEAM_STRENGTH_SHRINKAGE_GAMES)
+        live_attack = attack_z_live.get(tid, 0.0) + SOS_SENSITIVITY * attack_sos.get(tid, 0.0)
+        live_defense = defense_z_live.get(tid, 0.0) + SOS_SENSITIVITY * defense_sos.get(tid, 0.0)
+        blended_attack = shrink * live_attack + (1 - shrink) * attack_prior_z.get(tid, 0.0)
+        blended_defense = shrink * live_defense + (1 - shrink) * defense_prior_z.get(tid, 0.0)
         results[tid] = TeamStrengthResult(
             team_id=tid,
             games_played=n,
@@ -198,8 +218,8 @@ def compute_team_strength(conn: sqlite3.Connection) -> dict[int, TeamStrengthRes
             defense_xgc=xgc,
             attack_overperformance=gf - xg,
             defense_overperformance=xgc - ga,
-            attack_index=attack_z.get(tid, 0.0) * shrink,
-            defense_index=defense_z.get(tid, 0.0) * shrink,
+            attack_index=blended_attack,
+            defense_index=blended_defense,
             attack_index_home=attack_home_z.get(tid, 0.0),
             attack_index_away=attack_away_z.get(tid, 0.0),
             defense_index_home=defense_home_z.get(tid, 0.0),

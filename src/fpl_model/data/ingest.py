@@ -89,6 +89,28 @@ def run_full_refresh(
             report.data_quality_flags.append(f"Could not fetch picks for GW{gw}: {exc}")
             log.warning("Could not fetch picks for GW%s: %s", gw, exc)
 
+        # Free Hit reverts to the real squad right after its gameweek —
+        # squad_state.py needs THAT gameweek's picks locally to compute
+        # current_squad correctly (see memory: fpl-model-project). Fetch it
+        # proactively here rather than requiring a manual backfill every time
+        # Free Hit gets used.
+        freehit_events = {
+            r["event"] for r in repository.get_chips_used(conn, config.team_id) if r["chip_name"] == "freehit"
+        }
+        if gw in freehit_events:
+            real_squad_gw = gw
+            while real_squad_gw in freehit_events and real_squad_gw > 0:
+                real_squad_gw -= 1
+            if real_squad_gw > 0 and not repository.get_squad_for_gw(conn, config.team_id, real_squad_gw):
+                try:
+                    real_picks = client.get_entry_picks(config.team_id, real_squad_gw)
+                    _ingest_picks(conn, config.team_id, real_squad_gw, real_picks)
+                    log.info("GW%d used Free Hit — also fetched real squad picks for GW%d", gw, real_squad_gw)
+                except FplApiError as exc:
+                    msg = f"GW{gw} used Free Hit but couldn't fetch the underlying GW{real_squad_gw} squad: {exc}"
+                    report.data_quality_flags.append(msg)
+                    log.warning(msg)
+
     try:
         transfers = client.get_entry_transfers(config.team_id)
         _ingest_transfers(conn, config.team_id, transfers)

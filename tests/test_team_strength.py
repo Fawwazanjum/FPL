@@ -2,12 +2,12 @@ from fpl_model.analysis.team_strength import compute_team_strength
 from fpl_model.storage import repository
 
 
-def _team_snapshot(team_id, name):
+def _team_snapshot(team_id, name, attack_home=1000, attack_away=1000, defence_home=1000, defence_away=1000):
     return {
         "team_id": team_id, "gameweek": 1, "name": name, "short_name": name[:3].upper(),
         "strength_overall_home": 1000, "strength_overall_away": 1000,
-        "strength_attack_home": 1000, "strength_attack_away": 1000,
-        "strength_defence_home": 1000, "strength_defence_away": 1000,
+        "strength_attack_home": attack_home, "strength_attack_away": attack_away,
+        "strength_defence_home": defence_home, "strength_defence_away": defence_away,
         "snapshot_date": "2026-08-25T00:00:00",
     }
 
@@ -90,6 +90,28 @@ def test_more_games_played_trusts_the_index_more(conn):
     result = compute_team_strength(conn)
     assert result[1].games_played == 8
     assert abs(result[1].attack_index - 0.5) < 1e-9  # shrink = 8/(8+8) = 0.5
+
+
+def test_zero_games_played_uses_fpl_preseason_rating_not_flat_neutral(conn):
+    # The actual bug a user caught: before this fix, ANY team with no games
+    # played yet rated identically neutral (attack_index ~0) regardless of
+    # being Man-City-tier or newly-promoted-tier — team context was pure
+    # single-season noise dampened toward nothing, not toward known quality.
+    # With 0 games played, shrink=0, so attack_index should now equal the
+    # FPL preseason rating exactly (no live signal exists yet to blend in).
+    repository.upsert_team_snapshots(conn, [
+        _team_snapshot(1, "Elite", attack_home=1400, attack_away=1400),
+        _team_snapshot(2, "Newlypromoted", attack_home=900, attack_away=900),
+    ])
+    # No fixtures, no player_snapshots -> games_played=0 for both.
+
+    result = compute_team_strength(conn)
+
+    assert result[1].games_played == 0
+    assert result[2].games_played == 0
+    assert result[1].attack_index > 0.5  # clearly above neutral
+    assert result[2].attack_index < -0.5  # clearly below neutral
+    assert result[1].attack_index > result[2].attack_index
 
 
 def test_strength_of_schedule_discounts_attack_after_facing_weak_defense(conn):

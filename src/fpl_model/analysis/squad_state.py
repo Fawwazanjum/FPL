@@ -41,10 +41,17 @@ def compute_free_transfers(
         gw = row["gameweek"]
         if gw < 2 or gw >= upcoming_gw:
             continue
-        transfers_made = row["event_transfers"] or 0
         chip = chip_by_gw.get(gw)
-        if chip not in NON_CONSUMING_CHIPS:
-            ft = max(ft - transfers_made, 0)
+        if chip in NON_CONSUMING_CHIPS:
+            # BUG FIX (caught by a user's real FT count diverging from this):
+            # FPL's rule is that a wildcard/free-hit gameweek leaves the free
+            # transfer count "not affected" — frozen, not just spared the
+            # usual subtraction. The previous version skipped the subtract
+            # but still applied the +1 rollover, so a free-hit gameweek
+            # incorrectly manufactured an extra free transfer out of nothing.
+            continue
+        transfers_made = row["event_transfers"] or 0
+        ft = max(ft - transfers_made, 0)
         ft = min(ft + 1, MAX_FREE_TRANSFERS)
     return ft
 
@@ -63,9 +70,28 @@ def compute_squad_state(conn: sqlite3.Connection, config: AppConfig) -> SquadSta
     gw = last_row["gameweek"]
     upcoming_gw = gw + 1
 
-    picks = repository.get_squad_for_gw(conn, team_id, gw)
+    # Free Hit's picks are a one-gameweek-only virtual team — it reverts to
+    # the real squad immediately afterward. Sourcing current_squad from a
+    # freehit gameweek's picks (the naive "last finished gameweek" read)
+    # would hand back a squad that no longer exists (see memory:
+    # fpl-model-project). Every OTHER chip either permanently changes the
+    # squad (wildcard) or doesn't touch composition at all (bench
+    # boost/triple captain), so freehit is the only case needing this walk-
+    # back to the most recent non-freehit gameweek's picks.
+    chips_used_rows_early = repository.get_chips_used(conn, team_id)
+    freehit_events = {r["event"] for r in chips_used_rows_early if r["chip_name"] == "freehit"}
+    picks_gw = gw
+    while picks_gw in freehit_events and picks_gw > 0:
+        picks_gw -= 1
+    if picks_gw != gw:
+        flags.append(
+            f"GW{gw} used Free Hit — squad composition sourced from GW{picks_gw} "
+            "(the real squad Free Hit reverted back to) instead."
+        )
+
+    picks = repository.get_squad_for_gw(conn, team_id, picks_gw)
     if not picks:
-        flags.append(f"No picks found for GW{gw}; squad composition unavailable.")
+        flags.append(f"No picks found for GW{picks_gw}; squad composition unavailable.")
         current_squad, starting_xi, bench = [], [], []
         captain_id = vice_captain_id = None
     else:
@@ -94,7 +120,7 @@ def compute_squad_state(conn: sqlite3.Connection, config: AppConfig) -> SquadSta
             if vice_captain_id == pt.player_out:
                 vice_captain_id = pt.player_in
 
-    chips_used_rows = repository.get_chips_used(conn, team_id)
+    chips_used_rows = chips_used_rows_early
     chips_used = [{"name": r["chip_name"], "event": r["event"]} for r in chips_used_rows]
     used_names = {r["chip_name"] for r in chips_used_rows}
     chips_available = [c for c in ALL_CHIP_NAMES if c not in used_names]
