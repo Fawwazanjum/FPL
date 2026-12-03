@@ -1,0 +1,435 @@
+=== GW2 (report margin to deadline=29min, 28 reports 2026-08-25T16:07:31 -> 2026-08-28T18:00:50) ===
+  --- Mosquera (id=11) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override={'status': 'available', 'chance_of_playing_override': 75, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': "UPDATE (deadline day): predicted Arsenal XI for the Aston Villa match has Mosquera starting in the back four (White, Mosquera, Gabriel, Calafiori), with Konsa 'potentially coming off the bench as he builds up fitness' per Arteta. Konsa threat is real for the weeks ahead but not resolved in Mosquera's favour for THIS gameweek specifically.", 'source': 'https://uk.sports.yahoo.com/news/arsenal-xi-vs-aston-villa-154042216.html'} | news_in_reasoning=True
+  --- Collins (id=84) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+  --- Lewis-Potter (id=86) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+  --- Groß (id=124) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override={'status': 'available', 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': "Brighton's main set-piece taker and a senior leadership figure in a squad stripped of experience this summer. Currently rotation/bench-level minutes only relevant if starting XI changes.", 'note': None, 'source': 'https://readbrighton.com/2026/08/03/pascal-gross-brighton-young-players/'} | news_in_reasoning=True
+  --- James (id=142) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override={'status': 'available', 'chance_of_playing_override': 75, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': "Reece James short of full match sharpness after an extended post-World Cup break and has a long history of recurring hamstring problems. Alonso has stressed he'll manage James' minutes carefully and could ease him in with a bench role in some early fixtures despite being first-choice when fit.", 'source': 'https://www.talkchelsea.net/news/alonso-answer-reece-james-position/'} | news_in_reasoning=True
+  --- Lacroix (id=200) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+  --- O'Shea (id=304) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+  --- Jacquet (id=362) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override={'status': 'available', 'chance_of_playing_override': None, 'role_note': 'New 60m signing from Rennes (completed summer 2026), positioned as immediate first-choice CB partner for Van Dijk, effectively replacing Konate. Expect regular starts, not a squad-depth piece.', 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': 'https://www.thisisanfield.com/2026/07/jeremy-jacquet-andoni-iraola-liverpool-transfer-signing/'} | news_in_reasoning=True
+  --- Mac Allister (id=372) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override={'status': 'doubtful', 'chance_of_playing_override': 25, 'role_note': "UPDATE (deadline day): predicted Liverpool XI for Nottingham Forest again has Gravenberch + Szoboszlai as the double pivot with Mac Allister missing out — second straight matchday he's been left out of the projected XI (came on as a sub vs Newcastle in GW1). Not an exile (Iraola has publicly backed him amid Real Madrid talk, best position is a deep six not advanced 8/10), but two consecutive predicted omissions is stronger evidence than the earlier 40% estimate reflected.", 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': 'https://the4thofficial.net/2026/08/will-iraola-make-any-changes-4-2-3-1-liverpool-predicted-lineup-vs-nottingham-forest/'} | news_in_reasoning=True
+  --- Guéhi (id=388) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+  --- Haaland (id=411) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+      CURRENT news_overrides.yaml entry:
+          411:  # Haaland (Man City)
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 90
+                gameweek: 10
+                goals: 1
+  --- B.Fernandes (id=426) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override={'status': 'available', 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': 'Confirmed on all Man Utd set-piece duties this season: corners, direct free kicks and penalties. Nailed-on captaincy-tier set-piece equity.', 'note': None, 'source': 'https://www.rotowire.com/soccer/article/fpl-gameweek-2-rankings-best-players-captain-picks-gw2-129843'} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          426:  # B.Fernandes (Man Utd)
+            note: "No availability concern (played 89 mins for Portugal vs Denmark, 1 Oct, 2 assists, Man of the Match — verified against Squawka/Sofascore/ESPN boxscore, all agree). Context for the ongoing form discussion only: Jorge Jesus (Portugal manager) revealed Fernandes has been managing a hip issue since Man Utd's Champions League win over Sabah (10 Sep), continuing to play through it at club level all season. Missed Portugal's Norway game as precaution, played and starred vs Denmark after. Not logged as a status override since he's not actually being withheld anywhere."
+            source: "Rotowire/BritBrief/utdreport, week of 1-3 Oct 2026"
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 90
+  --- Pedro Porro (id=499) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override={'status': 'available', 'chance_of_playing_override': 85, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': "Managed out of the GW1 opener while building fitness after a late return from Spain's World Cup-winning campaign, then given second-half minutes in the EFL Cup. Reporting points to him starting at right-back again this weekend — trending back to nailed-on rather than a doubt.", 'source': 'https://roundtable.io/sports/soccer/premier-league/tottenham/news/micky-van-de-ven-and-pedro-porro-return'} | news_in_reasoning=True
+=== GW4 (report margin to deadline=219min, 11 reports 2026-09-10T22:04:55 -> 2026-09-12T09:51:26) ===
+  --- Konsa (id=31) ---
+      earliest: override={'status': 'available', 'chance_of_playing_override': 25, 'role_note': "UPDATE (deadline day): predicted Arsenal XI for Aston Villa has Mosquera starting ahead of him, Konsa likely an impact sub as he builds fitness. Still the medium-term threat to Mosquera's spot, just not resolved this gameweek.", 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': 'https://uk.sports.yahoo.com/news/arsenal-xi-vs-aston-villa-154042216.html'} | news_in_reasoning=True
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          31:  # Konsa
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 90
+                gameweek: 4
+                goals: 0
+  --- Rogers (id=40) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          40:  # Rogers (Chelsea)
+            midweek_appearances:
+              - competition: "Carabao Cup"
+                minutes: 45
+                gameweek: 4
+                goals: 0
+  --- Ampadu (id=338) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+  --- B.Fernandes (id=426) ---
+      earliest: override={'status': 'available', 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': 'Confirmed on all Man Utd set-piece duties this season: corners, direct free kicks and penalties. Nailed-on captaincy-tier set-piece equity.', 'note': None, 'source': 'https://www.rotowire.com/soccer/article/fpl-gameweek-2-rankings-best-players-captain-picks-gw2-129843'} | news_in_reasoning=True
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          426:  # B.Fernandes (Man Utd)
+            note: "No availability concern (played 89 mins for Portugal vs Denmark, 1 Oct, 2 assists, Man of the Match — verified against Squawka/Sofascore/ESPN boxscore, all agree). Context for the ongoing form discussion only: Jorge Jesus (Portugal manager) revealed Fernandes has been managing a hip issue since Man Utd's Champions League win over Sabah (10 Sep), continuing to play through it at club level all season. Missed Portugal's Norway game as precaution, played and starred vs Denmark after. Not logged as a status override since he's not actually being withheld anywhere."
+            source: "Rotowire/BritBrief/utdreport, week of 1-3 Oct 2026"
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 90
+=== GW5 (report margin to deadline=1896min, 8 reports 2026-09-15T09:53:42 -> 2026-09-17T10:54:20) ===
+  --- Konsa (id=31) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          31:  # Konsa
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 90
+                gameweek: 4
+                goals: 0
+  --- De Cuyper (id=115) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          115:  # De Cuyper (Brighton)
+            midweek_appearances:
+              - competition: "Carabao Cup"
+                minutes: 30
+                gameweek: 5
+                goals: 1
+  --- João Pedro (id=165) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override={'status': 'out', 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': "Picked up a knee injury during GW4 vs Hull (fell awkwardly after an aerial challenge, played on and scored, pain persisted, had a scan) — withdrew from the Brazil squad over it (clubs don't do that for something trivial) and multiple reports say he'll miss the Brentford trip (GW5). FPL's own site still shows 75% rather than ruling him out outright, but the specific club reporting is more confident he's out than that percentage implies. No confirmed return date — the read is that his fitness for the game after the international break (Bournemouth, 10 Oct) is still uncertain too, not a lock.", 'source': 'multiple (Sports Mole, Fantasy Football Scout, theprideoflondon) week of 15-17 Sep 2026'} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          165:  # João Pedro (Chelsea) — thigh injury, still out as of GW12 (30 Nov check)
+            status: out
+            note: "CHECKED 30 Nov: live FPL status has drifted back to 'a' with blank news (classic stale-flag pattern per the CLAUDE.md João Pedro precedent), but this is NOT a case of the override being wrong — live player_gw_history confirms 0 minutes in every gameweek from GW8 through GW12 inclusive (5 straight blanks), so 'out' still matches reality; it's the FPL flag that's stale, not this override. Original 28 Oct estimate ('a few weeks', some reporting pointed to a possible Leeds game return on 21 Nov) has already been exceeded — a fresh WebSearch on 30 Nov found no dated update past 28 Oct confirming a new timeline, so the exact return is unconfirmed, not just delayed. Not currently owned — re-verify with a fresh search (not just the live status flag) before treating him as a transfer target whenever he resurfaces, since his status flag alone will not be a reliable signal given this pattern."
+            source: "Yahoo Sports (Alonso presser) 28 Oct 2026; live player_gw_history GW8-12; WebSearch 30 Nov 2026 found no fresher dated news"
+  --- Calvert-Lewin (id=346) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+  --- Haaland (id=411) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+      CURRENT news_overrides.yaml entry:
+          411:  # Haaland (Man City)
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 90
+                gameweek: 10
+                goals: 1
+  --- B.Fernandes (id=426) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          426:  # B.Fernandes (Man Utd)
+            note: "No availability concern (played 89 mins for Portugal vs Denmark, 1 Oct, 2 assists, Man of the Match — verified against Squawka/Sofascore/ESPN boxscore, all agree). Context for the ongoing form discussion only: Jorge Jesus (Portugal manager) revealed Fernandes has been managing a hip issue since Man Utd's Champions League win over Sabah (10 Sep), continuing to play through it at club level all season. Missed Portugal's Norway game as precaution, played and starred vs Denmark after. Not logged as a status override since he's not actually being withheld anywhere."
+            source: "Rotowire/BritBrief/utdreport, week of 1-3 Oct 2026"
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 90
+  --- Mbeumo (id=427) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+      CURRENT news_overrides.yaml entry:
+          427:  # Mbeumo (Man Utd)
+            note: "MANAGERIAL CHANGE 12 Nov 2026: Man Utd sacked Michael Carrick and confirmed Mauricio Pochettino as his replacement (announced 13 Nov, officially started 18 Nov). Pochettino's first match in charge is United's GW11 fixture — away at Liverpool, 22 Nov — which is Mbeumo's own GW11 game. No data exists yet on how Pochettino will use the squad or whether Mbeumo's role/position changes under him, so treat the model's GW11 (and near-term) projection for Mbeumo as carrying more uncertainty than the number alone shows — a brand-new manager's first game is exactly the kind of thing this model structurally can't price in yet. Re-assess once 1-2 games of actual data exist under the new manager."
+            source: "Sky Sports/ITV/Al Jazeera/BeIN (Carrick sacking + Pochettino appointment), 12-13 Nov 2026"
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 85
+  --- Elanga (id=454) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+=== GW6 (report margin to deadline=1263min, 7 reports 2026-10-05T21:03:46 -> 2026-10-09T13:57:19) ===
+  --- Konsa (id=31) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          31:  # Konsa
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 90
+                gameweek: 4
+                goals: 0
+  --- João Pedro (id=165) ---
+      earliest: override={'status': 'out', 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': "Picked up a knee injury during GW4 vs Hull (fell awkwardly after an aerial challenge, played on and scored, pain persisted, had a scan) — withdrew from the Brazil squad over it (clubs don't do that for something trivial) and multiple reports say he'll miss the Brentford trip (GW5). FPL's own site still shows 75% rather than ruling him out outright, but the specific club reporting is more confident he's out than that percentage implies. No confirmed return date — the read is that his fitness for the game after the international break (Bournemouth, 10 Oct) is still uncertain too, not a lock.", 'source': 'multiple (Sports Mole, Fantasy Football Scout, theprideoflondon) week of 15-17 Sep 2026'} | news_in_reasoning=True
+      selected: override={'status': 'out', 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': "UPDATED 7 Oct: fuller reporting now describes this as sprained knee ligaments picked up in the GW4 2-2 draw with Hull (fell awkwardly, played on, scored, pain persisted). Saw a specialist during the international break to speed recovery. Return date still not confirmed — reports frame Chelsea's 10 Oct Bournemouth game (GW6) as 'likely too soon' but expect him back 'sooner rather than later' after that. FPL's site still shows 75%; club reporting is more confident he's out for GW6 specifically than that percentage implies. Original scan/injury context from week of 15-17 Sep below for history.", 'source': 'multiple (Rotowire, SI, Roundtable, Livescore) week of 5-7 Oct 2026, building on original Sports Mole/FFS/theprideoflondon reporting mid-Sep'} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          165:  # João Pedro (Chelsea) — thigh injury, still out as of GW12 (30 Nov check)
+            status: out
+            note: "CHECKED 30 Nov: live FPL status has drifted back to 'a' with blank news (classic stale-flag pattern per the CLAUDE.md João Pedro precedent), but this is NOT a case of the override being wrong — live player_gw_history confirms 0 minutes in every gameweek from GW8 through GW12 inclusive (5 straight blanks), so 'out' still matches reality; it's the FPL flag that's stale, not this override. Original 28 Oct estimate ('a few weeks', some reporting pointed to a possible Leeds game return on 21 Nov) has already been exceeded — a fresh WebSearch on 30 Nov found no dated update past 28 Oct confirming a new timeline, so the exact return is unconfirmed, not just delayed. Not currently owned — re-verify with a fresh search (not just the live status flag) before treating him as a transfer target whenever he resurfaces, since his status flag alone will not be a reliable signal given this pattern."
+            source: "Yahoo Sports (Alonso presser) 28 Oct 2026; live player_gw_history GW8-12; WebSearch 30 Nov 2026 found no fresher dated news"
+  --- King (id=268) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+      CURRENT news_overrides.yaml entry:
+          268:  # King (Fulham)
+            midweek_appearances:
+              - competition: "Carabao Cup"
+                minutes: 32
+                gameweek: 9
+                goals: 0
+  --- Davis (id=305) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+  --- Ampadu (id=338) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+  --- Mbeumo (id=427) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+      CURRENT news_overrides.yaml entry:
+          427:  # Mbeumo (Man Utd)
+            note: "MANAGERIAL CHANGE 12 Nov 2026: Man Utd sacked Michael Carrick and confirmed Mauricio Pochettino as his replacement (announced 13 Nov, officially started 18 Nov). Pochettino's first match in charge is United's GW11 fixture — away at Liverpool, 22 Nov — which is Mbeumo's own GW11 game. No data exists yet on how Pochettino will use the squad or whether Mbeumo's role/position changes under him, so treat the model's GW11 (and near-term) projection for Mbeumo as carrying more uncertainty than the number alone shows — a brand-new manager's first game is exactly the kind of thing this model structurally can't price in yet. Re-assess once 1-2 games of actual data exist under the new manager."
+            source: "Sky Sports/ITV/Al Jazeera/BeIN (Carrick sacking + Pochettino appointment), 12-13 Nov 2026"
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 85
+  --- Elanga (id=454) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+  --- Isidor (id=553) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+=== GW7 (report margin to deadline=4150min, 2 reports 2026-10-14T13:44:57 -> 2026-10-14T13:49:30) ===
+  --- Konsa (id=31) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=False
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=False
+      CURRENT news_overrides.yaml entry:
+          31:  # Konsa
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 90
+                gameweek: 4
+                goals: 0
+  --- Rogers (id=40) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=False
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=False
+      CURRENT news_overrides.yaml entry:
+          40:  # Rogers (Chelsea)
+            midweek_appearances:
+              - competition: "Carabao Cup"
+                minutes: 45
+                gameweek: 4
+                goals: 0
+  --- Groß (id=124) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+  --- Tarkowski (id=229) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+  --- Mykolenko (id=233) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          233:  # Mykolenko (Everton)
+            midweek_appearances:
+              - competition: "Carabao Cup"
+                minutes: 75
+                gameweek: 5
+                goals: 0
+  --- King (id=268) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+      CURRENT news_overrides.yaml entry:
+          268:  # King (Fulham)
+            midweek_appearances:
+              - competition: "Carabao Cup"
+                minutes: 32
+                gameweek: 9
+                goals: 0
+  --- Davis (id=305) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+  --- Ampadu (id=338) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+  --- Cherki (id=399) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+      CURRENT news_overrides.yaml entry:
+          399:  # Cherki (Man City)
+            midweek_appearances:
+              - competition: "Carabao Cup"
+                minutes: 90
+                gameweek: 9
+                goals: 0
+  --- B.Fernandes (id=426) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': "No availability concern (played 89 mins for Portugal vs Denmark, 1 Oct, 2 assists, Man of the Match — verified against Squawka/Sofascore/ESPN boxscore, all agree). Context for the ongoing form discussion only: Jorge Jesus (Portugal manager) revealed Fernandes has been managing a hip issue since Man Utd's Champions League win over Sabah (10 Sep), continuing to play through it at club level all season. Missed Portugal's Norway game as precaution, played and starred vs Denmark after. Not logged as a status override since he's not actually being withheld anywhere.", 'source': 'Rotowire/BritBrief/utdreport, week of 1-3 Oct 2026'} | news_in_reasoning=True
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': "No availability concern (played 89 mins for Portugal vs Denmark, 1 Oct, 2 assists, Man of the Match — verified against Squawka/Sofascore/ESPN boxscore, all agree). Context for the ongoing form discussion only: Jorge Jesus (Portugal manager) revealed Fernandes has been managing a hip issue since Man Utd's Champions League win over Sabah (10 Sep), continuing to play through it at club level all season. Missed Portugal's Norway game as precaution, played and starred vs Denmark after. Not logged as a status override since he's not actually being withheld anywhere.", 'source': 'Rotowire/BritBrief/utdreport, week of 1-3 Oct 2026'} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          426:  # B.Fernandes (Man Utd)
+            note: "No availability concern (played 89 mins for Portugal vs Denmark, 1 Oct, 2 assists, Man of the Match — verified against Squawka/Sofascore/ESPN boxscore, all agree). Context for the ongoing form discussion only: Jorge Jesus (Portugal manager) revealed Fernandes has been managing a hip issue since Man Utd's Champions League win over Sabah (10 Sep), continuing to play through it at club level all season. Missed Portugal's Norway game as precaution, played and starred vs Denmark after. Not logged as a status override since he's not actually being withheld anywhere."
+            source: "Rotowire/BritBrief/utdreport, week of 1-3 Oct 2026"
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 90
+  --- Mbeumo (id=427) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+      CURRENT news_overrides.yaml entry:
+          427:  # Mbeumo (Man Utd)
+            note: "MANAGERIAL CHANGE 12 Nov 2026: Man Utd sacked Michael Carrick and confirmed Mauricio Pochettino as his replacement (announced 13 Nov, officially started 18 Nov). Pochettino's first match in charge is United's GW11 fixture — away at Liverpool, 22 Nov — which is Mbeumo's own GW11 game. No data exists yet on how Pochettino will use the squad or whether Mbeumo's role/position changes under him, so treat the model's GW11 (and near-term) projection for Mbeumo as carrying more uncertainty than the number alone shows — a brand-new manager's first game is exactly the kind of thing this model structurally can't price in yet. Re-assess once 1-2 games of actual data exist under the new manager."
+            source: "Sky Sports/ITV/Al Jazeera/BeIN (Carrick sacking + Pochettino appointment), 12-13 Nov 2026"
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 85
+=== GW8 (report margin to deadline=125min, 4 reports 2026-10-17T19:58:32 -> 2026-10-23T16:25:09) ===
+  --- Tavernier (id=68) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+      CURRENT news_overrides.yaml entry:
+          68:  # Tavernier (Bournemouth)
+            note: "On 4 yellow cards for the season as of GW10 (booked in the GW10 Ipswich game). The Premier League 5-yellow threshold (before GW19) means one more booking triggers a 1-match ban. Flagged 'Sus' on fantasyfootballscout's live GW11 watchlist (20 Nov 2026) — not an actual suspension yet, just worth knowing he's one card away heading into the Nott'm Forest game."
+            source: "live DB yellow_cards tally (player_gw_history, summed GW1-10) + fantasyfootballscout.co.uk GW11 live injury updates, 20 Nov 2026"
+  --- João Pedro (id=165) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': "RESOLVED 14 Oct: the knee/ligament knock (GW4 vs Hull) is over — he actually played 71 mins in GW6 (vs Bournemouth), scored twice, 12 pts. Live FPL status is back to 'a'/100%, so no override needed. CAUGHT THE HARD WAY: the 'out' status override logged here on 7 Oct was still sitting in this file on 14 Oct and caused the model to predict 0.0 for him in GW6 — its single biggest miss of the gameweek after Henderson. The override has no auto-expiry the way midweek_appearances does (see MIDWEEK_RELEVANCE_WINDOW_GAMES in xpts.py) — a manual status override is only as fresh as the next person remembers to clear it. Kept as a note-only entry (no status field) so this history doesn't repeat — check live status/news fields before trusting any old status override left in this file.", 'source': 'live player_gw_history GW6 + bootstrap-static status, 14 Oct 2026'} | news_in_reasoning=False
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': "RESOLVED 14 Oct: the knee/ligament knock (GW4 vs Hull) is over — he actually played 71 mins in GW6 (vs Bournemouth), scored twice, 12 pts. Live FPL status is back to 'a'/100%, so no override needed. CAUGHT THE HARD WAY: the 'out' status override logged here on 7 Oct was still sitting in this file on 14 Oct and caused the model to predict 0.0 for him in GW6 — its single biggest miss of the gameweek after Henderson. The override has no auto-expiry the way midweek_appearances does (see MIDWEEK_RELEVANCE_WINDOW_GAMES in xpts.py) — a manual status override is only as fresh as the next person remembers to clear it. Kept as a note-only entry (no status field) so this history doesn't repeat — check live status/news fields before trusting any old status override left in this file.", 'source': 'live player_gw_history GW6 + bootstrap-static status, 14 Oct 2026'} | news_in_reasoning=False
+      CURRENT news_overrides.yaml entry:
+          165:  # João Pedro (Chelsea) — thigh injury, still out as of GW12 (30 Nov check)
+            status: out
+            note: "CHECKED 30 Nov: live FPL status has drifted back to 'a' with blank news (classic stale-flag pattern per the CLAUDE.md João Pedro precedent), but this is NOT a case of the override being wrong — live player_gw_history confirms 0 minutes in every gameweek from GW8 through GW12 inclusive (5 straight blanks), so 'out' still matches reality; it's the FPL flag that's stale, not this override. Original 28 Oct estimate ('a few weeks', some reporting pointed to a possible Leeds game return on 21 Nov) has already been exceeded — a fresh WebSearch on 30 Nov found no dated update past 28 Oct confirming a new timeline, so the exact return is unconfirmed, not just delayed. Not currently owned — re-verify with a fresh search (not just the live status flag) before treating him as a transfer target whenever he resurfaces, since his status flag alone will not be a reliable signal given this pattern."
+            source: "Yahoo Sports (Alonso presser) 28 Oct 2026; live player_gw_history GW8-12; WebSearch 30 Nov 2026 found no fresher dated news"
+  --- King (id=268) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+      CURRENT news_overrides.yaml entry:
+          268:  # King (Fulham)
+            midweek_appearances:
+              - competition: "Carabao Cup"
+                minutes: 32
+                gameweek: 9
+                goals: 0
+=== GW9 (report margin to deadline=1220min, 4 reports 2026-10-27T11:02:53 -> 2026-10-30T14:40:15) ===
+  --- Ødegaard (id=15) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          15:  # Ødegaard
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 90
+                gameweek: 4
+                goals: 1
+  --- Rogers (id=40) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=False
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          40:  # Rogers (Chelsea)
+            midweek_appearances:
+              - competition: "Carabao Cup"
+                minutes: 45
+                gameweek: 4
+                goals: 0
+  --- Tavernier (id=68) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+      CURRENT news_overrides.yaml entry:
+          68:  # Tavernier (Bournemouth)
+            note: "On 4 yellow cards for the season as of GW10 (booked in the GW10 Ipswich game). The Premier League 5-yellow threshold (before GW19) means one more booking triggers a 1-match ban. Flagged 'Sus' on fantasyfootballscout's live GW11 watchlist (20 Nov 2026) — not an actual suspension yet, just worth knowing he's one card away heading into the Nott'm Forest game."
+            source: "live DB yellow_cards tally (player_gw_history, summed GW1-10) + fantasyfootballscout.co.uk GW11 live injury updates, 20 Nov 2026"
+  --- Van Hecke (id=112) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+  --- João Pedro (id=165) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': "RESOLVED 14 Oct: the knee/ligament knock (GW4 vs Hull) is over — he actually played 71 mins in GW6 (vs Bournemouth), scored twice, 12 pts. Live FPL status is back to 'a'/100%, so no override needed. CAUGHT THE HARD WAY: the 'out' status override logged here on 7 Oct was still sitting in this file on 14 Oct and caused the model to predict 0.0 for him in GW6 — its single biggest miss of the gameweek after Henderson. The override has no auto-expiry the way midweek_appearances does (see MIDWEEK_RELEVANCE_WINDOW_GAMES in xpts.py) — a manual status override is only as fresh as the next person remembers to clear it. Kept as a note-only entry (no status field) so this history doesn't repeat — check live status/news fields before trusting any old status override left in this file.", 'source': 'live player_gw_history GW6 + bootstrap-static status, 14 Oct 2026'} | news_in_reasoning=False
+      selected: override={'status': 'out', 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': "NEW ISSUE 28 Oct, separate from the Sept/Oct knee knock (that one fully resolved, see history below). Missed the Carabao Cup tie at Liverpool (1-1, lost on pens) with a thigh injury — Chelsea manager Xabi Alonso said directly he 'would not be ready for the next games' (plural), a firmer statement than FPL's own 75%-chance flag implies. Treat as out for at least the next PL gameweek, re-check before assuming any return date. --- OLDER HISTORY (resolved, kept for reference): the GW4 knee/ligament knock vs Hull was fully over by GW6 — played 71 mins, scored twice, 12 pts. The 'out' override from that episode was accidentally left active into GW6's prediction and caused a 0.0-vs-12 miss; this entry replaces it rather than repeating that mistake — status will be cleared again once live data confirms he's actually back.", 'source': 'Yahoo Sports (Alonso presser), 28 Oct 2026'} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          165:  # João Pedro (Chelsea) — thigh injury, still out as of GW12 (30 Nov check)
+            status: out
+            note: "CHECKED 30 Nov: live FPL status has drifted back to 'a' with blank news (classic stale-flag pattern per the CLAUDE.md João Pedro precedent), but this is NOT a case of the override being wrong — live player_gw_history confirms 0 minutes in every gameweek from GW8 through GW12 inclusive (5 straight blanks), so 'out' still matches reality; it's the FPL flag that's stale, not this override. Original 28 Oct estimate ('a few weeks', some reporting pointed to a possible Leeds game return on 21 Nov) has already been exceeded — a fresh WebSearch on 30 Nov found no dated update past 28 Oct confirming a new timeline, so the exact return is unconfirmed, not just delayed. Not currently owned — re-verify with a fresh search (not just the live status flag) before treating him as a transfer target whenever he resurfaces, since his status flag alone will not be a reliable signal given this pattern."
+            source: "Yahoo Sports (Alonso presser) 28 Oct 2026; live player_gw_history GW8-12; WebSearch 30 Nov 2026 found no fresher dated news"
+  --- Mykolenko (id=233) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=False
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          233:  # Mykolenko (Everton)
+            midweek_appearances:
+              - competition: "Carabao Cup"
+                minutes: 75
+                gameweek: 5
+                goals: 0
+  --- Isak (id=379) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override=None | news_in_reasoning=False
+      CURRENT news_overrides.yaml entry:
+          379:  # Isak (Liverpool)
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 25
+                gameweek: 10
+                goals: 1
+=== GW10 (report margin to deadline=1210min, 4 reports 2026-11-03T11:23:31 -> 2026-11-05T22:20:10) ===
+  --- Isak (id=379) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          379:  # Isak (Liverpool)
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 25
+                gameweek: 10
+                goals: 1
+  --- Haaland (id=411) ---
+      earliest: override=None | news_in_reasoning=False
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          411:  # Haaland (Man City)
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 90
+                gameweek: 10
+                goals: 1
+=== GW11 (report margin to deadline=904min, 5 reports 2026-11-09T21:00:54 -> 2026-11-20T19:55:40) ===
+  --- Isak (id=379) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          379:  # Isak (Liverpool)
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 25
+                gameweek: 10
+                goals: 1
+  --- Haaland (id=411) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          411:  # Haaland (Man City)
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 90
+                gameweek: 10
+                goals: 1
+=== GW12 (report margin to deadline=86min, 2 reports 2026-11-27T16:58:54 -> 2026-11-27T17:03:49) ===
+  --- Ødegaard (id=15) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': None, 'source': None} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          15:  # Ødegaard
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 90
+                gameweek: 4
+                goals: 1
+  --- Mbeumo (id=427) ---
+      earliest: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': "MANAGERIAL CHANGE 12 Nov 2026: Man Utd sacked Michael Carrick and confirmed Mauricio Pochettino as his replacement (announced 13 Nov, officially started 18 Nov). Pochettino's first match in charge is United's GW11 fixture — away at Liverpool, 22 Nov — which is Mbeumo's own GW11 game. No data exists yet on how Pochettino will use the squad or whether Mbeumo's role/position changes under him, so treat the model's GW11 (and near-term) projection for Mbeumo as carrying more uncertainty than the number alone shows — a brand-new manager's first game is exactly the kind of thing this model structurally can't price in yet. Re-assess once 1-2 games of actual data exist under the new manager.", 'source': 'Sky Sports/ITV/Al Jazeera/BeIN (Carrick sacking + Pochettino appointment), 12-13 Nov 2026'} | news_in_reasoning=True
+      selected: override={'status': None, 'chance_of_playing_override': None, 'role_note': None, 'role_direction': None, 'set_piece_note': None, 'note': "MANAGERIAL CHANGE 12 Nov 2026: Man Utd sacked Michael Carrick and confirmed Mauricio Pochettino as his replacement (announced 13 Nov, officially started 18 Nov). Pochettino's first match in charge is United's GW11 fixture — away at Liverpool, 22 Nov — which is Mbeumo's own GW11 game. No data exists yet on how Pochettino will use the squad or whether Mbeumo's role/position changes under him, so treat the model's GW11 (and near-term) projection for Mbeumo as carrying more uncertainty than the number alone shows — a brand-new manager's first game is exactly the kind of thing this model structurally can't price in yet. Re-assess once 1-2 games of actual data exist under the new manager.", 'source': 'Sky Sports/ITV/Al Jazeera/BeIN (Carrick sacking + Pochettino appointment), 12-13 Nov 2026'} | news_in_reasoning=True
+      CURRENT news_overrides.yaml entry:
+          427:  # Mbeumo (Man Utd)
+            note: "MANAGERIAL CHANGE 12 Nov 2026: Man Utd sacked Michael Carrick and confirmed Mauricio Pochettino as his replacement (announced 13 Nov, officially started 18 Nov). Pochettino's first match in charge is United's GW11 fixture — away at Liverpool, 22 Nov — which is Mbeumo's own GW11 game. No data exists yet on how Pochettino will use the squad or whether Mbeumo's role/position changes under him, so treat the model's GW11 (and near-term) projection for Mbeumo as carrying more uncertainty than the number alone shows — a brand-new manager's first game is exactly the kind of thing this model structurally can't price in yet. Re-assess once 1-2 games of actual data exist under the new manager."
+            source: "Sky Sports/ITV/Al Jazeera/BeIN (Carrick sacking + Pochettino appointment), 12-13 Nov 2026"
+            midweek_appearances:
+              - competition: "Champions League"
+                minutes: 85

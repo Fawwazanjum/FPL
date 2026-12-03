@@ -1,0 +1,210 @@
+{
+  "margins_minutes": {
+    "2": 29.2,
+    "4": 218.6,
+    "5": 1895.7,
+    "6": 1262.7,
+    "7": 4150.5,
+    "8": 124.8,
+    "9": 1219.8,
+    "10": 1209.8,
+    "11": 904.3,
+    "12": 86.2
+  },
+  "primary_events_by_classification": {
+    "a_news": {
+      "n": 0,
+      "points_sum": 0,
+      "events": []
+    },
+    "b_judgement": {
+      "n": 15,
+      "points_sum": 5,
+      "events": [
+        [
+          4,
+          "lineup_xi",
+          -1
+        ],
+        [
+          5,
+          "lineup_xi",
+          -5
+        ],
+        [
+          5,
+          "captain",
+          8
+        ],
+        [
+          5,
+          "transfer_next5",
+          -16
+        ],
+        [
+          6,
+          "lineup_xi",
+          14
+        ],
+        [
+          6,
+          "transfer_next5",
+          -3
+        ],
+        [
+          7,
+          "lineup_xi",
+          11
+        ],
+        [
+          7,
+          "transfer_next5",
+          -6
+        ],
+        [
+          8,
+          "lineup_xi",
+          6
+        ],
+        [
+          8,
+          "transfer_next5",
+          -11
+        ],
+        [
+          9,
+          "lineup_xi",
+          6
+        ],
+        [
+          9,
+          "transfer_next5",
+          -4
+        ],
+        [
+          10,
+          "captain",
+          12
+        ],
+        [
+          11,
+          "captain",
+          -6
+        ],
+        [
+          12,
+          "lineup_xi",
+          0
+        ]
+      ]
+    },
+    "c_unclear": {
+      "n": 1,
+      "points_sum": 12,
+      "events": [
+        [
+          4,
+          "captain",
+          12
+        ]
+      ]
+    }
+  },
+  "primary_by_type_and_classification": {
+    "lineup_xi": {
+      "b_judgement": {
+        "n": 7,
+        "sum": 31
+      }
+    },
+    "captain": {
+      "c_unclear": {
+        "n": 1,
+        "sum": 12
+      },
+      "b_judgement": {
+        "n": 3,
+        "sum": 14
+      }
+    },
+    "transfer_next5": {
+      "b_judgement": {
+        "n": 5,
+        "sum": -40
+      }
+    }
+  },
+  "appendix_gw2": [
+    [
+      2,
+      "transfer_next5",
+      -31,
+      "a_news",
+      "Model wanted an aggressive 4-player hit; actual = one simple swap. Between the earliest (Aug25) and selected (Aug28) reports, THREE of the model's four proposed sales (Jacquet, James, Pedro Porro) gained fresh, dated news arguing AGAINST selling them (Jacquet: 'expect regular starts, not a squad-depth piece'; Pedro Porro: 'trending back to nailed-on'), while the actual target (Mac Allister) gained fresh negative news ('two consecutive predicted omissions is stronger evidence than the earlier 40% estimate'). This is the one event in the whole dataset with direct, dated, multi-player evidence of news appearing between report generation and the actual decision."
+    ]
+  ],
+  "gameweek_level_lineup_xi": {
+    "diffs": [
+      -1,
+      -5,
+      14,
+      11,
+      6,
+      6,
+      0
+    ],
+    "sign_test": {
+      "n_nonzero": 6,
+      "favoring_actual": 4,
+      "favoring_model": 2,
+      "p_value": 0.6875
+    },
+    "bootstrap_ci": {
+      "point_estimate": 4.429,
+      "ci_95_low": -0.143,
+      "ci_95_high": 9.0,
+      "excludes_zero": false,
+      "n": 7
+    },
+    "independence_note": "Each gameweek's lineup-XI diff is computed from that single gameweek's own actual results only - no overlap with any other gameweek's diff. Bootstrap/sign-test both justified."
+  },
+  "gameweek_level_captain": {
+    "diffs": [
+      12,
+      8,
+      12,
+      -6
+    ],
+    "sign_test": {
+      "n_nonzero": 4,
+      "favoring_actual": 3,
+      "favoring_model": 1,
+      "p_value": 0.625
+    },
+    "bootstrap_ci": {
+      "point_estimate": 6.5,
+      "ci_95_low": -1.5,
+      "ci_95_high": 12.0,
+      "excludes_zero": false,
+      "n": 4
+    },
+    "independence_note": "Same as lineup-XI: each gameweek's captaincy diff uses only that single gameweek's result. Justified."
+  },
+  "gameweek_level_transfer_next5": {
+    "diffs": [
+      -16,
+      -3,
+      -6,
+      -11,
+      -4
+    ],
+    "sign_test": {
+      "n_nonzero": 5,
+      "favoring_actual": 0,
+      "favoring_model": 5,
+      "p_value": 0.0625
+    },
+    "bootstrap_ci_DROPPED": "Not computed/not justified - see independence_note.",
+    "independence_note": "The 5 divergent gameweeks' next-5 windows overlap heavily in which real result-gameweeks they sum (GW5->GW6-10, GW6->GW7-11, GW7->GW8-12, GW8->GW9-12, GW9->GW10-12 all share multiple gameweeks). These are not independent draws, so a bootstrap CI across them would overstate precision. Replaced with the plain counts and a sign test only, per instruction."
+  }
+}

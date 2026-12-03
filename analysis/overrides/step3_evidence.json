@@ -1,0 +1,1710 @@
+{
+  "2": {
+    "selected_report": "report_gw1_20260828_180102.json",
+    "margin_minutes_report_to_deadline": 29.2,
+    "real_deadline_utc": "2026-08-28T17:30:00+00:00",
+    "events": [
+      {
+        "type": "lineup_xi",
+        "players": [
+          124,
+          499,
+          11,
+          142
+        ]
+      },
+      {
+        "type": "captain",
+        "players": [
+          411,
+          426
+        ]
+      },
+      {
+        "type": "transfer",
+        "players": [
+          388,
+          200,
+          362,
+          11,
+          142,
+          304,
+          499,
+          84,
+          372,
+          86
+        ]
+      }
+    ],
+    "report_history": {
+      "n_reports_this_gw": 28,
+      "earliest_file": "report_gw1_20260825_160733.json",
+      "earliest_generated_at": "2026-08-25T16:07:31",
+      "selected_file": "report_gw1_20260828_180102.json",
+      "selected_generated_at": "2026-08-28T18:00:50",
+      "players": {
+        "11": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 2 (A), CS prob 60%",
+            "confidence": null,
+            "p_full_involvement": 1.0
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 2 (A, CS prob 32%, attack x1.02); DEFCON 8.3/90 (~33% est. chance of clearing the bar); rotation/fitness risk (minutes-share 38%, n=1 GW); NEWS: 75% chance of playing (UPDATE (deadline day): predicted Arsenal XI for the Aston Villa match has Mosquera starting in the back four (White, Mosquera, Gabriel, Calafiori), with Konsa 'potentially coming off the bench as he builds up fitness' per Arteta. Konsa threat is real for the weeks ahead but not resolved in Mosquera's favour for THIS gameweek specifically.)",
+            "confidence": null,
+            "p_full_involvement": 0.283,
+            "news_override_applied": {
+              "status": "available",
+              "chance_of_playing_override": 75,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": "UPDATE (deadline day): predicted Arsenal XI for the Aston Villa match has Mosquera starting in the back four (White, Mosquera, Gabriel, Calafiori), with Konsa 'potentially coming off the bench as he builds up fitness' per Arteta. Konsa threat is real for the weeks ahead but not resolved in Mosquera's favour for THIS gameweek specifically.",
+              "source": "https://uk.sports.yahoo.com/news/arsenal-xi-vs-aston-villa-154042216.html"
+            }
+          }
+        },
+        "84": {
+          "earliest": {
+            "reasoning": "vs team 13 (A), CS prob 54%",
+            "confidence": null,
+            "p_full_involvement": 1.0
+          },
+          "selected": {
+            "reasoning": "vs team 13 (A, CS prob 32%, attack x1.00); DEFCON 8.7/90 (~37% est. chance of clearing the bar)",
+            "confidence": null,
+            "p_full_involvement": 0.911
+          }
+        },
+        "86": {
+          "earliest": {
+            "reasoning": "vs team 13 (A), CS prob 54%; strong attacking rate (1.61 pts/90)",
+            "confidence": null,
+            "p_full_involvement": 1.0
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 13 (A, CS prob 32%, attack x1.00); strong attacking rate (1.50 pts/90)",
+            "confidence": null,
+            "p_full_involvement": 0.7
+          }
+        },
+        "124": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 6 (A), CS prob 37%; strong attacking rate (1.21 pts/90)",
+            "confidence": null,
+            "p_full_involvement": 1.0
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 6 (A, CS prob 30%, attack x1.01); strong attacking rate (1.09 pts/90); transfer momentum: 79,347 net OUT this GW (informational only — not a scoring input); NEWS (set-piece): Brighton's main set-piece taker and a senior leadership figure in a squad stripped of experience this summer. Currently rotation/bench-level minutes only relevant if starting XI changes.",
+            "confidence": null,
+            "p_full_involvement": 0.598,
+            "news_override_applied": {
+              "status": "available",
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": "Brighton's main set-piece taker and a senior leadership figure in a squad stripped of experience this summer. Currently rotation/bench-level minutes only relevant if starting XI changes.",
+              "note": null,
+              "source": "https://readbrighton.com/2026/08/03/pascal-gross-brighton-young-players/"
+            }
+          }
+        },
+        "142": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 5 (H), CS prob 8%; strong attacking rate (1.31 pts/90)",
+            "confidence": null,
+            "p_full_involvement": 1.0
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 5 (H, CS prob 29%, attack x0.99); rotation/fitness risk (minutes-share 52%, n=1 GW); NEWS: 75% chance of playing (Reece James short of full match sharpness after an extended post-World Cup break and has a long history of recurring hamstring problems. Alonso has stressed he'll manage James' minutes carefully and could ease him in with a bench role in some early fixtures despite being first-choice when fit.)",
+            "confidence": null,
+            "p_full_involvement": 0.388,
+            "news_override_applied": {
+              "status": "available",
+              "chance_of_playing_override": 75,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": "Reece James short of full match sharpness after an extended post-World Cup break and has a long history of recurring hamstring problems. Alonso has stressed he'll manage James' minutes carefully and could ease him in with a bench role in some early fixtures despite being first-choice when fit.",
+              "source": "https://www.talkchelsea.net/news/alonso-answer-reece-james-position/"
+            }
+          }
+        },
+        "200": {
+          "earliest": {},
+          "selected": {
+            "reasoning": "vs team 5 (H, CS prob 29%, attack x0.99); DEFCON 10.7/90 (~63% est. chance of clearing the bar)",
+            "confidence": null,
+            "p_full_involvement": 0.917
+          }
+        },
+        "304": {
+          "earliest": {},
+          "selected": {
+            "reasoning": "vs team 16 (A, CS prob 30%, attack x1.00); DEFCON 11.1/90 (~67% est. chance of clearing the bar)",
+            "confidence": null,
+            "p_full_involvement": 0.909
+          }
+        },
+        "362": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 18 (H), CS prob 40%",
+            "confidence": null,
+            "p_full_involvement": 1.0
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 18 (H, CS prob 31%, attack x1.00); NEWS: New 60m signing from Rennes (completed summer 2026), positioned as immediate first-choice CB partner for Van Dijk, effectively replacing Konate. Expect regular starts, not a squad-depth piece.",
+            "confidence": null,
+            "p_full_involvement": 0.767,
+            "news_override_applied": {
+              "status": "available",
+              "chance_of_playing_override": null,
+              "role_note": "New 60m signing from Rennes (completed summer 2026), positioned as immediate first-choice CB partner for Van Dijk, effectively replacing Konate. Expect regular starts, not a squad-depth piece.",
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": "https://www.thisisanfield.com/2026/07/jeremy-jacquet-andoni-iraola-liverpool-transfer-signing/"
+            }
+          }
+        },
+        "372": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 18 (H), CS prob 40%; rotation/fitness risk (p_involved=15%)",
+            "confidence": null,
+            "p_full_involvement": 0.15
+          },
+          "selected": {
+            "reasoning": "vs team 18 (H, CS prob 31%, attack x1.00); DEFCON 8.8/90 (~18% est. chance of clearing the bar); rotation/fitness risk (minutes-share 71%, n=1 GW); NEWS: UPDATE (deadline day): predicted Liverpool XI for Nottingham Forest again has Gravenberch + Szoboszlai as the double pivot with Mac Allister missing out — second straight matchday he's been left out of the projected XI (came on as a sub vs Newcastle in GW1). Not an exile (Iraola has publicly backed him amid Real Madrid talk, best position is a deep six not advanced 8/10), but two consecutive predicted omissions is stronger evidence than the earlier 40% estimate reflected.; NEWS: 25% chance of playing",
+            "confidence": null,
+            "p_full_involvement": 0.178,
+            "news_override_applied": {
+              "status": "doubtful",
+              "chance_of_playing_override": 25,
+              "role_note": "UPDATE (deadline day): predicted Liverpool XI for Nottingham Forest again has Gravenberch + Szoboszlai as the double pivot with Mac Allister missing out — second straight matchday he's been left out of the projected XI (came on as a sub vs Newcastle in GW1). Not an exile (Iraola has publicly backed him amid Real Madrid talk, best position is a deep six not advanced 8/10), but two consecutive predicted omissions is stronger evidence than the earlier 40% estimate reflected.",
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": "https://the4thofficial.net/2026/08/will-iraola-make-any-changes-4-2-3-1-liverpool-predicted-lineup-vs-nottingham-forest/"
+            }
+          }
+        },
+        "388": {
+          "earliest": {
+            "reasoning": "vs team 8 (A), CS prob 36%; strong attacking rate (1.61 pts/90)",
+            "confidence": null,
+            "p_full_involvement": 1.0
+          },
+          "selected": {
+            "reasoning": "vs team 8 (A, CS prob 30%, attack x1.00); strong attacking rate (1.42 pts/90); DEFCON 7.4/90 (~22% est. chance of clearing the bar); transfer momentum: 138,506 net IN this GW (informational only — not a scoring input)",
+            "confidence": null,
+            "p_full_involvement": 0.895
+          }
+        },
+        "411": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 8 (A), CS prob 36%; strong attacking rate (3.90 pts/90)",
+            "confidence": null,
+            "p_full_involvement": 1.0
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 8 (A, CS prob 30%, attack x1.00); strong attacking rate (3.33 pts/90)",
+            "confidence": null,
+            "p_full_involvement": 0.854
+          }
+        },
+        "426": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 12 (H), CS prob 34%; strong attacking rate (3.15 pts/90)",
+            "confidence": null,
+            "p_full_involvement": 1.0
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 12 (H, CS prob 30%, attack x0.99); strong attacking rate (2.32 pts/90); DEFCON 8.8/90 (~18% est. chance of clearing the bar); transfer momentum: 176,346 net OUT this GW (informational only — not a scoring input); NEWS (set-piece): Confirmed on all Man Utd set-piece duties this season: corners, direct free kicks and penalties. Nailed-on captaincy-tier set-piece equity.",
+            "confidence": null,
+            "p_full_involvement": 0.907,
+            "news_override_applied": {
+              "status": "available",
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": "Confirmed on all Man Utd set-piece duties this season: corners, direct free kicks and penalties. Nailed-on captaincy-tier set-piece equity.",
+              "note": null,
+              "source": "https://www.rotowire.com/soccer/article/fpl-gameweek-2-rankings-best-players-captain-picks-gw2-129843"
+            }
+          }
+        },
+        "499": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 17 (H), CS prob 3%; rotation/fitness risk (p_involved=30%)",
+            "confidence": null,
+            "p_full_involvement": 0.3
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 17 (H, CS prob 28%, attack x1.01); DEFCON 6.9/90 (~16% est. chance of clearing the bar); transfer momentum: 295,136 net OUT this GW (informational only — not a scoring input); NEWS: 85% chance of playing (Managed out of the GW1 opener while building fitness after a late return from Spain's World Cup-winning campaign, then given second-half minutes in the EFL Cup. Reporting points to him starting at right-back again this weekend — trending back to nailed-on rather than a doubt.)",
+            "confidence": null,
+            "p_full_involvement": 0.602,
+            "news_override_applied": {
+              "status": "available",
+              "chance_of_playing_override": 85,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": "Managed out of the GW1 opener while building fitness after a late return from Spain's World Cup-winning campaign, then given second-half minutes in the EFL Cup. Reporting points to him starting at right-back again this weekend — trending back to nailed-on rather than a doubt.",
+              "source": "https://roundtable.io/sports/soccer/premier-league/tottenham/news/micky-van-de-ven-and-pedro-porro-return"
+            }
+          }
+        }
+      }
+    },
+    "current_news_overrides_yaml_text": {
+      "11": null,
+      "84": null,
+      "86": null,
+      "124": null,
+      "142": null,
+      "200": null,
+      "304": null,
+      "362": null,
+      "372": null,
+      "388": null,
+      "411": "  411:  # Haaland (Man City)\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 10\n        goals: 1\n        assists: 0\n        note: \"RB Leipzig 2-3 Man City (4 Nov) — started, full 90, scored (78', teed up by Anderson's cross). No fitness/rotation concern at all — fully trusted and still scoring in both competitions.\"\n        source: \"ESPN matchstats, gameId 401915306, 4 Nov 2026\"",
+      "426": "  426:  # B.Fernandes (Man Utd)\n    note: \"No availability concern (played 89 mins for Portugal vs Denmark, 1 Oct, 2 assists, Man of the Match — verified against Squawka/Sofascore/ESPN boxscore, all agree). Context for the ongoing form discussion only: Jorge Jesus (Portugal manager) revealed Fernandes has been managing a hip issue since Man Utd's Champions League win over Sabah (10 Sep), continuing to play through it at club level all season. Missed Portugal's Norway game as precaution, played and starred vs Denmark after. Not logged as a status override since he's not actually being withheld anywhere.\"\n    source: \"Rotowire/BritBrief/utdreport, week of 1-3 Oct 2026\"\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 4\n        goals: 1\n        assists: 1\n        note: \"Man Utd 4-0 Sabah, matchday 1 — scored + assisted Martinez's 4th goal from a quickly-taken free-kick, combined well with Tielemans\"\n        source: \"https://www.espn.com/soccer/report/_/gameId/401915442\"\n      - competition: \"Carabao Cup\"\n        minutes: 20\n        gameweek: 5\n        goals: 0\n        assists: 0\n        note: \"Man Utd 2-3 Brighton, 4th round — came on as a substitute (~20 min per the user's own viewing of the match; exact sub minute not confirmed by any source checked), quiet in the second half as United's poor performance continued. Not the fitness concern the 'rested entirely' misread first suggested — he was fit and used, just brief and unremarkable.\"\n        source: \"user (watched the match)\"",
+      "499": null
+    }
+  },
+  "4": {
+    "selected_report": "report_gw3_20260912_095150.json",
+    "margin_minutes_report_to_deadline": 218.6,
+    "real_deadline_utc": "2026-09-12T12:30:00+00:00",
+    "events": [
+      {
+        "type": "lineup_xi",
+        "players": [
+          338,
+          31
+        ]
+      },
+      {
+        "type": "captain",
+        "players": [
+          426,
+          40
+        ]
+      }
+    ],
+    "report_history": {
+      "n_reports_this_gw": 11,
+      "earliest_file": "report_gw3_20260910_220513.json",
+      "earliest_generated_at": "2026-09-10T22:04:55",
+      "selected_file": "report_gw3_20260912_095150.json",
+      "selected_generated_at": "2026-09-12T09:51:26",
+      "players": {
+        "31": {
+          "earliest": {
+            "reasoning": "vs team 20 (A, CS prob 40%, attack x0.97); rotation/fitness risk (minutes-share 69%, n=3 GW); unpredictable minutes (±40 min game-to-game over 3 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 319,028 net IN this GW (informational only — not a scoring input); NEWS: UPDATE (deadline day): predicted Arsenal XI for Aston Villa has Mosquera starting ahead of him, Konsa likely an impact sub as he builds fitness. Still the medium-term threat to Mosquera's spot, just not resolved this gameweek.; NEWS: 25% chance of playing",
+            "confidence": null,
+            "p_full_involvement": 0.173,
+            "news_override_applied": {
+              "status": "available",
+              "chance_of_playing_override": 25,
+              "role_note": "UPDATE (deadline day): predicted Arsenal XI for Aston Villa has Mosquera starting ahead of him, Konsa likely an impact sub as he builds fitness. Still the medium-term threat to Mosquera's spot, just not resolved this gameweek.",
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": "https://uk.sports.yahoo.com/news/arsenal-xi-vs-aston-villa-154042216.html"
+            }
+          },
+          "selected": {
+            "reasoning": "vs team 20 (A, CS prob 40%, attack x0.97); unpredictable minutes (±40 min game-to-game over 3 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 533,183 net IN this GW (informational only — not a scoring input); MIDWEEK (Champions League): 90 min, no goal involvement — Assured 90 mins at CB alongside Gabriel: 100% pass accuracy (54/54), 4 recoveries, 2 interceptions, 7.5 FotMob rating, helped hold Napoli to 0.22 xG — defensive_contribution left unlogged since full CBIT (tackles/clearances/blocks) breakdown wasn't available, only interceptions/recoveries; involvement +6% — a same-position teammate's reduced availability opens up minutes",
+            "confidence": "low",
+            "p_full_involvement": 0.596,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        },
+        "40": {
+          "earliest": {
+            "reasoning": "vs team 11 (H, CS prob 36%, attack x1.03); strong attacking rate (2.04 pts/90); transfer momentum: 531,255 net IN this GW (informational only — not a scoring input)",
+            "confidence": null,
+            "p_full_involvement": 0.899
+          },
+          "selected": {
+            "reasoning": "vs team 11 (H, CS prob 36%, attack x1.03); strong attacking rate (3.38 pts/90); transfer momentum: 884,773 net IN this GW (informational only — not a scoring input); MIDWEEK (Carabao Cup): 45 min, 0G 3A — Chelsea 6-3 Leeds, 3rd round — came on at half-time (Chelsea trailed 0-2) and had 3 assists in 45 minutes as Chelsea scored 6. Small sample (one sub cameo) and Carabao Cup can carry weaker opposition/rotation context (Leeds started some fringe players) — treat the rate contribution as real but noisy, not a new steady-state.",
+            "confidence": "medium",
+            "p_full_involvement": 0.901,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        },
+        "338": {
+          "earliest": {
+            "reasoning": "vs team 17 (H, CS prob 35%, attack x1.03); DEFCON 11.8/90 (~51% est. chance of clearing the bar)",
+            "confidence": null,
+            "p_full_involvement": 0.945
+          },
+          "selected": {
+            "reasoning": "vs team 17 (H, CS prob 35%, attack x1.03); DEFCON 11.8/90 (~51% est. chance of clearing the bar)",
+            "confidence": "medium",
+            "p_full_involvement": 0.945
+          }
+        },
+        "426": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 15 (H, CS prob 27%, attack x0.98); strong attacking rate (3.26 pts/90); transfer momentum: 314,306 net OUT this GW (informational only — not a scoring input); NEWS (set-piece): Confirmed on all Man Utd set-piece duties this season: corners, direct free kicks and penalties. Nailed-on captaincy-tier set-piece equity.",
+            "confidence": null,
+            "p_full_involvement": 0.933,
+            "news_override_applied": {
+              "status": "available",
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": "Confirmed on all Man Utd set-piece duties this season: corners, direct free kicks and penalties. Nailed-on captaincy-tier set-piece equity.",
+              "note": null,
+              "source": "https://www.rotowire.com/soccer/article/fpl-gameweek-2-rankings-best-players-captain-picks-gw2-129843"
+            }
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 15 (H, CS prob 27%, attack x0.98); strong attacking rate (3.95 pts/90); transfer momentum: 518,750 net OUT this GW (informational only — not a scoring input); MIDWEEK (Champions League): 90 min, 1G 1A — Man Utd 4-0 Sabah, matchday 1 — scored + assisted Martinez's 4th goal from a quickly-taken free-kick, combined well with Tielemans",
+            "confidence": "medium",
+            "p_full_involvement": 0.933,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        }
+      }
+    },
+    "current_news_overrides_yaml_text": {
+      "31": "  31:  # Konsa\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 4\n        goals: 0\n        assists: 0\n        note: \"Assured 90 mins at CB alongside Gabriel: 100% pass accuracy (54/54), 4 recoveries, 2 interceptions, 7.5 FotMob rating, helped hold Napoli to 0.22 xG — defensive_contribution left unlogged since full CBIT (tackles/clearances/blocks) breakdown wasn't available, only interceptions/recoveries\"\n        source: \"https://www.caughtoffside.com/2026/09/10/arsenal-star-displayed-assured-performance-vs-napoli/\"\n      - competition: \"Champions League\"\n        minutes: 62\n        gameweek: 10\n        goals: 0\n        assists: 0\n        note: \"Slavia Prague 1-2 Arsenal (4 Nov) — started at CB alongside Gabriel, subbed off 62' for Mosquera. No goal involvement logged. Played through it despite the live knee-knock override already on this player (75% chance of playing) — worth re-checking his actual current fitness status before the GW10 deadline rather than assuming the 62-minute cap means he's fine or assuming the override is still accurate.\"\n        source: \"ESPN matchstats, gameId 401915381, 4 Nov 2026\"",
+      "40": "  40:  # Rogers (Chelsea)\n    midweek_appearances:\n      - competition: \"Carabao Cup\"\n        minutes: 45\n        gameweek: 4\n        goals: 0\n        assists: 3\n        note: \"Chelsea 6-3 Leeds, 3rd round — came on at half-time (Chelsea trailed 0-2) and had 3 assists in 45 minutes as Chelsea scored 6. Small sample (one sub cameo) and Carabao Cup can carry weaker opposition/rotation context (Leeds started some fringe players) — treat the rate contribution as real but noisy, not a new steady-state.\"\n        source: \"https://readchelsea.com/2026/09/09/morgan-rogers-three-assists-chelsea-leeds/\"\n      - competition: \"Carabao Cup\"\n        minutes: 90\n        gameweek: 9\n        goals: 0\n        assists: 0\n        note: \"Liverpool 1-1 Chelsea (Anfield, 4th round, 28 Oct) — started, went to penalties (Liverpool won 6-5), no goal involvement in normal play recorded in sources checked.\"\n        source: \"Yahoo Sports confirmed lineups, 28 Oct 2026\"",
+      "338": null,
+      "426": "  426:  # B.Fernandes (Man Utd)\n    note: \"No availability concern (played 89 mins for Portugal vs Denmark, 1 Oct, 2 assists, Man of the Match — verified against Squawka/Sofascore/ESPN boxscore, all agree). Context for the ongoing form discussion only: Jorge Jesus (Portugal manager) revealed Fernandes has been managing a hip issue since Man Utd's Champions League win over Sabah (10 Sep), continuing to play through it at club level all season. Missed Portugal's Norway game as precaution, played and starred vs Denmark after. Not logged as a status override since he's not actually being withheld anywhere.\"\n    source: \"Rotowire/BritBrief/utdreport, week of 1-3 Oct 2026\"\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 4\n        goals: 1\n        assists: 1\n        note: \"Man Utd 4-0 Sabah, matchday 1 — scored + assisted Martinez's 4th goal from a quickly-taken free-kick, combined well with Tielemans\"\n        source: \"https://www.espn.com/soccer/report/_/gameId/401915442\"\n      - competition: \"Carabao Cup\"\n        minutes: 20\n        gameweek: 5\n        goals: 0\n        assists: 0\n        note: \"Man Utd 2-3 Brighton, 4th round — came on as a substitute (~20 min per the user's own viewing of the match; exact sub minute not confirmed by any source checked), quiet in the second half as United's poor performance continued. Not the fitness concern the 'rested entirely' misread first suggested — he was fit and used, just brief and unremarkable.\"\n        source: \"user (watched the match)\""
+    }
+  },
+  "5": {
+    "selected_report": "report_gw4_20260917_105444.json",
+    "margin_minutes_report_to_deadline": 1895.7,
+    "real_deadline_utc": "2026-09-18T17:30:00+00:00",
+    "events": [
+      {
+        "type": "lineup_xi",
+        "players": [
+          115,
+          31
+        ]
+      },
+      {
+        "type": "captain",
+        "players": [
+          426,
+          411
+        ]
+      },
+      {
+        "type": "transfer",
+        "players": [
+          346,
+          427,
+          165,
+          454
+        ]
+      }
+    ],
+    "report_history": {
+      "n_reports_this_gw": 8,
+      "earliest_file": "report_gw4_20260915_095401.json",
+      "earliest_generated_at": "2026-09-15T09:53:42",
+      "selected_file": "report_gw4_20260917_105444.json",
+      "selected_generated_at": "2026-09-17T10:54:20",
+      "players": {
+        "31": {
+          "earliest": {
+            "reasoning": "vs team 5 (A, CS prob 30%, attack x1.05); DEFCON 6.9/90 (~16% est. chance of clearing the bar); unpredictable minutes (±42 min game-to-game over 4 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 136,027 net IN this GW (informational only — not a scoring input); MIDWEEK (Champions League): 90 min, no goal involvement — Assured 90 mins at CB alongside Gabriel: 100% pass accuracy (54/54), 4 recoveries, 2 interceptions, 7.5 FotMob rating, helped hold Napoli to 0.22 xG — defensive_contribution left unlogged since full CBIT (tackles/clearances/blocks) breakdown wasn't available, only interceptions/recoveries",
+            "confidence": "low",
+            "p_full_involvement": 0.745,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 5 (A, CS prob 30%, attack x1.05); DEFCON 6.9/90 (~16% est. chance of clearing the bar); unpredictable minutes (±42 min game-to-game over 4 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 182,511 net IN this GW (informational only — not a scoring input); MIDWEEK (Champions League): 90 min, no goal involvement — Assured 90 mins at CB alongside Gabriel: 100% pass accuracy (54/54), 4 recoveries, 2 interceptions, 7.5 FotMob rating, helped hold Napoli to 0.22 xG — defensive_contribution left unlogged since full CBIT (tackles/clearances/blocks) breakdown wasn't available, only interceptions/recoveries; involvement +8% — a same-position teammate's reduced availability opens up minutes",
+            "confidence": "low",
+            "p_full_involvement": 0.782,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        },
+        "115": {
+          "earliest": {
+            "reasoning": "vs team 1 (H, CS prob 25%, attack x0.95); strong attacking rate (2.13 pts/90); transfer momentum: 150,630 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.82
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 1 (H, CS prob 25%, attack x0.95); strong attacking rate (3.09 pts/90); transfer momentum: 219,492 net IN this GW (informational only — not a scoring input); MIDWEEK (Carabao Cup): 30 min, 1G 0A — Man Utd 2-3 Brighton, 4th round — came off the bench (exact sub minute NOT confirmed by any source checked; ~30 min is an estimate from 'introduced before the 65th-minute equaliser', scored 69') and struck the winner in a 2-0-down comeback. Treat the rate contribution as approximate given the minutes uncertainty.",
+            "confidence": "high",
+            "p_full_involvement": 0.82,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        },
+        "165": {
+          "earliest": {
+            "reasoning": "vs team 4 (A, CS prob 27%, attack x1.00); strong attacking rate (2.27 pts/90); transfer momentum: 158,763 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.848
+          },
+          "selected": {
+            "owned_status": "d",
+            "owned_news": "Unspecified injury - 75% chance of playing",
+            "reasoning": "vs team 4 (A, CS prob 27%, attack x1.00); strong attacking rate (2.27 pts/90); rotation/fitness risk (minutes-share 85%, n=4 GW); transfer momentum: 121,464 net IN this GW (informational only — not a scoring input); NEWS: ruled OUT (Picked up a knee injury during GW4 vs Hull (fell awkwardly after an aerial challenge, played on and scored, pain persisted, had a scan) — withdrew from the Brazil squad over it (clubs don't do that for something trivial) and multiple reports say he'll miss the Brentford trip (GW5). FPL's own site still shows 75% rather than ruling him out outright, but the specific club reporting is more confident he's out than that percentage implies. No confirmed return date — the read is that his fitness for the game after the international break (Bournemouth, 10 Oct) is still uncertain too, not a lock.)",
+            "confidence": "low",
+            "p_full_involvement": 0.0,
+            "news_override_applied": {
+              "status": "out",
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": "Picked up a knee injury during GW4 vs Hull (fell awkwardly after an aerial challenge, played on and scored, pain persisted, had a scan) — withdrew from the Brazil squad over it (clubs don't do that for something trivial) and multiple reports say he'll miss the Brentford trip (GW5). FPL's own site still shows 75% rather than ruling him out outright, but the specific club reporting is more confident he's out than that percentage implies. No confirmed return date — the read is that his fitness for the game after the international break (Bournemouth, 10 Oct) is still uncertain too, not a lock.",
+              "source": "multiple (Sports Mole, Fantasy Football Scout, theprideoflondon) week of 15-17 Sep 2026"
+            }
+          }
+        },
+        "346": {
+          "earliest": {
+            "reasoning": "vs team 8 (H, CS prob 35%, attack x1.08); strong attacking rate (2.39 pts/90)",
+            "confidence": "high",
+            "p_full_involvement": 0.798
+          },
+          "selected": {
+            "reasoning": "vs team 8 (H, CS prob 35%, attack x1.08); strong attacking rate (2.39 pts/90); transfer momentum: 118,918 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.798
+          }
+        },
+        "411": {
+          "earliest": {
+            "reasoning": "vs team 20 (H, CS prob 36%, attack x1.01); strong attacking rate (3.54 pts/90); transfer momentum: 64,676 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.916
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 20 (H, CS prob 36%, attack x1.01); strong attacking rate (3.54 pts/90); transfer momentum: 99,595 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.916
+          }
+        },
+        "426": {
+          "earliest": {
+            "reasoning": "vs team 10 (A, CS prob 32%, attack x1.10); strong attacking rate (3.78 pts/90); transfer momentum: 96,706 net OUT this GW (informational only — not a scoring input); MIDWEEK (Champions League): 90 min, 1G 1A — Man Utd 4-0 Sabah, matchday 1 — scored + assisted Martinez's 4th goal from a quickly-taken free-kick, combined well with Tielemans",
+            "confidence": "high",
+            "p_full_involvement": 0.947,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 10 (A, CS prob 32%, attack x1.10); strong attacking rate (3.89 pts/90); transfer momentum: 150,133 net OUT this GW (informational only — not a scoring input); MIDWEEK (Champions League): 90 min, 1G 1A — Man Utd 4-0 Sabah, matchday 1 — scored + assisted Martinez's 4th goal from a quickly-taken free-kick, combined well with Tielemans; MIDWEEK (Carabao Cup): 20 min, no goal involvement — Man Utd 2-3 Brighton, 4th round — came on as a substitute (~20 min per the user's own viewing of the match; exact sub minute not confirmed by any source checked), quiet in the second half as United's poor performance continued. Not the fitness concern the 'rested entirely' misread first suggested — he was fit and used, just brief and unremarkable.",
+            "confidence": "high",
+            "p_full_involvement": 0.947,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        },
+        "427": {
+          "earliest": {
+            "reasoning": "vs team 10 (A, CS prob 32%, attack x1.10); strong attacking rate (3.24 pts/90); attacking output down / defensive actions up vs own earlier-season baseline — possible deeper role, check team news; transfer momentum: 66,857 net OUT this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.907
+          },
+          "selected": {
+            "reasoning": "vs team 10 (A, CS prob 32%, attack x1.10); strong attacking rate (3.24 pts/90); attacking output down / defensive actions up vs own earlier-season baseline — possible deeper role, check team news; transfer momentum: 107,080 net OUT this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.907
+          }
+        },
+        "454": {
+          "earliest": {
+            "reasoning": "vs team 11 (H, CS prob 31%, attack x0.97); strong attacking rate (1.17 pts/90); rotation/fitness risk (minutes-share 60%, n=4 GW); unpredictable minutes (±34 min game-to-game over 4 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 121,735 net OUT this GW (informational only — not a scoring input)",
+            "confidence": "low",
+            "p_full_involvement": 0.0
+          },
+          "selected": {
+            "owned_status": "i",
+            "owned_news": "Unspecified injury - Unknown return date",
+            "reasoning": "vs team 11 (H, CS prob 31%, attack x0.97); strong attacking rate (1.17 pts/90); rotation/fitness risk (minutes-share 61%, n=4 GW); unpredictable minutes (±34 min game-to-game over 4 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 292,934 net OUT this GW (informational only — not a scoring input)",
+            "confidence": "low",
+            "p_full_involvement": 0.0
+          }
+        }
+      }
+    },
+    "current_news_overrides_yaml_text": {
+      "31": "  31:  # Konsa\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 4\n        goals: 0\n        assists: 0\n        note: \"Assured 90 mins at CB alongside Gabriel: 100% pass accuracy (54/54), 4 recoveries, 2 interceptions, 7.5 FotMob rating, helped hold Napoli to 0.22 xG — defensive_contribution left unlogged since full CBIT (tackles/clearances/blocks) breakdown wasn't available, only interceptions/recoveries\"\n        source: \"https://www.caughtoffside.com/2026/09/10/arsenal-star-displayed-assured-performance-vs-napoli/\"\n      - competition: \"Champions League\"\n        minutes: 62\n        gameweek: 10\n        goals: 0\n        assists: 0\n        note: \"Slavia Prague 1-2 Arsenal (4 Nov) — started at CB alongside Gabriel, subbed off 62' for Mosquera. No goal involvement logged. Played through it despite the live knee-knock override already on this player (75% chance of playing) — worth re-checking his actual current fitness status before the GW10 deadline rather than assuming the 62-minute cap means he's fine or assuming the override is still accurate.\"\n        source: \"ESPN matchstats, gameId 401915381, 4 Nov 2026\"",
+      "115": "  115:  # De Cuyper (Brighton)\n    midweek_appearances:\n      - competition: \"Carabao Cup\"\n        minutes: 30\n        gameweek: 5\n        goals: 1\n        assists: 0\n        note: \"Man Utd 2-3 Brighton, 4th round — came off the bench (exact sub minute NOT confirmed by any source checked; ~30 min is an estimate from 'introduced before the 65th-minute equaliser', scored 69') and struck the winner in a 2-0-down comeback. Treat the rate contribution as approximate given the minutes uncertainty.\"\n        source: \"https://www.espn.com/soccer/report/_/gameId/401914261\"\n      - competition: \"Carabao Cup\"\n        minutes: 14\n        gameweek: 9\n        goals: 0\n        assists: 0\n        note: \"Man City 2-2 Brighton (4th round, 28 Oct, City won 4-3 on penalties) — came on for Gomez in the 76th minute, scored in the shootout (doesn't count for PL/FPL purposes). Minor cameo only, not a minutes boost.\"\n        source: \"mancity.com club match report, 28 Oct 2026\"",
+      "165": "  165:  # João Pedro (Chelsea) — thigh injury, still out as of GW12 (30 Nov check)\n    status: out\n    note: \"CHECKED 30 Nov: live FPL status has drifted back to 'a' with blank news (classic stale-flag pattern per the CLAUDE.md João Pedro precedent), but this is NOT a case of the override being wrong — live player_gw_history confirms 0 minutes in every gameweek from GW8 through GW12 inclusive (5 straight blanks), so 'out' still matches reality; it's the FPL flag that's stale, not this override. Original 28 Oct estimate ('a few weeks', some reporting pointed to a possible Leeds game return on 21 Nov) has already been exceeded — a fresh WebSearch on 30 Nov found no dated update past 28 Oct confirming a new timeline, so the exact return is unconfirmed, not just delayed. Not currently owned — re-verify with a fresh search (not just the live status flag) before treating him as a transfer target whenever he resurfaces, since his status flag alone will not be a reliable signal given this pattern.\"\n    source: \"Yahoo Sports (Alonso presser) 28 Oct 2026; live player_gw_history GW8-12; WebSearch 30 Nov 2026 found no fresher dated news\"",
+      "346": null,
+      "411": "  411:  # Haaland (Man City)\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 10\n        goals: 1\n        assists: 0\n        note: \"RB Leipzig 2-3 Man City (4 Nov) — started, full 90, scored (78', teed up by Anderson's cross). No fitness/rotation concern at all — fully trusted and still scoring in both competitions.\"\n        source: \"ESPN matchstats, gameId 401915306, 4 Nov 2026\"",
+      "426": "  426:  # B.Fernandes (Man Utd)\n    note: \"No availability concern (played 89 mins for Portugal vs Denmark, 1 Oct, 2 assists, Man of the Match — verified against Squawka/Sofascore/ESPN boxscore, all agree). Context for the ongoing form discussion only: Jorge Jesus (Portugal manager) revealed Fernandes has been managing a hip issue since Man Utd's Champions League win over Sabah (10 Sep), continuing to play through it at club level all season. Missed Portugal's Norway game as precaution, played and starred vs Denmark after. Not logged as a status override since he's not actually being withheld anywhere.\"\n    source: \"Rotowire/BritBrief/utdreport, week of 1-3 Oct 2026\"\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 4\n        goals: 1\n        assists: 1\n        note: \"Man Utd 4-0 Sabah, matchday 1 — scored + assisted Martinez's 4th goal from a quickly-taken free-kick, combined well with Tielemans\"\n        source: \"https://www.espn.com/soccer/report/_/gameId/401915442\"\n      - competition: \"Carabao Cup\"\n        minutes: 20\n        gameweek: 5\n        goals: 0\n        assists: 0\n        note: \"Man Utd 2-3 Brighton, 4th round — came on as a substitute (~20 min per the user's own viewing of the match; exact sub minute not confirmed by any source checked), quiet in the second half as United's poor performance continued. Not the fitness concern the 'rested entirely' misread first suggested — he was fit and used, just brief and unremarkable.\"\n        source: \"user (watched the match)\"",
+      "427": "  427:  # Mbeumo (Man Utd)\n    note: \"MANAGERIAL CHANGE 12 Nov 2026: Man Utd sacked Michael Carrick and confirmed Mauricio Pochettino as his replacement (announced 13 Nov, officially started 18 Nov). Pochettino's first match in charge is United's GW11 fixture — away at Liverpool, 22 Nov — which is Mbeumo's own GW11 game. No data exists yet on how Pochettino will use the squad or whether Mbeumo's role/position changes under him, so treat the model's GW11 (and near-term) projection for Mbeumo as carrying more uncertainty than the number alone shows — a brand-new manager's first game is exactly the kind of thing this model structurally can't price in yet. Re-assess once 1-2 games of actual data exist under the new manager.\"\n    source: \"Sky Sports/ITV/Al Jazeera/BeIN (Carrick sacking + Pochettino appointment), 12-13 Nov 2026\"\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 85\n        gameweek: 8\n        goals: 0\n        assists: 0\n        note: \"Como 4-1 Man Utd (21 Oct) — started, subbed off 85' (Lacey on), no goal involvement. United well beaten (Nico Paz x2, Douvikas, Ramón; Zirkzee grabbed a stoppage-time consolation after Mbeumo was off). Part of a genuinely alarming run for the club (now well beyond the 5-game winless streak flagged a couple of weeks ago) — not Mbeumo's individual numbers being bad specifically, but squad-wide confidence/service looks shaky heading into GW8 vs Bournemouth (H).\"\n        source: \"ESPN/Fotmob/101greatgoals/Yahoo, 21 Oct 2026\"\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 10\n        goals: 0\n        assists: 0\n        note: \"Man Utd 3-2 AS Roma (3 Nov) — started, played the full 90, one shot off target (59', 0.41 xG), no goal/assist. United won, snapping back from the midweek doom-loop context flagged a couple of weeks ago (Bruno scored a penalty, Cunha scored 3). Encouraging context for Mbeumo's upcoming PL fixtures even without a personal return here.\"\n        source: \"ESPN matchstats, gameId 401915308, 3 Nov 2026\"",
+      "454": null
+    }
+  },
+  "6": {
+    "selected_report": "report_gw5_20261009_135734.json",
+    "margin_minutes_report_to_deadline": 1262.7,
+    "real_deadline_utc": "2026-10-10T10:00:00+00:00",
+    "events": [
+      {
+        "type": "lineup_xi",
+        "players": [
+          305,
+          338,
+          31,
+          165
+        ]
+      },
+      {
+        "type": "transfer",
+        "players": [
+          165,
+          454,
+          553,
+          427,
+          268
+        ]
+      }
+    ],
+    "report_history": {
+      "n_reports_this_gw": 7,
+      "earliest_file": "report_gw5_20261005_210405.json",
+      "earliest_generated_at": "2026-10-05T21:03:46",
+      "selected_file": "report_gw5_20261009_135734.json",
+      "selected_generated_at": "2026-10-09T13:57:19",
+      "players": {
+        "31": {
+          "earliest": {
+            "owned_status": "d",
+            "owned_news": "Unspecified injury - 75% chance of playing",
+            "reasoning": "vs team 13 (H, CS prob 40%, attack x0.95); attacking output up vs own earlier-season baseline — possible more advanced role; unpredictable minutes (±42 min game-to-game over 5 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; MIDWEEK (Champions League): 90 min, no goal involvement — Assured 90 mins at CB alongside Gabriel: 100% pass accuracy (54/54), 4 recoveries, 2 interceptions, 7.5 FotMob rating, helped hold Napoli to 0.22 xG — defensive_contribution left unlogged since full CBIT (tackles/clearances/blocks) breakdown wasn't available, only interceptions/recoveries",
+            "confidence": "low",
+            "p_full_involvement": 0.553,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          },
+          "selected": {
+            "owned_status": "d",
+            "owned_news": "Unspecified injury - 75% chance of playing",
+            "reasoning": "vs team 13 (H, CS prob 40%, attack x0.95); attacking output up vs own earlier-season baseline — possible more advanced role; unpredictable minutes (±42 min game-to-game over 5 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; MIDWEEK (Champions League): 90 min, no goal involvement — Assured 90 mins at CB alongside Gabriel: 100% pass accuracy (54/54), 4 recoveries, 2 interceptions, 7.5 FotMob rating, helped hold Napoli to 0.22 xG — defensive_contribution left unlogged since full CBIT (tackles/clearances/blocks) breakdown wasn't available, only interceptions/recoveries",
+            "confidence": "low",
+            "p_full_involvement": 0.553,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        },
+        "165": {
+          "earliest": {
+            "owned_status": "d",
+            "owned_news": "Knee injury - 75% chance of playing",
+            "reasoning": "vs team 3 (H, CS prob 29%, attack x0.97); strong attacking rate (2.27 pts/90); rotation/fitness risk (minutes-share 76%, n=5 GW); unpredictable minutes (±36 min game-to-game over 5 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 347,164 net OUT this GW (informational only — not a scoring input); NEWS: ruled OUT (Picked up a knee injury during GW4 vs Hull (fell awkwardly after an aerial challenge, played on and scored, pain persisted, had a scan) — withdrew from the Brazil squad over it (clubs don't do that for something trivial) and multiple reports say he'll miss the Brentford trip (GW5). FPL's own site still shows 75% rather than ruling him out outright, but the specific club reporting is more confident he's out than that percentage implies. No confirmed return date — the read is that his fitness for the game after the international break (Bournemouth, 10 Oct) is still uncertain too, not a lock.)",
+            "confidence": "low",
+            "p_full_involvement": 0.0,
+            "news_override_applied": {
+              "status": "out",
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": "Picked up a knee injury during GW4 vs Hull (fell awkwardly after an aerial challenge, played on and scored, pain persisted, had a scan) — withdrew from the Brazil squad over it (clubs don't do that for something trivial) and multiple reports say he'll miss the Brentford trip (GW5). FPL's own site still shows 75% rather than ruling him out outright, but the specific club reporting is more confident he's out than that percentage implies. No confirmed return date — the read is that his fitness for the game after the international break (Bournemouth, 10 Oct) is still uncertain too, not a lock.",
+              "source": "multiple (Sports Mole, Fantasy Football Scout, theprideoflondon) week of 15-17 Sep 2026"
+            }
+          },
+          "selected": {
+            "owned_status": "d",
+            "owned_news": "Knee injury - 75% chance of playing",
+            "reasoning": "vs team 3 (H, CS prob 29%, attack x0.97); strong attacking rate (2.27 pts/90); rotation/fitness risk (minutes-share 76%, n=5 GW); unpredictable minutes (±36 min game-to-game over 5 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 441,212 net OUT this GW (informational only — not a scoring input); NEWS: ruled OUT (UPDATED 7 Oct: fuller reporting now describes this as sprained knee ligaments picked up in the GW4 2-2 draw with Hull (fell awkwardly, played on, scored, pain persisted). Saw a specialist during the international break to speed recovery. Return date still not confirmed — reports frame Chelsea's 10 Oct Bournemouth game (GW6) as 'likely too soon' but expect him back 'sooner rather than later' after that. FPL's site still shows 75%; club reporting is more confident he's out for GW6 specifically than that percentage implies. Original scan/injury context from week of 15-17 Sep below for history.)",
+            "confidence": "low",
+            "p_full_involvement": 0.0,
+            "news_override_applied": {
+              "status": "out",
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": "UPDATED 7 Oct: fuller reporting now describes this as sprained knee ligaments picked up in the GW4 2-2 draw with Hull (fell awkwardly, played on, scored, pain persisted). Saw a specialist during the international break to speed recovery. Return date still not confirmed — reports frame Chelsea's 10 Oct Bournemouth game (GW6) as 'likely too soon' but expect him back 'sooner rather than later' after that. FPL's site still shows 75%; club reporting is more confident he's out for GW6 specifically than that percentage implies. Original scan/injury context from week of 15-17 Sep below for history.",
+              "source": "multiple (Rotowire, SI, Roundtable, Livescore) week of 5-7 Oct 2026, building on original Sports Mole/FFS/theprideoflondon reporting mid-Sep"
+            }
+          }
+        },
+        "268": {
+          "earliest": {
+            "reasoning": "vs team 12 (A, CS prob 26%, attack x1.05); strong attacking rate (1.76 pts/90); transfer momentum: 84,722 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.817
+          },
+          "selected": {
+            "reasoning": "vs team 12 (A, CS prob 26%, attack x1.05); strong attacking rate (1.76 pts/90); transfer momentum: 157,898 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.817
+          }
+        },
+        "305": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 10 (H, CS prob 26%, attack x1.05); strong attacking rate (1.61 pts/90); attacking output up vs own earlier-season baseline — possible more advanced role",
+            "confidence": "high",
+            "p_full_involvement": 0.926
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 10 (H, CS prob 26%, attack x1.05); strong attacking rate (1.61 pts/90); attacking output up vs own earlier-season baseline — possible more advanced role",
+            "confidence": "high",
+            "p_full_involvement": 0.926
+          }
+        },
+        "338": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 1 (A, CS prob 33%, attack x0.87); DEFCON 12.0/90 (~54% est. chance of clearing the bar)",
+            "confidence": "high",
+            "p_full_involvement": 0.967
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 1 (A, CS prob 33%, attack x0.87); DEFCON 12.0/90 (~54% est. chance of clearing the bar)",
+            "confidence": "high",
+            "p_full_involvement": 0.967
+          }
+        },
+        "427": {
+          "earliest": {
+            "reasoning": "vs team 19 (H, CS prob 38%, attack x1.05); strong attacking rate (3.18 pts/90); transfer momentum: 96,828 net OUT this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.931
+          },
+          "selected": {
+            "reasoning": "vs team 19 (H, CS prob 38%, attack x1.05); strong attacking rate (3.18 pts/90); transfer momentum: 114,906 net OUT this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.931
+          }
+        },
+        "454": {
+          "earliest": {
+            "owned_status": "i",
+            "owned_news": "Unspecified injury - Unknown return date",
+            "reasoning": "vs team 7 (A, CS prob 29%, attack x1.00); strong attacking rate (1.17 pts/90); rotation/fitness risk (minutes-share 55%, n=5 GW); unpredictable minutes (±38 min game-to-game over 5 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 174,015 net OUT this GW (informational only — not a scoring input)",
+            "confidence": "low",
+            "p_full_involvement": 0.0
+          },
+          "selected": {
+            "owned_status": "i",
+            "owned_news": "Unspecified injury - Unknown return date",
+            "reasoning": "vs team 7 (A, CS prob 29%, attack x1.00); strong attacking rate (1.17 pts/90); rotation/fitness risk (minutes-share 55%, n=5 GW); unpredictable minutes (±38 min game-to-game over 5 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 212,468 net OUT this GW (informational only — not a scoring input)",
+            "confidence": "low",
+            "p_full_involvement": 0.0
+          }
+        },
+        "553": {
+          "earliest": {
+            "reasoning": "vs team 5 (H, CS prob 19%, attack x1.09); strong attacking rate (3.47 pts/90); attacking output down / defensive actions up vs own earlier-season baseline — possible deeper role, check team news; rotation/fitness risk (minutes-share 39%, n=5 GW); involvement +10% — a same-position teammate's reduced availability opens up minutes",
+            "confidence": "high",
+            "p_full_involvement": 0.39
+          },
+          "selected": {
+            "reasoning": "vs team 5 (H, CS prob 19%, attack x1.09); strong attacking rate (3.47 pts/90); attacking output down / defensive actions up vs own earlier-season baseline — possible deeper role, check team news; involvement +41% — a same-position teammate's reduced availability opens up minutes",
+            "confidence": "high",
+            "p_full_involvement": 0.697
+          }
+        }
+      }
+    },
+    "current_news_overrides_yaml_text": {
+      "31": "  31:  # Konsa\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 4\n        goals: 0\n        assists: 0\n        note: \"Assured 90 mins at CB alongside Gabriel: 100% pass accuracy (54/54), 4 recoveries, 2 interceptions, 7.5 FotMob rating, helped hold Napoli to 0.22 xG — defensive_contribution left unlogged since full CBIT (tackles/clearances/blocks) breakdown wasn't available, only interceptions/recoveries\"\n        source: \"https://www.caughtoffside.com/2026/09/10/arsenal-star-displayed-assured-performance-vs-napoli/\"\n      - competition: \"Champions League\"\n        minutes: 62\n        gameweek: 10\n        goals: 0\n        assists: 0\n        note: \"Slavia Prague 1-2 Arsenal (4 Nov) — started at CB alongside Gabriel, subbed off 62' for Mosquera. No goal involvement logged. Played through it despite the live knee-knock override already on this player (75% chance of playing) — worth re-checking his actual current fitness status before the GW10 deadline rather than assuming the 62-minute cap means he's fine or assuming the override is still accurate.\"\n        source: \"ESPN matchstats, gameId 401915381, 4 Nov 2026\"",
+      "165": "  165:  # João Pedro (Chelsea) — thigh injury, still out as of GW12 (30 Nov check)\n    status: out\n    note: \"CHECKED 30 Nov: live FPL status has drifted back to 'a' with blank news (classic stale-flag pattern per the CLAUDE.md João Pedro precedent), but this is NOT a case of the override being wrong — live player_gw_history confirms 0 minutes in every gameweek from GW8 through GW12 inclusive (5 straight blanks), so 'out' still matches reality; it's the FPL flag that's stale, not this override. Original 28 Oct estimate ('a few weeks', some reporting pointed to a possible Leeds game return on 21 Nov) has already been exceeded — a fresh WebSearch on 30 Nov found no dated update past 28 Oct confirming a new timeline, so the exact return is unconfirmed, not just delayed. Not currently owned — re-verify with a fresh search (not just the live status flag) before treating him as a transfer target whenever he resurfaces, since his status flag alone will not be a reliable signal given this pattern.\"\n    source: \"Yahoo Sports (Alonso presser) 28 Oct 2026; live player_gw_history GW8-12; WebSearch 30 Nov 2026 found no fresher dated news\"",
+      "268": "  268:  # King (Fulham)\n    midweek_appearances:\n      - competition: \"Carabao Cup\"\n        minutes: 32\n        gameweek: 9\n        goals: 0\n        assists: 0\n        note: \"Fulham 0-1 Crystal Palace (4th round, 28 Oct) — did NOT start (pre-match predictions had him starting but were wrong); replaced Palacios in the 58th minute, so ~32 minutes. No goal involvement. Fulham lost, exit the competition.\"\n        source: \"Crystal Palace FC club match report (most detailed/reliable source checked), 28 Oct 2026\"",
+      "305": null,
+      "338": null,
+      "427": "  427:  # Mbeumo (Man Utd)\n    note: \"MANAGERIAL CHANGE 12 Nov 2026: Man Utd sacked Michael Carrick and confirmed Mauricio Pochettino as his replacement (announced 13 Nov, officially started 18 Nov). Pochettino's first match in charge is United's GW11 fixture — away at Liverpool, 22 Nov — which is Mbeumo's own GW11 game. No data exists yet on how Pochettino will use the squad or whether Mbeumo's role/position changes under him, so treat the model's GW11 (and near-term) projection for Mbeumo as carrying more uncertainty than the number alone shows — a brand-new manager's first game is exactly the kind of thing this model structurally can't price in yet. Re-assess once 1-2 games of actual data exist under the new manager.\"\n    source: \"Sky Sports/ITV/Al Jazeera/BeIN (Carrick sacking + Pochettino appointment), 12-13 Nov 2026\"\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 85\n        gameweek: 8\n        goals: 0\n        assists: 0\n        note: \"Como 4-1 Man Utd (21 Oct) — started, subbed off 85' (Lacey on), no goal involvement. United well beaten (Nico Paz x2, Douvikas, Ramón; Zirkzee grabbed a stoppage-time consolation after Mbeumo was off). Part of a genuinely alarming run for the club (now well beyond the 5-game winless streak flagged a couple of weeks ago) — not Mbeumo's individual numbers being bad specifically, but squad-wide confidence/service looks shaky heading into GW8 vs Bournemouth (H).\"\n        source: \"ESPN/Fotmob/101greatgoals/Yahoo, 21 Oct 2026\"\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 10\n        goals: 0\n        assists: 0\n        note: \"Man Utd 3-2 AS Roma (3 Nov) — started, played the full 90, one shot off target (59', 0.41 xG), no goal/assist. United won, snapping back from the midweek doom-loop context flagged a couple of weeks ago (Bruno scored a penalty, Cunha scored 3). Encouraging context for Mbeumo's upcoming PL fixtures even without a personal return here.\"\n        source: \"ESPN matchstats, gameId 401915308, 3 Nov 2026\"",
+      "454": null,
+      "553": null
+    }
+  },
+  "7": {
+    "selected_report": "report_gw6_20261014_135002.json",
+    "margin_minutes_report_to_deadline": 4150.5,
+    "real_deadline_utc": "2026-10-17T10:00:00+00:00",
+    "events": [
+      {
+        "type": "lineup_xi",
+        "players": [
+          305,
+          399,
+          31,
+          268
+        ]
+      },
+      {
+        "type": "transfer",
+        "players": [
+          229,
+          40,
+          233,
+          426,
+          427,
+          399,
+          338,
+          124
+        ]
+      }
+    ],
+    "report_history": {
+      "n_reports_this_gw": 2,
+      "earliest_file": "report_gw6_20261014_134529.json",
+      "earliest_generated_at": "2026-10-14T13:44:57",
+      "selected_file": "report_gw6_20261014_135002.json",
+      "selected_generated_at": "2026-10-14T13:49:30",
+      "players": {
+        "31": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 18 (A, CS prob 40%, attack x0.97); DEFCON 7.1/90 (~18% est. chance of clearing the bar); attacking output up vs own earlier-season baseline — possible more advanced role; unpredictable minutes (±40 min game-to-game over 6 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine",
+            "confidence": "low",
+            "p_full_involvement": 0.735,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 18 (A, CS prob 40%, attack x0.97); DEFCON 7.1/90 (~18% est. chance of clearing the bar); attacking output up vs own earlier-season baseline — possible more advanced role; unpredictable minutes (±40 min game-to-game over 6 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine",
+            "confidence": "low",
+            "p_full_involvement": 0.735,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        },
+        "40": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 9 (A, CS prob 29%, attack x0.97); strong attacking rate (2.07 pts/90); attacking output down / defensive actions up vs own earlier-season baseline — possible deeper role, check team news; transfer momentum: 248,225 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.939,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 9 (A, CS prob 29%, attack x0.97); strong attacking rate (2.07 pts/90); attacking output down / defensive actions up vs own earlier-season baseline — possible deeper role, check team news; transfer momentum: 248,225 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.939,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        },
+        "124": {
+          "earliest": {
+            "reasoning": "vs team 8 (H, CS prob 30%, attack x1.20); strong attacking rate (1.94 pts/90); transfer momentum: 381,258 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.943
+          },
+          "selected": {
+            "reasoning": "vs team 8 (H, CS prob 30%, attack x1.20); strong attacking rate (1.94 pts/90); transfer momentum: 381,258 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.943
+          }
+        },
+        "229": {
+          "earliest": {
+            "reasoning": "vs team 6 (H, CS prob 33%, attack x1.02); DEFCON 11.1/90 (~67% est. chance of clearing the bar)",
+            "confidence": "high",
+            "p_full_involvement": 0.985
+          },
+          "selected": {
+            "reasoning": "vs team 6 (H, CS prob 33%, attack x1.02); DEFCON 11.1/90 (~67% est. chance of clearing the bar)",
+            "confidence": "high",
+            "p_full_involvement": 0.985
+          }
+        },
+        "233": {
+          "earliest": {
+            "owned_status": "d",
+            "owned_news": "Leg injury - 75% chance of playing",
+            "reasoning": "vs team 6 (H, CS prob 33%, attack x1.02); DEFCON 7.6/90 (~23% est. chance of clearing the bar); unpredictable minutes (±34 min game-to-game over 6 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; MIDWEEK (Carabao Cup): 75 min, no goal involvement — Everton 1-0 Wolves, 4th round — confirmed starter, no goal involvement. Exact minutes NOT confirmed (a bench sub, Alcaraz, scored the 80' winner implying one or both of Mykolenko/Barry came off before then) — 75 min is an estimate, not a verified figure.",
+            "confidence": "low",
+            "p_full_involvement": 0.63,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          },
+          "selected": {
+            "owned_status": "d",
+            "owned_news": "Leg injury - 75% chance of playing",
+            "reasoning": "vs team 6 (H, CS prob 33%, attack x1.02); DEFCON 7.6/90 (~23% est. chance of clearing the bar); unpredictable minutes (±34 min game-to-game over 6 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; MIDWEEK (Carabao Cup): 75 min, no goal involvement — Everton 1-0 Wolves, 4th round — confirmed starter, no goal involvement. Exact minutes NOT confirmed (a bench sub, Alcaraz, scored the 80' winner implying one or both of Mykolenko/Barry came off before then) — 75 min is an estimate, not a verified figure.",
+            "confidence": "low",
+            "p_full_involvement": 0.63,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        },
+        "268": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 11 (H, CS prob 34%, attack x1.01); strong attacking rate (1.71 pts/90)",
+            "confidence": "high",
+            "p_full_involvement": 0.843
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 11 (H, CS prob 34%, attack x1.01); strong attacking rate (1.71 pts/90)",
+            "confidence": "high",
+            "p_full_involvement": 0.843
+          }
+        },
+        "305": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 15 (A, CS prob 18%, attack x0.96); strong attacking rate (1.57 pts/90)",
+            "confidence": "high",
+            "p_full_involvement": 0.95
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 15 (A, CS prob 18%, attack x0.96); strong attacking rate (1.57 pts/90)",
+            "confidence": "high",
+            "p_full_involvement": 0.95
+          }
+        },
+        "338": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 16 (H, CS prob 27%, attack x0.97); DEFCON 11.5/90 (~48% est. chance of clearing the bar)",
+            "confidence": "high",
+            "p_full_involvement": 0.978
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 16 (H, CS prob 27%, attack x0.97); DEFCON 11.5/90 (~48% est. chance of clearing the bar)",
+            "confidence": "high",
+            "p_full_involvement": 0.978
+          }
+        },
+        "399": {
+          "earliest": {
+            "reasoning": "vs team 12 (H, CS prob 34%, attack x1.11); strong attacking rate (2.61 pts/90); transfer momentum: 337,921 net IN this GW (informational only — not a scoring input)",
+            "confidence": "medium",
+            "p_full_involvement": 0.674
+          },
+          "selected": {
+            "reasoning": "vs team 12 (H, CS prob 34%, attack x1.11); strong attacking rate (2.61 pts/90); transfer momentum: 337,921 net IN this GW (informational only — not a scoring input)",
+            "confidence": "medium",
+            "p_full_involvement": 0.674
+          }
+        },
+        "426": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 13 (A, CS prob 33%, attack x1.01); strong attacking rate (2.90 pts/90); transfer momentum: 273,947 net OUT this GW (informational only — not a scoring input); MIDWEEK (Carabao Cup): 20 min, no goal involvement — Man Utd 2-3 Brighton, 4th round — came on as a substitute (~20 min per the user's own viewing of the match; exact sub minute not confirmed by any source checked), quiet in the second half as United's poor performance continued. Not the fitness concern the 'rested entirely' misread first suggested — he was fit and used, just brief and unremarkable.",
+            "confidence": "high",
+            "p_full_involvement": 0.973,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": "No availability concern (played 89 mins for Portugal vs Denmark, 1 Oct, 2 assists, Man of the Match — verified against Squawka/Sofascore/ESPN boxscore, all agree). Context for the ongoing form discussion only: Jorge Jesus (Portugal manager) revealed Fernandes has been managing a hip issue since Man Utd's Champions League win over Sabah (10 Sep), continuing to play through it at club level all season. Missed Portugal's Norway game as precaution, played and starred vs Denmark after. Not logged as a status override since he's not actually being withheld anywhere.",
+              "source": "Rotowire/BritBrief/utdreport, week of 1-3 Oct 2026"
+            }
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 13 (A, CS prob 33%, attack x1.01); strong attacking rate (2.90 pts/90); transfer momentum: 273,947 net OUT this GW (informational only — not a scoring input); MIDWEEK (Carabao Cup): 20 min, no goal involvement — Man Utd 2-3 Brighton, 4th round — came on as a substitute (~20 min per the user's own viewing of the match; exact sub minute not confirmed by any source checked), quiet in the second half as United's poor performance continued. Not the fitness concern the 'rested entirely' misread first suggested — he was fit and used, just brief and unremarkable.",
+            "confidence": "high",
+            "p_full_involvement": 0.973,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": "No availability concern (played 89 mins for Portugal vs Denmark, 1 Oct, 2 assists, Man of the Match — verified against Squawka/Sofascore/ESPN boxscore, all agree). Context for the ongoing form discussion only: Jorge Jesus (Portugal manager) revealed Fernandes has been managing a hip issue since Man Utd's Champions League win over Sabah (10 Sep), continuing to play through it at club level all season. Missed Portugal's Norway game as precaution, played and starred vs Denmark after. Not logged as a status override since he's not actually being withheld anywhere.",
+              "source": "Rotowire/BritBrief/utdreport, week of 1-3 Oct 2026"
+            }
+          }
+        },
+        "427": {
+          "earliest": {
+            "reasoning": "vs team 13 (A, CS prob 33%, attack x1.01); strong attacking rate (3.05 pts/90)",
+            "confidence": "high",
+            "p_full_involvement": 0.954
+          },
+          "selected": {
+            "reasoning": "vs team 13 (A, CS prob 33%, attack x1.01); strong attacking rate (3.05 pts/90)",
+            "confidence": "high",
+            "p_full_involvement": 0.954
+          }
+        }
+      }
+    },
+    "current_news_overrides_yaml_text": {
+      "31": "  31:  # Konsa\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 4\n        goals: 0\n        assists: 0\n        note: \"Assured 90 mins at CB alongside Gabriel: 100% pass accuracy (54/54), 4 recoveries, 2 interceptions, 7.5 FotMob rating, helped hold Napoli to 0.22 xG — defensive_contribution left unlogged since full CBIT (tackles/clearances/blocks) breakdown wasn't available, only interceptions/recoveries\"\n        source: \"https://www.caughtoffside.com/2026/09/10/arsenal-star-displayed-assured-performance-vs-napoli/\"\n      - competition: \"Champions League\"\n        minutes: 62\n        gameweek: 10\n        goals: 0\n        assists: 0\n        note: \"Slavia Prague 1-2 Arsenal (4 Nov) — started at CB alongside Gabriel, subbed off 62' for Mosquera. No goal involvement logged. Played through it despite the live knee-knock override already on this player (75% chance of playing) — worth re-checking his actual current fitness status before the GW10 deadline rather than assuming the 62-minute cap means he's fine or assuming the override is still accurate.\"\n        source: \"ESPN matchstats, gameId 401915381, 4 Nov 2026\"",
+      "40": "  40:  # Rogers (Chelsea)\n    midweek_appearances:\n      - competition: \"Carabao Cup\"\n        minutes: 45\n        gameweek: 4\n        goals: 0\n        assists: 3\n        note: \"Chelsea 6-3 Leeds, 3rd round — came on at half-time (Chelsea trailed 0-2) and had 3 assists in 45 minutes as Chelsea scored 6. Small sample (one sub cameo) and Carabao Cup can carry weaker opposition/rotation context (Leeds started some fringe players) — treat the rate contribution as real but noisy, not a new steady-state.\"\n        source: \"https://readchelsea.com/2026/09/09/morgan-rogers-three-assists-chelsea-leeds/\"\n      - competition: \"Carabao Cup\"\n        minutes: 90\n        gameweek: 9\n        goals: 0\n        assists: 0\n        note: \"Liverpool 1-1 Chelsea (Anfield, 4th round, 28 Oct) — started, went to penalties (Liverpool won 6-5), no goal involvement in normal play recorded in sources checked.\"\n        source: \"Yahoo Sports confirmed lineups, 28 Oct 2026\"",
+      "124": null,
+      "229": null,
+      "233": "  233:  # Mykolenko (Everton)\n    midweek_appearances:\n      - competition: \"Carabao Cup\"\n        minutes: 75\n        gameweek: 5\n        goals: 0\n        assists: 0\n        note: \"Everton 1-0 Wolves, 4th round — confirmed starter, no goal involvement. Exact minutes NOT confirmed (a bench sub, Alcaraz, scored the 80' winner implying one or both of Mykolenko/Barry came off before then) — 75 min is an estimate, not a verified figure.\"\n        source: \"https://lastwordonsports.com/football/2026/09/16/everton-vs-wolves-carabao-cup-confirmed-lineups/\"\n      - competition: \"Carabao Cup\"\n        minutes: 86\n        gameweek: 9\n        goals: 0\n        assists: 0\n        note: \"Everton 3-1 Newcastle (4th round, 29 Oct) — started, booked, subbed off ~86' for Maitland-Niles. No goal involvement.\"\n        source: \"VAVEL/ToffeeWeb, 29 Oct 2026\"",
+      "268": "  268:  # King (Fulham)\n    midweek_appearances:\n      - competition: \"Carabao Cup\"\n        minutes: 32\n        gameweek: 9\n        goals: 0\n        assists: 0\n        note: \"Fulham 0-1 Crystal Palace (4th round, 28 Oct) — did NOT start (pre-match predictions had him starting but were wrong); replaced Palacios in the 58th minute, so ~32 minutes. No goal involvement. Fulham lost, exit the competition.\"\n        source: \"Crystal Palace FC club match report (most detailed/reliable source checked), 28 Oct 2026\"",
+      "305": null,
+      "338": null,
+      "399": "  399:  # Cherki (Man City)\n    midweek_appearances:\n      - competition: \"Carabao Cup\"\n        minutes: 90\n        gameweek: 9\n        goals: 0\n        assists: 0\n        note: \"Man City 2-2 Brighton (4th round, 28 Oct, City won 4-3 on pens) — started (Haaland rested entirely), scored the winning penalty in the shootout (not a PL/FPL goal). No goal/assist in normal play. A full, uninterrupted 90 minutes — useful minutes/rhythm given his rotation-risk profile, even without a scoring return.\"\n        source: \"Sky Sports/mancity.com, 28 Oct 2026\"\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 10\n        goals: 0\n        assists: 0\n        note: \"RB Leipzig 2-3 Man City (4 Nov) — started AND played the full 90 alongside Haaland (not benched this time), 4 shots (1 on target, 0.38 xG), no goal/assist. Confirms his recent PL benching (vs Brighton, 31 Oct) is specifically a domestic rotation call by manager Enzo Maresca, not a wider loss of trust or a fitness issue — he's still first-choice in Europe with real chance-creation output (4 shots). Directly relevant to the pending Cherki transfer-out question: this is a trust signal, not a decline signal.\"\n        source: \"ESPN matchstats, gameId 401915306, 4 Nov 2026\"",
+      "426": "  426:  # B.Fernandes (Man Utd)\n    note: \"No availability concern (played 89 mins for Portugal vs Denmark, 1 Oct, 2 assists, Man of the Match — verified against Squawka/Sofascore/ESPN boxscore, all agree). Context for the ongoing form discussion only: Jorge Jesus (Portugal manager) revealed Fernandes has been managing a hip issue since Man Utd's Champions League win over Sabah (10 Sep), continuing to play through it at club level all season. Missed Portugal's Norway game as precaution, played and starred vs Denmark after. Not logged as a status override since he's not actually being withheld anywhere.\"\n    source: \"Rotowire/BritBrief/utdreport, week of 1-3 Oct 2026\"\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 4\n        goals: 1\n        assists: 1\n        note: \"Man Utd 4-0 Sabah, matchday 1 — scored + assisted Martinez's 4th goal from a quickly-taken free-kick, combined well with Tielemans\"\n        source: \"https://www.espn.com/soccer/report/_/gameId/401915442\"\n      - competition: \"Carabao Cup\"\n        minutes: 20\n        gameweek: 5\n        goals: 0\n        assists: 0\n        note: \"Man Utd 2-3 Brighton, 4th round — came on as a substitute (~20 min per the user's own viewing of the match; exact sub minute not confirmed by any source checked), quiet in the second half as United's poor performance continued. Not the fitness concern the 'rested entirely' misread first suggested — he was fit and used, just brief and unremarkable.\"\n        source: \"user (watched the match)\"",
+      "427": "  427:  # Mbeumo (Man Utd)\n    note: \"MANAGERIAL CHANGE 12 Nov 2026: Man Utd sacked Michael Carrick and confirmed Mauricio Pochettino as his replacement (announced 13 Nov, officially started 18 Nov). Pochettino's first match in charge is United's GW11 fixture — away at Liverpool, 22 Nov — which is Mbeumo's own GW11 game. No data exists yet on how Pochettino will use the squad or whether Mbeumo's role/position changes under him, so treat the model's GW11 (and near-term) projection for Mbeumo as carrying more uncertainty than the number alone shows — a brand-new manager's first game is exactly the kind of thing this model structurally can't price in yet. Re-assess once 1-2 games of actual data exist under the new manager.\"\n    source: \"Sky Sports/ITV/Al Jazeera/BeIN (Carrick sacking + Pochettino appointment), 12-13 Nov 2026\"\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 85\n        gameweek: 8\n        goals: 0\n        assists: 0\n        note: \"Como 4-1 Man Utd (21 Oct) — started, subbed off 85' (Lacey on), no goal involvement. United well beaten (Nico Paz x2, Douvikas, Ramón; Zirkzee grabbed a stoppage-time consolation after Mbeumo was off). Part of a genuinely alarming run for the club (now well beyond the 5-game winless streak flagged a couple of weeks ago) — not Mbeumo's individual numbers being bad specifically, but squad-wide confidence/service looks shaky heading into GW8 vs Bournemouth (H).\"\n        source: \"ESPN/Fotmob/101greatgoals/Yahoo, 21 Oct 2026\"\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 10\n        goals: 0\n        assists: 0\n        note: \"Man Utd 3-2 AS Roma (3 Nov) — started, played the full 90, one shot off target (59', 0.41 xG), no goal/assist. United won, snapping back from the midweek doom-loop context flagged a couple of weeks ago (Bruno scored a penalty, Cunha scored 3). Encouraging context for Mbeumo's upcoming PL fixtures even without a personal return here.\"\n        source: \"ESPN matchstats, gameId 401915308, 3 Nov 2026\""
+    }
+  },
+  "8": {
+    "selected_report": "report_gw7_20261023_162538.json",
+    "margin_minutes_report_to_deadline": 124.8,
+    "real_deadline_utc": "2026-10-23T17:30:00+00:00",
+    "events": [
+      {
+        "type": "lineup_xi",
+        "players": [
+          165,
+          268
+        ]
+      },
+      {
+        "type": "transfer",
+        "players": [
+          68,
+          268
+        ]
+      }
+    ],
+    "report_history": {
+      "n_reports_this_gw": 4,
+      "earliest_file": "report_gw7_20261017_195918.json",
+      "earliest_generated_at": "2026-10-17T19:58:32",
+      "selected_file": "report_gw7_20261023_162538.json",
+      "selected_generated_at": "2026-10-23T16:25:09",
+      "players": {
+        "68": {
+          "earliest": {
+            "reasoning": "vs team 16 (A, CS prob 33%, attack x0.93); strong attacking rate (2.01 pts/90); unpredictable minutes (±30 min game-to-game over 7 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine",
+            "confidence": "low",
+            "p_full_involvement": 0.732
+          },
+          "selected": {
+            "reasoning": "vs team 16 (A, CS prob 33%, attack x1.01); strong attacking rate (2.71 pts/90); DEFCON 8.9/90 (~19% est. chance of clearing the bar); transfer momentum: 489,416 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.876
+          }
+        },
+        "165": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 19 (H, CS prob 36%, attack x0.97); strong attacking rate (2.26 pts/90); unpredictable minutes (±31 min game-to-game over 7 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine",
+            "confidence": "low",
+            "p_full_involvement": 0.736,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": "RESOLVED 14 Oct: the knee/ligament knock (GW4 vs Hull) is over — he actually played 71 mins in GW6 (vs Bournemouth), scored twice, 12 pts. Live FPL status is back to 'a'/100%, so no override needed. CAUGHT THE HARD WAY: the 'out' status override logged here on 7 Oct was still sitting in this file on 14 Oct and caused the model to predict 0.0 for him in GW6 — its single biggest miss of the gameweek after Henderson. The override has no auto-expiry the way midweek_appearances does (see MIDWEEK_RELEVANCE_WINDOW_GAMES in xpts.py) — a manual status override is only as fresh as the next person remembers to clear it. Kept as a note-only entry (no status field) so this history doesn't repeat — check live status/news fields before trusting any old status override left in this file.",
+              "source": "live player_gw_history GW6 + bootstrap-static status, 14 Oct 2026"
+            }
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 19 (H, CS prob 38%, attack x0.97); strong attacking rate (2.26 pts/90); unpredictable minutes (±31 min game-to-game over 7 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 150,877 net IN this GW (informational only — not a scoring input)",
+            "confidence": "low",
+            "p_full_involvement": 0.736,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": "RESOLVED 14 Oct: the knee/ligament knock (GW4 vs Hull) is over — he actually played 71 mins in GW6 (vs Bournemouth), scored twice, 12 pts. Live FPL status is back to 'a'/100%, so no override needed. CAUGHT THE HARD WAY: the 'out' status override logged here on 7 Oct was still sitting in this file on 14 Oct and caused the model to predict 0.0 for him in GW6 — its single biggest miss of the gameweek after Henderson. The override has no auto-expiry the way midweek_appearances does (see MIDWEEK_RELEVANCE_WINDOW_GAMES in xpts.py) — a manual status override is only as fresh as the next person remembers to clear it. Kept as a note-only entry (no status field) so this history doesn't repeat — check live status/news fields before trusting any old status override left in this file.",
+              "source": "live player_gw_history GW6 + bootstrap-static status, 14 Oct 2026"
+            }
+          }
+        },
+        "268": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 7 (A, CS prob 36%, attack x1.02); strong attacking rate (1.88 pts/90)",
+            "confidence": "high",
+            "p_full_involvement": 0.837
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 7 (A, CS prob 37%, attack x1.02); strong attacking rate (1.88 pts/90)",
+            "confidence": "high",
+            "p_full_involvement": 0.833
+          }
+        }
+      }
+    },
+    "current_news_overrides_yaml_text": {
+      "68": "  68:  # Tavernier (Bournemouth)\n    note: \"On 4 yellow cards for the season as of GW10 (booked in the GW10 Ipswich game). The Premier League 5-yellow threshold (before GW19) means one more booking triggers a 1-match ban. Flagged 'Sus' on fantasyfootballscout's live GW11 watchlist (20 Nov 2026) — not an actual suspension yet, just worth knowing he's one card away heading into the Nott'm Forest game.\"\n    source: \"live DB yellow_cards tally (player_gw_history, summed GW1-10) + fantasyfootballscout.co.uk GW11 live injury updates, 20 Nov 2026\"",
+      "165": "  165:  # João Pedro (Chelsea) — thigh injury, still out as of GW12 (30 Nov check)\n    status: out\n    note: \"CHECKED 30 Nov: live FPL status has drifted back to 'a' with blank news (classic stale-flag pattern per the CLAUDE.md João Pedro precedent), but this is NOT a case of the override being wrong — live player_gw_history confirms 0 minutes in every gameweek from GW8 through GW12 inclusive (5 straight blanks), so 'out' still matches reality; it's the FPL flag that's stale, not this override. Original 28 Oct estimate ('a few weeks', some reporting pointed to a possible Leeds game return on 21 Nov) has already been exceeded — a fresh WebSearch on 30 Nov found no dated update past 28 Oct confirming a new timeline, so the exact return is unconfirmed, not just delayed. Not currently owned — re-verify with a fresh search (not just the live status flag) before treating him as a transfer target whenever he resurfaces, since his status flag alone will not be a reliable signal given this pattern.\"\n    source: \"Yahoo Sports (Alonso presser) 28 Oct 2026; live player_gw_history GW8-12; WebSearch 30 Nov 2026 found no fresher dated news\"",
+      "268": "  268:  # King (Fulham)\n    midweek_appearances:\n      - competition: \"Carabao Cup\"\n        minutes: 32\n        gameweek: 9\n        goals: 0\n        assists: 0\n        note: \"Fulham 0-1 Crystal Palace (4th round, 28 Oct) — did NOT start (pre-match predictions had him starting but were wrong); replaced Palacios in the 58th minute, so ~32 minutes. No goal involvement. Fulham lost, exit the competition.\"\n        source: \"Crystal Palace FC club match report (most detailed/reliable source checked), 28 Oct 2026\""
+    }
+  },
+  "9": {
+    "selected_report": "report_gw8_20261030_144035.json",
+    "margin_minutes_report_to_deadline": 1219.8,
+    "real_deadline_utc": "2026-10-31T11:00:00+00:00",
+    "events": [
+      {
+        "type": "lineup_xi",
+        "players": [
+          15,
+          40
+        ]
+      },
+      {
+        "type": "transfer",
+        "players": [
+          68,
+          165,
+          40,
+          233,
+          112,
+          379
+        ]
+      }
+    ],
+    "report_history": {
+      "n_reports_this_gw": 4,
+      "earliest_file": "report_gw8_20261027_110329.json",
+      "earliest_generated_at": "2026-10-27T11:02:53",
+      "selected_file": "report_gw8_20261030_144035.json",
+      "selected_generated_at": "2026-10-30T14:40:15",
+      "players": {
+        "15": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 14 (A, CS prob 42%, attack x0.95); strong attacking rate (2.06 pts/90); transfer momentum: 60,067 net OUT this GW (informational only — not a scoring input); MIDWEEK (Champions League): 90 min, 0G 1A — Bayern Munich 2-2 Arsenal (21 Oct) — assisted Eze's opening goal (25'), described as 'one of the protagonists of the match', extended Arsenal's CL league-phase unbeaten run to 15. A genuinely good, involved display — relevant given the recent PL anonymity concern (quiet vs Leeds/Forest).",
+            "confidence": "high",
+            "p_full_involvement": 0.913,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 14 (A, CS prob 42%, attack x0.95); strong attacking rate (2.06 pts/90); transfer momentum: 104,855 net OUT this GW (informational only — not a scoring input); MIDWEEK (Champions League): 90 min, 0G 1A — Bayern Munich 2-2 Arsenal (21 Oct) — assisted Eze's opening goal (25'), described as 'one of the protagonists of the match', extended Arsenal's CL league-phase unbeaten run to 15. A genuinely good, involved display — relevant given the recent PL anonymity concern (quiet vs Leeds/Forest).",
+            "confidence": "high",
+            "p_full_involvement": 0.921,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        },
+        "40": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 16 (H, CS prob 28%, attack x1.00); strong attacking rate (1.33 pts/90); attacking output down / defensive actions up vs own earlier-season baseline — possible deeper role, check team news; transfer momentum: 52,863 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.961,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 16 (H, CS prob 28%, attack x1.00); strong attacking rate (1.21 pts/90); attacking output down / defensive actions up vs own earlier-season baseline — possible deeper role, check team news; transfer momentum: 97,635 net IN this GW (informational only — not a scoring input); MIDWEEK (Carabao Cup): 90 min, no goal involvement — Liverpool 1-1 Chelsea (Anfield, 4th round, 28 Oct) — started, went to penalties (Liverpool won 6-5), no goal involvement in normal play recorded in sources checked.",
+            "confidence": "high",
+            "p_full_involvement": 0.964,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        },
+        "68": {
+          "earliest": {
+            "reasoning": "vs team 13 (H, CS prob 39%, attack x0.99); strong attacking rate (3.11 pts/90); transfer momentum: 481,082 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.869
+          },
+          "selected": {
+            "reasoning": "vs team 13 (H, CS prob 39%, attack x0.99); strong attacking rate (3.11 pts/90); transfer momentum: 871,193 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.869
+          }
+        },
+        "112": {
+          "earliest": {
+            "reasoning": "vs team 8 (H, CS prob 36%, attack x1.07); DEFCON 9.1/90 (~43% est. chance of clearing the bar); transfer momentum: 55,845 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.984
+          },
+          "selected": {
+            "reasoning": "vs team 8 (H, CS prob 36%, attack x1.07); DEFCON 9.1/90 (~43% est. chance of clearing the bar); transfer momentum: 153,091 net IN this GW (informational only — not a scoring input)",
+            "confidence": "high",
+            "p_full_involvement": 0.984
+          }
+        },
+        "165": {
+          "earliest": {
+            "owned_status": "d",
+            "owned_news": "Unspecified injury - 75% chance of playing",
+            "reasoning": "vs team 16 (H, CS prob 28%, attack x1.00); strong attacking rate (2.26 pts/90); rotation/fitness risk (minutes-share 57%, n=8 GW); unpredictable minutes (±38 min game-to-game over 8 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 281,769 net OUT this GW (informational only — not a scoring input)",
+            "confidence": "low",
+            "p_full_involvement": 0.425,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": "RESOLVED 14 Oct: the knee/ligament knock (GW4 vs Hull) is over — he actually played 71 mins in GW6 (vs Bournemouth), scored twice, 12 pts. Live FPL status is back to 'a'/100%, so no override needed. CAUGHT THE HARD WAY: the 'out' status override logged here on 7 Oct was still sitting in this file on 14 Oct and caused the model to predict 0.0 for him in GW6 — its single biggest miss of the gameweek after Henderson. The override has no auto-expiry the way midweek_appearances does (see MIDWEEK_RELEVANCE_WINDOW_GAMES in xpts.py) — a manual status override is only as fresh as the next person remembers to clear it. Kept as a note-only entry (no status field) so this history doesn't repeat — check live status/news fields before trusting any old status override left in this file.",
+              "source": "live player_gw_history GW6 + bootstrap-static status, 14 Oct 2026"
+            }
+          },
+          "selected": {
+            "owned_status": "i",
+            "owned_news": "Thigh injury - Unknown return date",
+            "reasoning": "vs team 16 (H, CS prob 28%, attack x1.00); strong attacking rate (2.26 pts/90); rotation/fitness risk (minutes-share 57%, n=8 GW); unpredictable minutes (±38 min game-to-game over 8 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 1,737,002 net OUT this GW (informational only — not a scoring input); NEWS: ruled OUT (NEW ISSUE 28 Oct, separate from the Sept/Oct knee knock (that one fully resolved, see history below). Missed the Carabao Cup tie at Liverpool (1-1, lost on pens) with a thigh injury — Chelsea manager Xabi Alonso said directly he 'would not be ready for the next games' (plural), a firmer statement than FPL's own 75%-chance flag implies. Treat as out for at least the next PL gameweek, re-check before assuming any return date. --- OLDER HISTORY (resolved, kept for reference): the GW4 knee/ligament knock vs Hull was fully over by GW6 — played 71 mins, scored twice, 12 pts. The 'out' override from that episode was accidentally left active into GW6's prediction and caused a 0.0-vs-12 miss; this entry replaces it rather than repeating that mistake — status will be cleared again once live data confirms he's actually back.)",
+            "confidence": "low",
+            "p_full_involvement": 0.0,
+            "news_override_applied": {
+              "status": "out",
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": "NEW ISSUE 28 Oct, separate from the Sept/Oct knee knock (that one fully resolved, see history below). Missed the Carabao Cup tie at Liverpool (1-1, lost on pens) with a thigh injury — Chelsea manager Xabi Alonso said directly he 'would not be ready for the next games' (plural), a firmer statement than FPL's own 75%-chance flag implies. Treat as out for at least the next PL gameweek, re-check before assuming any return date. --- OLDER HISTORY (resolved, kept for reference): the GW4 knee/ligament knock vs Hull was fully over by GW6 — played 71 mins, scored twice, 12 pts. The 'out' override from that episode was accidentally left active into GW6's prediction and caused a 0.0-vs-12 miss; this entry replaces it rather than repeating that mistake — status will be cleared again once live data confirms he's actually back.",
+              "source": "Yahoo Sports (Alonso presser), 28 Oct 2026"
+            }
+          }
+        },
+        "233": {
+          "earliest": {
+            "owned_status": "d",
+            "owned_news": "Unspecified injury - 75% chance of playing",
+            "reasoning": "vs team 17 (A, CS prob 35%, attack x1.06); DEFCON 7.5/90 (~22% est. chance of clearing the bar); unpredictable minutes (±29 min game-to-game over 8 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine",
+            "confidence": "low",
+            "p_full_involvement": 0.578,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 17 (A, CS prob 35%, attack x1.06); DEFCON 7.5/90 (~22% est. chance of clearing the bar); unpredictable minutes (±29 min game-to-game over 8 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; MIDWEEK (Carabao Cup): 86 min, no goal involvement — Everton 3-1 Newcastle (4th round, 29 Oct) — started, booked, subbed off ~86' for Maitland-Niles. No goal involvement.",
+            "confidence": "low",
+            "p_full_involvement": 0.771,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        },
+        "379": {
+          "earliest": {
+            "reasoning": "vs team 1 (H, CS prob 32%, attack x0.84); strong attacking rate (2.50 pts/90); unpredictable minutes (±28 min game-to-game over 8 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 165,113 net IN this GW (informational only — not a scoring input)",
+            "confidence": "low",
+            "p_full_involvement": 0.685
+          },
+          "selected": {
+            "reasoning": "vs team 1 (H, CS prob 32%, attack x0.84); strong attacking rate (2.50 pts/90); unpredictable minutes (±28 min game-to-game over 8 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 465,060 net IN this GW (informational only — not a scoring input)",
+            "confidence": "low",
+            "p_full_involvement": 0.685
+          }
+        }
+      }
+    },
+    "current_news_overrides_yaml_text": {
+      "15": "  15:  # Ødegaard\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 4\n        goals: 1\n        assists: 0\n        note: \"Scored the only goal (75', struck from edge of box), 6 key passes, 9.0-9.1 match rating, led the pitch in touches/chances created/line-breaking passes vs Napoli\"\n        source: \"https://theanalyst.com/articles/napoli-vs-arsenal-stats-champions-league-09-2026\"\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 8\n        goals: 0\n        assists: 1\n        note: \"Bayern Munich 2-2 Arsenal (21 Oct) — assisted Eze's opening goal (25'), described as 'one of the protagonists of the match', extended Arsenal's CL league-phase unbeaten run to 15. A genuinely good, involved display — relevant given the recent PL anonymity concern (quiet vs Leeds/Forest).\"\n        source: \"arsenal.com, goal.com, yardbarker — 21-22 Oct 2026\"\n      - competition: \"Champions League\"\n        minutes: 12\n        gameweek: 10\n        goals: 0\n        assists: 0\n        note: \"Slavia Prague 1-2 Arsenal (4 Nov) — did NOT start (Arteta rotated with Rice/Zubimendi/Merino/Eze/Madueke/Gyökeres ahead of him); came on for Gyökeres in the 78th minute, one blocked shot attempt (82', 0.08 xG), no goal involvement. Pure rotation in a game Arsenal controlled (2-1 up by his introduction) — not a form or fitness concern, but confirms he's not an automatic Europe starter right now.\"\n        source: \"ESPN matchstats, gameId 401915381, 4 Nov 2026\"",
+      "40": "  40:  # Rogers (Chelsea)\n    midweek_appearances:\n      - competition: \"Carabao Cup\"\n        minutes: 45\n        gameweek: 4\n        goals: 0\n        assists: 3\n        note: \"Chelsea 6-3 Leeds, 3rd round — came on at half-time (Chelsea trailed 0-2) and had 3 assists in 45 minutes as Chelsea scored 6. Small sample (one sub cameo) and Carabao Cup can carry weaker opposition/rotation context (Leeds started some fringe players) — treat the rate contribution as real but noisy, not a new steady-state.\"\n        source: \"https://readchelsea.com/2026/09/09/morgan-rogers-three-assists-chelsea-leeds/\"\n      - competition: \"Carabao Cup\"\n        minutes: 90\n        gameweek: 9\n        goals: 0\n        assists: 0\n        note: \"Liverpool 1-1 Chelsea (Anfield, 4th round, 28 Oct) — started, went to penalties (Liverpool won 6-5), no goal involvement in normal play recorded in sources checked.\"\n        source: \"Yahoo Sports confirmed lineups, 28 Oct 2026\"",
+      "68": "  68:  # Tavernier (Bournemouth)\n    note: \"On 4 yellow cards for the season as of GW10 (booked in the GW10 Ipswich game). The Premier League 5-yellow threshold (before GW19) means one more booking triggers a 1-match ban. Flagged 'Sus' on fantasyfootballscout's live GW11 watchlist (20 Nov 2026) — not an actual suspension yet, just worth knowing he's one card away heading into the Nott'm Forest game.\"\n    source: \"live DB yellow_cards tally (player_gw_history, summed GW1-10) + fantasyfootballscout.co.uk GW11 live injury updates, 20 Nov 2026\"",
+      "112": null,
+      "165": "  165:  # João Pedro (Chelsea) — thigh injury, still out as of GW12 (30 Nov check)\n    status: out\n    note: \"CHECKED 30 Nov: live FPL status has drifted back to 'a' with blank news (classic stale-flag pattern per the CLAUDE.md João Pedro precedent), but this is NOT a case of the override being wrong — live player_gw_history confirms 0 minutes in every gameweek from GW8 through GW12 inclusive (5 straight blanks), so 'out' still matches reality; it's the FPL flag that's stale, not this override. Original 28 Oct estimate ('a few weeks', some reporting pointed to a possible Leeds game return on 21 Nov) has already been exceeded — a fresh WebSearch on 30 Nov found no dated update past 28 Oct confirming a new timeline, so the exact return is unconfirmed, not just delayed. Not currently owned — re-verify with a fresh search (not just the live status flag) before treating him as a transfer target whenever he resurfaces, since his status flag alone will not be a reliable signal given this pattern.\"\n    source: \"Yahoo Sports (Alonso presser) 28 Oct 2026; live player_gw_history GW8-12; WebSearch 30 Nov 2026 found no fresher dated news\"",
+      "233": "  233:  # Mykolenko (Everton)\n    midweek_appearances:\n      - competition: \"Carabao Cup\"\n        minutes: 75\n        gameweek: 5\n        goals: 0\n        assists: 0\n        note: \"Everton 1-0 Wolves, 4th round — confirmed starter, no goal involvement. Exact minutes NOT confirmed (a bench sub, Alcaraz, scored the 80' winner implying one or both of Mykolenko/Barry came off before then) — 75 min is an estimate, not a verified figure.\"\n        source: \"https://lastwordonsports.com/football/2026/09/16/everton-vs-wolves-carabao-cup-confirmed-lineups/\"\n      - competition: \"Carabao Cup\"\n        minutes: 86\n        gameweek: 9\n        goals: 0\n        assists: 0\n        note: \"Everton 3-1 Newcastle (4th round, 29 Oct) — started, booked, subbed off ~86' for Maitland-Niles. No goal involvement.\"\n        source: \"VAVEL/ToffeeWeb, 29 Oct 2026\"",
+      "379": "  379:  # Isak (Liverpool)\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 25\n        gameweek: 10\n        goals: 1\n        assists: 0\n        note: \"Fenerbahce 3-2 Liverpool (4 Nov) — did NOT start (Liverpool rotated heavily: Barcola led the line, Isak among the subs); came on 69' and scored almost immediately (headed in a Gakpo cross). Positive for fitness/sharpness (instant impact off the bench) but confirms Slot is willing to rest him in Europe — watch whether that extends to PL squad rotation, though no sign of that yet given he's been a PL starter since arriving.\"\n        source: \"ESPN matchstats, gameId 401915382, 4 Nov 2026\"\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 12\n        goals: 2\n        assists: 0\n        note: \"Club Brugge 0-3 Liverpool (25 Nov) — started, full 90 this time (no rotation), brace (13', 82'). Genuinely excellent current form heading into GW12 (away at Everton).\"\n        source: \"ESPN scoreboard, 25 Nov 2026\""
+    }
+  },
+  "10": {
+    "selected_report": "report_gw9_20261105_222052.json",
+    "margin_minutes_report_to_deadline": 1209.8,
+    "real_deadline_utc": "2026-11-06T18:30:00+00:00",
+    "events": [
+      {
+        "type": "captain",
+        "players": [
+          411,
+          379
+        ]
+      }
+    ],
+    "report_history": {
+      "n_reports_this_gw": 4,
+      "earliest_file": "report_gw9_20261103_112402.json",
+      "earliest_generated_at": "2026-11-03T11:23:31",
+      "selected_file": "report_gw9_20261105_222052.json",
+      "selected_generated_at": "2026-11-05T22:20:10",
+      "players": {
+        "379": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 8 (A, CS prob 42%, attack x1.18); strong attacking rate (2.08 pts/90); unpredictable minutes (±27 min game-to-game over 9 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 172,043 net IN this GW (informational only — not a scoring input)",
+            "confidence": "low",
+            "p_full_involvement": 0.709
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 8 (A, CS prob 42%, attack x1.18); strong attacking rate (2.64 pts/90); unpredictable minutes (±27 min game-to-game over 9 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 259,442 net IN this GW (informational only — not a scoring input); MIDWEEK (Champions League): 25 min, 1G 0A — Fenerbahce 3-2 Liverpool (4 Nov) — did NOT start (Liverpool rotated heavily: Barcola led the line, Isak among the subs); came on 69' and scored almost immediately (headed in a Gakpo cross). Positive for fitness/sharpness (instant impact off the bench) but confirms Slot is willing to rest him in Europe — watch whether that extends to PL squad rotation, though no sign of that yet given he's been a PL starter since arriving.",
+            "confidence": "low",
+            "p_full_involvement": 0.709,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        },
+        "411": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 18 (A, CS prob 28%, attack x0.99); strong attacking rate (3.11 pts/90)",
+            "confidence": "high",
+            "p_full_involvement": 0.954
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 18 (A, CS prob 28%, attack x0.99); strong attacking rate (3.18 pts/90); MIDWEEK (Champions League): 90 min, 1G 0A — RB Leipzig 2-3 Man City (4 Nov) — started, full 90, scored (78', teed up by Anderson's cross). No fitness/rotation concern at all — fully trusted and still scoring in both competitions.",
+            "confidence": "high",
+            "p_full_involvement": 0.954,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        }
+      }
+    },
+    "current_news_overrides_yaml_text": {
+      "379": "  379:  # Isak (Liverpool)\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 25\n        gameweek: 10\n        goals: 1\n        assists: 0\n        note: \"Fenerbahce 3-2 Liverpool (4 Nov) — did NOT start (Liverpool rotated heavily: Barcola led the line, Isak among the subs); came on 69' and scored almost immediately (headed in a Gakpo cross). Positive for fitness/sharpness (instant impact off the bench) but confirms Slot is willing to rest him in Europe — watch whether that extends to PL squad rotation, though no sign of that yet given he's been a PL starter since arriving.\"\n        source: \"ESPN matchstats, gameId 401915382, 4 Nov 2026\"\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 12\n        goals: 2\n        assists: 0\n        note: \"Club Brugge 0-3 Liverpool (25 Nov) — started, full 90 this time (no rotation), brace (13', 82'). Genuinely excellent current form heading into GW12 (away at Everton).\"\n        source: \"ESPN scoreboard, 25 Nov 2026\"",
+      "411": "  411:  # Haaland (Man City)\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 10\n        goals: 1\n        assists: 0\n        note: \"RB Leipzig 2-3 Man City (4 Nov) — started, full 90, scored (78', teed up by Anderson's cross). No fitness/rotation concern at all — fully trusted and still scoring in both competitions.\"\n        source: \"ESPN matchstats, gameId 401915306, 4 Nov 2026\""
+    }
+  },
+  "11": {
+    "selected_report": "report_gw10_20261120_195639.json",
+    "margin_minutes_report_to_deadline": 904.3,
+    "real_deadline_utc": "2026-11-21T11:00:00+00:00",
+    "events": [
+      {
+        "type": "captain",
+        "players": [
+          379,
+          411
+        ]
+      }
+    ],
+    "report_history": {
+      "n_reports_this_gw": 5,
+      "earliest_file": "report_gw10_20261109_210138.json",
+      "earliest_generated_at": "2026-11-09T21:00:54",
+      "selected_file": "report_gw10_20261120_195639.json",
+      "selected_generated_at": "2026-11-20T19:55:40",
+      "players": {
+        "379": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 16 (H, CS prob 26%, attack x1.11); strong attacking rate (2.63 pts/90); unpredictable minutes (±26 min game-to-game over 10 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 79,135 net IN this GW (informational only — not a scoring input); MIDWEEK (Champions League): 25 min, 1G 0A — Fenerbahce 3-2 Liverpool (4 Nov) — did NOT start (Liverpool rotated heavily: Barcola led the line, Isak among the subs); came on 69' and scored almost immediately (headed in a Gakpo cross). Positive for fitness/sharpness (instant impact off the bench) but confirms Slot is willing to rest him in Europe — watch whether that extends to PL squad rotation, though no sign of that yet given he's been a PL starter since arriving.",
+            "confidence": "low",
+            "p_full_involvement": 0.854,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 16 (H, CS prob 26%, attack x1.22); strong attacking rate (2.63 pts/90); unpredictable minutes (±26 min game-to-game over 10 GWs) — boom/bust risk, weigh that before a captaincy punt even if the average share looks fine; transfer momentum: 174,167 net IN this GW (informational only — not a scoring input); MIDWEEK (Champions League): 25 min, 1G 0A — Fenerbahce 3-2 Liverpool (4 Nov) — did NOT start (Liverpool rotated heavily: Barcola led the line, Isak among the subs); came on 69' and scored almost immediately (headed in a Gakpo cross). Positive for fitness/sharpness (instant impact off the bench) but confirms Slot is willing to rest him in Europe — watch whether that extends to PL squad rotation, though no sign of that yet given he's been a PL starter since arriving.",
+            "confidence": "low",
+            "p_full_involvement": 0.854,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        },
+        "411": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 10 (H, CS prob 37%, attack x1.08); strong attacking rate (2.92 pts/90); MIDWEEK (Champions League): 90 min, 1G 0A — RB Leipzig 2-3 Man City (4 Nov) — started, full 90, scored (78', teed up by Anderson's cross). No fitness/rotation concern at all — fully trusted and still scoring in both competitions.",
+            "confidence": "high",
+            "p_full_involvement": 0.971,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 10 (H, CS prob 39%, attack x1.01); strong attacking rate (2.92 pts/90); MIDWEEK (Champions League): 90 min, 1G 0A — RB Leipzig 2-3 Man City (4 Nov) — started, full 90, scored (78', teed up by Anderson's cross). No fitness/rotation concern at all — fully trusted and still scoring in both competitions.",
+            "confidence": "high",
+            "p_full_involvement": 0.971,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        }
+      }
+    },
+    "current_news_overrides_yaml_text": {
+      "379": "  379:  # Isak (Liverpool)\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 25\n        gameweek: 10\n        goals: 1\n        assists: 0\n        note: \"Fenerbahce 3-2 Liverpool (4 Nov) — did NOT start (Liverpool rotated heavily: Barcola led the line, Isak among the subs); came on 69' and scored almost immediately (headed in a Gakpo cross). Positive for fitness/sharpness (instant impact off the bench) but confirms Slot is willing to rest him in Europe — watch whether that extends to PL squad rotation, though no sign of that yet given he's been a PL starter since arriving.\"\n        source: \"ESPN matchstats, gameId 401915382, 4 Nov 2026\"\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 12\n        goals: 2\n        assists: 0\n        note: \"Club Brugge 0-3 Liverpool (25 Nov) — started, full 90 this time (no rotation), brace (13', 82'). Genuinely excellent current form heading into GW12 (away at Everton).\"\n        source: \"ESPN scoreboard, 25 Nov 2026\"",
+      "411": "  411:  # Haaland (Man City)\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 10\n        goals: 1\n        assists: 0\n        note: \"RB Leipzig 2-3 Man City (4 Nov) — started, full 90, scored (78', teed up by Anderson's cross). No fitness/rotation concern at all — fully trusted and still scoring in both competitions.\"\n        source: \"ESPN matchstats, gameId 401915306, 4 Nov 2026\""
+    }
+  },
+  "12": {
+    "selected_report": "report_gw11_20261127_170522.json",
+    "margin_minutes_report_to_deadline": 86.2,
+    "real_deadline_utc": "2026-11-27T18:30:00+00:00",
+    "events": [
+      {
+        "type": "lineup_xi",
+        "players": [
+          15,
+          427
+        ]
+      }
+    ],
+    "report_history": {
+      "n_reports_this_gw": 2,
+      "earliest_file": "report_gw11_20261127_170010.json",
+      "earliest_generated_at": "2026-11-27T16:58:54",
+      "selected_file": "report_gw11_20261127_170522.json",
+      "selected_generated_at": "2026-11-27T17:03:49",
+      "players": {
+        "15": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 15 (H, CS prob 27%, attack x0.89); strong attacking rate (1.56 pts/90); MIDWEEK (Champions League): 12 min, no goal involvement — Slavia Prague 1-2 Arsenal (4 Nov) — did NOT start (Arteta rotated with Rice/Zubimendi/Merino/Eze/Madueke/Gyökeres ahead of him); came on for Gyökeres in the 78th minute, one blocked shot attempt (82', 0.08 xG), no goal involvement. Pure rotation in a game Arsenal controlled (2-1 up by his introduction) — not a form or fitness concern, but confirms he's not an automatic Europe starter right now.",
+            "confidence": "high",
+            "p_full_involvement": 0.932,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 15 (H, CS prob 27%, attack x0.89); strong attacking rate (1.56 pts/90); MIDWEEK (Champions League): 12 min, no goal involvement — Slavia Prague 1-2 Arsenal (4 Nov) — did NOT start (Arteta rotated with Rice/Zubimendi/Merino/Eze/Madueke/Gyökeres ahead of him); came on for Gyökeres in the 78th minute, one blocked shot attempt (82', 0.08 xG), no goal involvement. Pure rotation in a game Arsenal controlled (2-1 up by his introduction) — not a form or fitness concern, but confirms he's not an automatic Europe starter right now.",
+            "confidence": "high",
+            "p_full_involvement": 0.932,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": null,
+              "source": null
+            }
+          }
+        },
+        "427": {
+          "earliest": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 4 (H, CS prob 8%, attack x0.98); strong attacking rate (1.94 pts/90); transfer momentum: 120,170 net OUT this GW (informational only — not a scoring input); MIDWEEK (Champions League): 90 min, no goal involvement — Man Utd 3-2 AS Roma (3 Nov) — started, played the full 90, one shot off target (59', 0.41 xG), no goal/assist. United won, snapping back from the midweek doom-loop context flagged a couple of weeks ago (Bruno scored a penalty, Cunha scored 3). Encouraging context for Mbeumo's upcoming PL fixtures even without a personal return here.",
+            "confidence": "medium",
+            "p_full_involvement": 0.855,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": "MANAGERIAL CHANGE 12 Nov 2026: Man Utd sacked Michael Carrick and confirmed Mauricio Pochettino as his replacement (announced 13 Nov, officially started 18 Nov). Pochettino's first match in charge is United's GW11 fixture — away at Liverpool, 22 Nov — which is Mbeumo's own GW11 game. No data exists yet on how Pochettino will use the squad or whether Mbeumo's role/position changes under him, so treat the model's GW11 (and near-term) projection for Mbeumo as carrying more uncertainty than the number alone shows — a brand-new manager's first game is exactly the kind of thing this model structurally can't price in yet. Re-assess once 1-2 games of actual data exist under the new manager.",
+              "source": "Sky Sports/ITV/Al Jazeera/BeIN (Carrick sacking + Pochettino appointment), 12-13 Nov 2026"
+            }
+          },
+          "selected": {
+            "owned_status": "a",
+            "owned_news": null,
+            "reasoning": "vs team 4 (H, CS prob 8%, attack x0.98); strong attacking rate (1.94 pts/90); transfer momentum: 120,170 net OUT this GW (informational only — not a scoring input); MIDWEEK (Champions League): 90 min, no goal involvement — Man Utd 3-2 AS Roma (3 Nov) — started, played the full 90, one shot off target (59', 0.41 xG), no goal/assist. United won, snapping back from the midweek doom-loop context flagged a couple of weeks ago (Bruno scored a penalty, Cunha scored 3). Encouraging context for Mbeumo's upcoming PL fixtures even without a personal return here.",
+            "confidence": "medium",
+            "p_full_involvement": 0.855,
+            "news_override_applied": {
+              "status": null,
+              "chance_of_playing_override": null,
+              "role_note": null,
+              "role_direction": null,
+              "set_piece_note": null,
+              "note": "MANAGERIAL CHANGE 12 Nov 2026: Man Utd sacked Michael Carrick and confirmed Mauricio Pochettino as his replacement (announced 13 Nov, officially started 18 Nov). Pochettino's first match in charge is United's GW11 fixture — away at Liverpool, 22 Nov — which is Mbeumo's own GW11 game. No data exists yet on how Pochettino will use the squad or whether Mbeumo's role/position changes under him, so treat the model's GW11 (and near-term) projection for Mbeumo as carrying more uncertainty than the number alone shows — a brand-new manager's first game is exactly the kind of thing this model structurally can't price in yet. Re-assess once 1-2 games of actual data exist under the new manager.",
+              "source": "Sky Sports/ITV/Al Jazeera/BeIN (Carrick sacking + Pochettino appointment), 12-13 Nov 2026"
+            }
+          }
+        }
+      }
+    },
+    "current_news_overrides_yaml_text": {
+      "15": "  15:  # Ødegaard\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 4\n        goals: 1\n        assists: 0\n        note: \"Scored the only goal (75', struck from edge of box), 6 key passes, 9.0-9.1 match rating, led the pitch in touches/chances created/line-breaking passes vs Napoli\"\n        source: \"https://theanalyst.com/articles/napoli-vs-arsenal-stats-champions-league-09-2026\"\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 8\n        goals: 0\n        assists: 1\n        note: \"Bayern Munich 2-2 Arsenal (21 Oct) — assisted Eze's opening goal (25'), described as 'one of the protagonists of the match', extended Arsenal's CL league-phase unbeaten run to 15. A genuinely good, involved display — relevant given the recent PL anonymity concern (quiet vs Leeds/Forest).\"\n        source: \"arsenal.com, goal.com, yardbarker — 21-22 Oct 2026\"\n      - competition: \"Champions League\"\n        minutes: 12\n        gameweek: 10\n        goals: 0\n        assists: 0\n        note: \"Slavia Prague 1-2 Arsenal (4 Nov) — did NOT start (Arteta rotated with Rice/Zubimendi/Merino/Eze/Madueke/Gyökeres ahead of him); came on for Gyökeres in the 78th minute, one blocked shot attempt (82', 0.08 xG), no goal involvement. Pure rotation in a game Arsenal controlled (2-1 up by his introduction) — not a form or fitness concern, but confirms he's not an automatic Europe starter right now.\"\n        source: \"ESPN matchstats, gameId 401915381, 4 Nov 2026\"",
+      "427": "  427:  # Mbeumo (Man Utd)\n    note: \"MANAGERIAL CHANGE 12 Nov 2026: Man Utd sacked Michael Carrick and confirmed Mauricio Pochettino as his replacement (announced 13 Nov, officially started 18 Nov). Pochettino's first match in charge is United's GW11 fixture — away at Liverpool, 22 Nov — which is Mbeumo's own GW11 game. No data exists yet on how Pochettino will use the squad or whether Mbeumo's role/position changes under him, so treat the model's GW11 (and near-term) projection for Mbeumo as carrying more uncertainty than the number alone shows — a brand-new manager's first game is exactly the kind of thing this model structurally can't price in yet. Re-assess once 1-2 games of actual data exist under the new manager.\"\n    source: \"Sky Sports/ITV/Al Jazeera/BeIN (Carrick sacking + Pochettino appointment), 12-13 Nov 2026\"\n    midweek_appearances:\n      - competition: \"Champions League\"\n        minutes: 85\n        gameweek: 8\n        goals: 0\n        assists: 0\n        note: \"Como 4-1 Man Utd (21 Oct) — started, subbed off 85' (Lacey on), no goal involvement. United well beaten (Nico Paz x2, Douvikas, Ramón; Zirkzee grabbed a stoppage-time consolation after Mbeumo was off). Part of a genuinely alarming run for the club (now well beyond the 5-game winless streak flagged a couple of weeks ago) — not Mbeumo's individual numbers being bad specifically, but squad-wide confidence/service looks shaky heading into GW8 vs Bournemouth (H).\"\n        source: \"ESPN/Fotmob/101greatgoals/Yahoo, 21 Oct 2026\"\n      - competition: \"Champions League\"\n        minutes: 90\n        gameweek: 10\n        goals: 0\n        assists: 0\n        note: \"Man Utd 3-2 AS Roma (3 Nov) — started, played the full 90, one shot off target (59', 0.41 xG), no goal/assist. United won, snapping back from the midweek doom-loop context flagged a couple of weeks ago (Bruno scored a penalty, Cunha scored 3). Encouraging context for Mbeumo's upcoming PL fixtures even without a personal return here.\"\n        source: \"ESPN matchstats, gameId 401915308, 3 Nov 2026\""
+    }
+  }
+}
