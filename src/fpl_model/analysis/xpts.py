@@ -23,7 +23,7 @@ from fpl_model.analysis.team_strength import TeamStrengthResult
 from fpl_model.config import AppConfig, FormWeights
 from fpl_model.constants import DEFCON_TRACKED_SEASON_LABELS, ELEMENT_TYPE_ID_TO_POSITION
 from fpl_model.data.scoring_rules import DEFCON_THRESHOLD, ScoringRules
-from fpl_model.report.news_overrides import NewsOverride
+from fpl_model.report.news_overrides import MidweekAppearance, NewsOverride
 from fpl_model.storage import repository
 
 CLEAN_SHEET_BASE_RATE = 0.30
@@ -66,6 +66,30 @@ DOUBTFUL_DEFAULT_CHANCE = 0.5
 # (subbed a little early/late) and genuine rotation risk.
 MINUTES_VOLATILITY_NOTABLE_STDEV = 25.0
 MINUTES_VOLATILITY_MIN_GAMES = 3
+# Confidence tier thresholds — reuses the volatility/sample-size constants
+# above as the "low" cutoffs (same noisy-estimate reasoning) plus an
+# availability floor, since a genuine fitness doubt is definitionally a
+# noisier bet regardless of how settled the minutes pattern looks otherwise.
+CONFIDENCE_LOW_P_AVAILABLE = 0.75
+CONFIDENCE_HIGH_STDEV = 12.0
+CONFIDENCE_HIGH_MIN_GAMES = 4
+CONFIDENCE_HIGH_P_AVAILABLE = 0.95
+# Minutes-share prior-divergence discount (see _minutes_reliability) — how
+# big a gap between the multi-season prior and this season's actual share
+# counts as "the prior stopped describing this player" (0.35 = e.g. a prior
+# built on an 85% share vs a 50% actual share so far), how many of this
+# season's games are needed before trusting that gap over noise, and how
+# much of the gap to actually close (0.5 = halfway, not a full override —
+# the old prior still carries some signal, just not full trust).
+PRIOR_DIVERGENCE_THRESHOLD = 0.35
+PRIOR_DIVERGENCE_MIN_GAMES = 3
+PRIOR_DIVERGENCE_DISCOUNT = 0.5
+# How many gameweeks a manually-logged midweek (non-PL) appearance stays
+# folded into the rate blend before it's treated as expired — without this,
+# a one-off cup cameo would silently keep inflating every future
+# prediction forever, since nothing else ever removes it from
+# news_overrides.yaml automatically (see memory: fpl-model-project).
+MIDWEEK_RELEVANCE_WINDOW_GAMES = 2
 # Below this, net gameweek transfer activity isn't worth mentioning — informational
 # only (see memory: fpl-model-project), it never touches `total`, so this only
 # affects whether a reasoning line gets printed, not any score.
@@ -74,6 +98,20 @@ TRANSFER_MOMENTUM_NOTABLE_THRESHOLD = 50_000
 # memory: fpl-model-project, the Guéhi discussion) — modest by design, this
 # nudges the attacking rate rather than overriding the statistical estimate.
 ROLE_DIRECTION_ATTACK_MULTIPLIER = {"more_attacking": 1.15, "more_defensive": 0.85}
+# How much of a same-team, same-position teammate's likely-vacated minutes
+# get redistributed to this player's involvement estimate (see memory:
+# fpl-model-project — the Konsa/Mosquera case that surfaced this: Mosquera
+# going from a nailed 2nd-choice CB to a 50% doubt should lift Konsa's
+# expected involvement NOW, from the news itself, not several gameweeks
+# later once his own in-season minutes sample catches up). Deliberately a
+# partial (not 1:1) transfer — a likely direct backup isn't guaranteed the
+# exact same minutes a settled starter had. This is a generic mechanism that
+# runs for every player/team/position, not a Konsa-specific patch.
+BACKUP_BOOST_SENSITIVITY = 0.6
+# Below this, the boost isn't worth a reasoning line — keeps normal-week
+# noise (everyone's usually ~100% available) out of the explanation text.
+BACKUP_BOOST_NOTABLE_THRESHOLD = 0.05
+RECENT_MINUTES_SHARE_GAMES = 4
 
 
 @dataclass
@@ -99,6 +137,7 @@ class XptsBreakdown:
     minutes_stdev: float
     transfers_in_event: int
     transfers_out_event: int
+    confidence: str
 
 
 def _attacking_points_rate_for_season(row: sqlite3.Row, position: str, scoring: ScoringRules) -> float:
@@ -118,6 +157,17 @@ def _attacking_points_rate_for_season(row: sqlite3.Row, position: str, scoring: 
     return scoring.attacking_points(position, xg, xa) / (row["minutes"] / 90)
 
 
+def _midweek_attacking_row(m: MidweekAppearance) -> dict:
+    # xG/xA preferred over actual goals/assists when known — same
+    # mean-reverting-signal reasoning as _attacking_points_rate_for_season's
+    # own PL fallback, applied consistently to manually-logged games too.
+    return {
+        "minutes": m.minutes,
+        "expected_goals": m.expected_goals if m.expected_goals is not None else m.goals,
+        "expected_assists": m.expected_assists if m.expected_assists is not None else m.assists,
+    }
+
+
 def _attacking_rate_per90(
     conn: sqlite3.Connection,
     player_id: int,
@@ -125,24 +175,42 @@ def _attacking_rate_per90(
     scoring: ScoringRules,
     weights: FormWeights,
     history_past_seasons: dict[str, sqlite3.Row],
+    midweek_appearances: list[MidweekAppearance] | None = None,
 ) -> tuple[float, int]:
+    midweek_appearances = midweek_appearances or []
     last_rate = multi_season_prior_rate(
         history_past_seasons, lambda row: _attacking_points_rate_for_season(row, position, scoring)
     )
     last_rate = last_rate if last_rate is not None else 0.0
 
+    # Non-PL appearances (Champions League, cups, internationals — see
+    # MidweekAppearance's docstring) folded into the season-to-date rate at
+    # the SAME per-90 weighting as PL minutes, not discounted for being a
+    # "lesser" competition — FPL's own season snapshot only covers PL
+    # matches, so this is the only path this output reaches the model at
+    # all (see memory: fpl-model-project, the Rogers/Ødegaard case).
     snap = repository.get_latest_snapshot_for_player(conn, player_id)
-    if snap is not None and (snap["minutes"] or 0) > 0:
-        season_rate = scoring.attacking_points(position, snap["expected_goals"] or 0.0, snap["expected_assists"] or 0.0) / (
-            snap["minutes"] / 90
+    midweek_minutes = sum(m.minutes for m in midweek_appearances)
+    midweek_points = sum(
+        scoring.attacking_points(
+            position, m.expected_goals if m.expected_goals is not None else m.goals,
+            m.expected_assists if m.expected_assists is not None else m.assists,
         )
-    else:
-        season_rate = 0.0
+        for m in midweek_appearances
+    )
+    snap_minutes = (snap["minutes"] or 0) if snap is not None else 0
+    snap_points = (
+        scoring.attacking_points(position, snap["expected_goals"] or 0.0, snap["expected_assists"] or 0.0)
+        if snap is not None and snap_minutes > 0
+        else 0.0
+    )
+    total_minutes = snap_minutes + midweek_minutes
+    season_rate = (snap_points + midweek_points) / (total_minutes / 90) if total_minutes > 0 else 0.0
 
     all_rows = repository.get_player_gw_history_all(conn, player_id)
     played_rows = [r for r in all_rows if (r["minutes"] or 0) > 0]
-    n = len(played_rows)
-    recent_rows = played_rows[-6:]
+    n = len(played_rows) + len(midweek_appearances)
+    recent_rows = (played_rows[-6:] + [_midweek_attacking_row(m) for m in midweek_appearances])[-6:]
     recent_minutes = sum((r["minutes"] or 0) for r in recent_rows)
     recent_points = sum(
         scoring.attacking_points(position, r["expected_goals"] or 0.0, r["expected_assists"] or 0.0) for r in recent_rows
@@ -189,6 +257,7 @@ def _defcon_rate_per90(
     player_id: int,
     history_past_seasons: dict[str, sqlite3.Row],
     weights: FormWeights,
+    midweek_appearances: list[MidweekAppearance] | None = None,
 ) -> tuple[float, int]:
     """Blended DEFCON actions-per-90, multi-season prior / this season / recent —
     same purple-patch discipline as attacking rate, and now the SAME KIND of
@@ -219,14 +288,24 @@ def _defcon_rate_per90(
     )
     last_rate = last_rate if last_rate is not None else 0.0
 
+    # Only appearances where defensive output was actually researched and
+    # logged count here — an entry that only records minutes/goals (DEFCON
+    # unknown) is correctly excluded rather than silently treated as 0
+    # defensive actions, which would understate a defender's rate for a
+    # game nobody checked the tackle/interception count on.
+    midweek_dc = [m for m in (midweek_appearances or []) if m.defensive_contribution is not None]
+
     all_rows = repository.get_player_gw_history_all(conn, player_id)
     played_rows = [r for r in all_rows if (r["minutes"] or 0) > 0]
-    n = len(played_rows)
-    season_minutes = sum((r["minutes"] or 0) for r in played_rows)
-    season_dc = sum((r["defensive_contribution"] or 0) for r in played_rows)
+    n = len(played_rows) + len(midweek_dc)
+    season_minutes = sum((r["minutes"] or 0) for r in played_rows) + sum(m.minutes for m in midweek_dc)
+    season_dc = sum((r["defensive_contribution"] or 0) for r in played_rows) + sum(
+        m.defensive_contribution for m in midweek_dc
+    )
     season_rate = season_dc / (season_minutes / 90) if season_minutes > 0 else 0.0
 
-    recent_rows = played_rows[-6:]
+    midweek_dc_rows = [{"minutes": m.minutes, "defensive_contribution": m.defensive_contribution} for m in midweek_dc]
+    recent_rows = (played_rows[-6:] + midweek_dc_rows)[-6:]
     recent_minutes = sum((r["minutes"] or 0) for r in recent_rows)
     recent_dc = sum((r["defensive_contribution"] or 0) for r in recent_rows)
     recent_rate = recent_dc / (recent_minutes / 90) if recent_minutes > 0 else 0.0
@@ -369,12 +448,107 @@ def _minutes_reliability(
         # this season's own share rather than a punitive 0, which would wrongly
         # drag down a player who's actually nailed on but has no history yet.
         last_share = season_share
+    elif n_team_games >= PRIOR_DIVERGENCE_MIN_GAMES and abs(season_share - last_share) >= PRIOR_DIVERGENCE_THRESHOLD:
+        # The multi-season prior no longer describes this player's actual
+        # role once there's a real this-season sample to check it against —
+        # most commonly a club change (FPL's history API doesn't expose a
+        # per-season team, so a transfer can't be detected directly; see
+        # memory: fpl-model-project, the Konsa case — an Aston Villa minutes
+        # prior doesn't describe an Arsenal squad role), but the same logic
+        # covers any other reason a player's old pattern stopped applying
+        # (new manager, recovering from a long injury, etc.) without needing
+        # to know the cause. Partial discount, not a full override — the
+        # prior still carries some information, just not full trust.
+        last_share = last_share + PRIOR_DIVERGENCE_DISCOUNT * (season_share - last_share)
 
     recent_rows = all_rows[-4:]
     recent_share = sum((r["minutes"] or 0) for r in recent_rows) / (len(recent_rows) * 90) if recent_rows else season_share
 
     blend = blend_rate(last_share, season_share, recent_share, n_team_games, weights)
     return max(MIN_MINUTES_FACTOR, min(1.0, blend.blended_rate)), n_team_games
+
+
+def _recent_minutes_share(conn: sqlite3.Connection, player_id: int, n: int = RECENT_MINUTES_SHARE_GAMES) -> float:
+    """Share of available minutes played over this player's last n team
+    games — how involved they've ACTUALLY been lately, independent of the
+    multi-season prior. Used both inside _minutes_reliability's blend and as
+    the weighting signal for _positional_backup_boost below (a teammate's
+    vacated minutes should flow toward whoever's already been getting game
+    time, not toward a 4th-choice player who hasn't kicked a ball)."""
+    all_rows = repository.get_player_gw_history_all(conn, player_id)
+    recent_rows = all_rows[-n:]
+    if not recent_rows:
+        return 0.0
+    return sum((r["minutes"] or 0) for r in recent_rows) / (len(recent_rows) * 90)
+
+
+def _own_p_available(snap: sqlite3.Row, news_override: NewsOverride | None) -> float:
+    chance = snap["chance_of_playing_next_round"]
+    p_available = 1.0 if chance is None else max(0.0, min(1.0, chance / 100))
+    if news_override is not None:
+        if news_override.status == "out":
+            return 0.0
+        if news_override.chance_of_playing_override is not None:
+            return max(0.0, min(1.0, news_override.chance_of_playing_override / 100))
+        if news_override.status == "doubtful":
+            return DOUBTFUL_DEFAULT_CHANCE
+    return p_available
+
+
+def _positional_backup_boost(
+    conn: sqlite3.Connection,
+    player_id: int,
+    team_id: int,
+    element_type: int,
+    own_recent_share: float,
+    news_overrides: dict[int, NewsOverride] | None = None,
+) -> float:
+    """Redistributes part of a same-team, same-position teammate's likely-
+    vacated minutes to this player's involvement estimate, weighted by how
+    much game time each of them has already been getting. Runs for every
+    player/team/position every gameweek — not specific to any one injury
+    situation — so a manager shuffling their back line, midfield, or attack
+    due to any teammate's fitness doubt is picked up automatically instead
+    of waiting for it to show up in this player's own minutes sample several
+    gameweeks later.
+
+    own_recent_share == 0 (hasn't played lately) returns 0 immediately: a
+    boost should go to the established next-in-line player, not get spread
+    onto fringe squad players who haven't had a sniff."""
+    if own_recent_share <= 0:
+        return 0.0
+    news_overrides = news_overrides or {}
+    peers = repository.get_latest_team_position_snapshots(conn, team_id, element_type)
+
+    # Candidacy weight = share * (1 - share): peaks for an established
+    # rotation/backup player (proven they can play, AND has room left before
+    # hitting a nailed-on 100% share), and naturally goes to ~0 both for a
+    # fringe player who hasn't played (share -> 0, no proven candidacy) and
+    # for an already-nailed starter (share -> 1, no room to absorb more
+    # minutes) — so a teammate's own fully-secure starters don't dilute the
+    # redistribution just for sharing their position group.
+    own_weight = own_recent_share * (1 - own_recent_share)
+    if own_weight <= 0:
+        return 0.0
+
+    vacated = 0.0
+    peer_weight_total = 0.0
+    for peer in peers:
+        peer_id = peer["player_id"]
+        if peer_id == player_id:
+            continue
+        peer_recent_share = _recent_minutes_share(conn, peer_id)
+        if peer_recent_share <= 0:
+            continue
+        peer_p_available = _own_p_available(peer, news_overrides.get(peer_id))
+        vacated += peer_recent_share * (1 - peer_p_available)
+        peer_weight_total += peer_recent_share * (1 - peer_recent_share)
+
+    if vacated <= 0:
+        return 0.0
+    total_weight = own_weight + peer_weight_total
+    this_player_weight = own_weight / total_weight
+    return BACKUP_BOOST_SENSITIVITY * vacated * this_player_weight
 
 
 def _minutes_stdev_this_season(conn: sqlite3.Connection, player_id: int) -> tuple[float, int]:
@@ -390,6 +564,23 @@ def _minutes_stdev_this_season(conn: sqlite3.Connection, player_id: int) -> tupl
     if n < 2:
         return 0.0, n
     return statistics.pstdev(minutes), n
+
+
+def _confidence_tier(minutes_stdev: float, minutes_stdev_n: int, p_available: float, n_team_games: int) -> str:
+    """How much to trust THIS SPECIFIC point estimate — separate from the
+    xPts number itself. A volatile-minutes player or a genuine fitness
+    doubt can carry the same expected value as a nailed starter while
+    being a much noisier bet, which matters most for captaincy: two players
+    projected at the same xPts aren't the same bet if one is a coin-flip
+    starter and the other's undroppable (see memory: fpl-model-project)."""
+    is_low_sample = n_team_games < MINUTES_VOLATILITY_MIN_GAMES
+    is_volatile = minutes_stdev_n >= MINUTES_VOLATILITY_MIN_GAMES and minutes_stdev >= MINUTES_VOLATILITY_NOTABLE_STDEV
+    is_doubtful = p_available < CONFIDENCE_LOW_P_AVAILABLE
+    if is_low_sample or is_volatile or is_doubtful:
+        return "low"
+    if n_team_games >= CONFIDENCE_HIGH_MIN_GAMES and minutes_stdev < CONFIDENCE_HIGH_STDEV and p_available >= CONFIDENCE_HIGH_P_AVAILABLE:
+        return "high"
+    return "medium"
 
 
 def _clean_sheet_probability(own_defense_index: float, opp_attack_index: float) -> float:
@@ -421,9 +612,18 @@ def compute_player_xpts_gw(
     team_id = snap["team_id"]
 
     history_past_seasons = repository.get_player_history_past_seasons(conn, player_id, RECENT_SEASON_LABELS)
-    attacking_rate, n = _attacking_rate_per90(conn, player_id, position, scoring, weights, history_past_seasons)
+    all_midweek_appearances = news_override.midweek_appearances if news_override is not None else []
+    # Expire midweek appearances after a few gameweeks rather than letting a
+    # one-off cup cameo permanently inflate every future prediction (see
+    # MidweekAppearance's docstring / memory: fpl-model-project).
+    midweek_appearances = [
+        m for m in all_midweek_appearances if gameweek - m.gameweek <= MIDWEEK_RELEVANCE_WINDOW_GAMES
+    ]
+    attacking_rate, n = _attacking_rate_per90(
+        conn, player_id, position, scoring, weights, history_past_seasons, midweek_appearances
+    )
     bonus_rate = _bonus_rate_per90(conn, player_id, weights, history_past_seasons, n)
-    defcon_per90, _ = _defcon_rate_per90(conn, player_id, history_past_seasons, weights)
+    defcon_per90, _ = _defcon_rate_per90(conn, player_id, history_past_seasons, weights, midweek_appearances)
     defcon_threshold = DEFCON_THRESHOLD.get(position)
     defcon_rate = _poisson_p_at_least(defcon_per90, defcon_threshold) if defcon_threshold else 0.0
     card_rate = _card_rate_per90(conn, player_id, scoring)
@@ -435,9 +635,23 @@ def compute_player_xpts_gw(
         news_reasoning.append(f"NEWS: {news_override.role_note}")
     if news_override is not None and news_override.set_piece_note:
         news_reasoning.append(f"NEWS (set-piece): {news_override.set_piece_note}")
+    for m in midweek_appearances:
+        comp = m.competition or "midweek"
+        output = f"{m.goals}G {m.assists}A" if (m.goals or m.assists) else "no goal involvement"
+        news_reasoning.append(f"MIDWEEK ({comp}): {m.minutes} min, {output}{f' — {m.note}' if m.note else ''}")
 
     minutes_factor, n_team_games = _minutes_reliability(conn, player_id, history_past_seasons, weights)
     minutes_stdev, minutes_stdev_n = _minutes_stdev_this_season(conn, player_id)
+
+    own_recent_share = _recent_minutes_share(conn, player_id)
+    backup_boost = _positional_backup_boost(conn, player_id, team_id, snap["element_type"], own_recent_share)
+    if backup_boost > 0:
+        minutes_factor = min(1.0, minutes_factor + backup_boost)
+        if backup_boost >= BACKUP_BOOST_NOTABLE_THRESHOLD:
+            news_reasoning.append(
+                f"involvement +{backup_boost:.0%} — a same-position teammate's reduced availability opens up minutes"
+            )
+
     chance = snap["chance_of_playing_next_round"]
     p_available = 1.0 if chance is None else max(0.0, min(1.0, chance / 100))
     if news_override is not None:
@@ -476,7 +690,12 @@ def compute_player_xpts_gw(
             if i == 0:
                 is_home, opponent_id = fx_is_home, fx_opponent
             opp_strength = team_strength.get(fx_opponent)
-            opp_attack_index = opp_strength.attack_index if opp_strength else 0.0
+            # blended_attack_index/blended_defense_index (season-long +
+            # rolling recent-form window, see team_strength.py) rather than
+            # the season-only attack_index/defense_index — a team that's
+            # genuinely hot or cold right now should move this fixture's
+            # projection, not just its eventual season total.
+            opp_attack_index = opp_strength.blended_attack_index if opp_strength else 0.0
             # Venue-adjusted terms: our defense uses its home rating when we're
             # at home (away rating otherwise); the opponent's attack uses the
             # opposite venue from theirs, since they're playing the away leg
@@ -485,7 +704,7 @@ def compute_player_xpts_gw(
             opp_attack_venue = opp_strength.attack_index_away if (opp_strength and fx_is_home) else (
                 opp_strength.attack_index_home if opp_strength else 0.0
             )
-            own_defense_adj = own_strength.defense_index + HOME_AWAY_INDEX_WEIGHT * own_defense_venue
+            own_defense_adj = own_strength.blended_defense_index + HOME_AWAY_INDEX_WEIGHT * own_defense_venue
             opp_attack_adj = opp_attack_index + HOME_AWAY_INDEX_WEIGHT * opp_attack_venue
             cs_prob = _clean_sheet_probability(own_defense_adj, opp_attack_adj)
             expected_clean_sheets += cs_prob
@@ -497,13 +716,13 @@ def compute_player_xpts_gw(
             # defense and when their own team is creating well right now, both
             # venue-adjusted the same way as above. Real underlying numbers per
             # team/fixture, not a categorical "away form" or "big club" label.
-            opp_defense_index = opp_strength.defense_index if opp_strength else 0.0
+            opp_defense_index = opp_strength.blended_defense_index if opp_strength else 0.0
             opp_defense_venue = opp_strength.defense_index_away if (opp_strength and fx_is_home) else (
                 opp_strength.defense_index_home if opp_strength else 0.0
             )
             opp_defense_adj = opp_defense_index + HOME_AWAY_INDEX_WEIGHT * opp_defense_venue
             own_attack_venue = own_strength.attack_index_home if fx_is_home else own_strength.attack_index_away
-            own_attack_adj = own_strength.attack_index + HOME_AWAY_INDEX_WEIGHT * own_attack_venue
+            own_attack_adj = own_strength.blended_attack_index + HOME_AWAY_INDEX_WEIGHT * own_attack_venue
             attack_multiplier = (
                 1.0
                 - ATTACK_OPPONENT_DEFENSE_SENSITIVITY * opp_defense_adj
@@ -596,6 +815,7 @@ def compute_player_xpts_gw(
         minutes_stdev=round(minutes_stdev, 1),
         transfers_in_event=transfers_in_event,
         transfers_out_event=transfers_out_event,
+        confidence=_confidence_tier(minutes_stdev, minutes_stdev_n, p_available, n_team_games),
     )
 
 

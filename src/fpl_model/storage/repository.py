@@ -189,11 +189,38 @@ def get_latest_player_snapshots(conn: sqlite3.Connection) -> list[sqlite3.Row]:
     ).fetchall()
 
 
+def get_latest_team_position_snapshots(conn: sqlite3.Connection, team_id: int, element_type: int) -> list[sqlite3.Row]:
+    """Every player at this club in this position (GK/DEF/MID/FWD), each at
+    their own latest snapshot — used to find a player's same-position
+    teammates for the positional-backup involvement boost (see xpts.py:
+    _positional_backup_boost)."""
+    return conn.execute(
+        """
+        SELECT ps.* FROM player_snapshots ps
+        INNER JOIN (
+            SELECT player_id, MAX(gameweek) AS max_gw FROM player_snapshots GROUP BY player_id
+        ) latest ON ps.player_id = latest.player_id AND ps.gameweek = latest.max_gw
+        WHERE ps.team_id = ? AND ps.element_type = ?
+        """,
+        (team_id, element_type),
+    ).fetchall()
+
+
 def get_latest_snapshot_for_player(conn: sqlite3.Connection, player_id: int) -> sqlite3.Row | None:
     return conn.execute(
         "SELECT * FROM player_snapshots WHERE player_id = ? ORDER BY gameweek DESC LIMIT 1",
         (player_id,),
     ).fetchone()
+
+
+def get_player_gw_history_for_gw(conn: sqlite3.Connection, gameweek: int) -> list[sqlite3.Row]:
+    """Every player's actual row for one specific gameweek (minutes,
+    total_points, ...) — used by analysis/backtest.py to grade a past
+    prediction against what actually happened, across the whole player pool
+    at once rather than one player_id at a time."""
+    return conn.execute(
+        "SELECT * FROM player_gw_history WHERE gameweek = ?", (gameweek,)
+    ).fetchall()
 
 
 def get_player_gw_history_first_appearance(conn: sqlite3.Connection, player_id: int) -> sqlite3.Row | None:

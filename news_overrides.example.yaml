@@ -32,6 +32,36 @@
 # note: short human-readable reason (used for any of the above)
 # source: where this came from
 #
+# midweek_appearances: non-Premier-League appearances (Champions League,
+#   Europa, FA Cup, Carabao Cup, internationals) researched manually via
+#   each competition's own site + FotMob/Livescore for underlying numbers —
+#   FPL's own API only covers PL matches, so this is the only way that
+#   output reaches the model. Folded into attacking/DEFCON rate blends at
+#   the SAME per-90 weighting as a PL game, not discounted for being a
+#   "lesser" competition. Deliberately excluded from minutes-reliability/
+#   rotation-risk — cup-tie lineups get rotated in ways that don't predict
+#   Saturday's XI. List of entries, one per game:
+#     competition: free text, e.g. "Champions League"
+#     minutes: required
+#     gameweek: required — the PL gameweek this was logged around (i.e. the
+#       one being predicted at the time). Entries auto-expire once the
+#       current gameweek is more than a couple past this one, so a one-off
+#       cup cameo doesn't silently keep inflating every future prediction —
+#       no need to manually delete old entries, though it's fine to.
+#     goals / assists: default 0 (fine to log a minutes-only entry for a
+#       quiet game — don't guess these if unchecked, just omit them)
+#     expected_goals / expected_assists: optional, preferred over
+#       goals/assists when known (same mean-reverting-signal reasoning as
+#       the rest of the model)
+#     defensive_contribution: optional — DEFCON-relevant actions
+#       (tackles+interceptions+clearances+recoveries, roughly), only
+#       include when actually checked; omitting it excludes this game from
+#       the DEFCON rate rather than assuming zero
+#     note / source
+#   IMPORTANT: no entry for a given week means nobody researched it, NOT
+#   "the player didn't feature" — never backfill a 0-minute entry for a
+#   game just because it wasn't checked.
+#
 # players:
 #   328:
 #     status: doubtful
@@ -43,4 +73,15 @@
 #     role_direction: more_attacking
 #     set_piece_note: "Both chances created were from corners, not open play — treat as dead-ball threat, not confirmed elevated open-play involvement yet"
 #     source: "https://example.com/match-report"
+#   512:
+#     midweek_appearances:
+#       - competition: "Champions League"
+#         minutes: 90
+#         gameweek: 4
+#         goals: 1
+#         assists: 1
+#         expected_goals: 0.8
+#         defensive_contribution: 3
+#         note: "Man of the match performance vs Napoli"
+#         source: "https://fotmob.com/example"
 players: {}
