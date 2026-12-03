@@ -67,7 +67,7 @@ def main(argv: list[str] | None = None) -> int:
 
     scoped_player_ids = list(select_scoped_players(conn, squad_state.current_squad))
     scoring = load_scoring_rules(config)
-    team_strength = team_strength_module.compute_team_strength(conn)
+    team_strength = team_strength_module.compute_team_strength(conn, config.form_weights)
     news_overrides = load_news_overrides(config.news_overrides_path)
     if news_overrides:
         log.info("Applying %d manual news override(s)", len(news_overrides))
