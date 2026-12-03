@@ -1,0 +1,131 @@
+{
+  "lineup": {
+    "diffs_by_gw": {
+      "4": 5,
+      "5": -1,
+      "6": 14,
+      "7": 11,
+      "8": 6,
+      "9": 6,
+      "10": 6,
+      "11": -3,
+      "12": 0
+    },
+    "cumulative_actual_minus_model": 44,
+    "n_better": 6,
+    "n_worse": 2,
+    "n_equal": 1,
+    "sign_test": {
+      "n_nonzero": 8,
+      "favoring_actual": 6,
+      "favoring_model": 2,
+      "p_value": 0.2891
+    },
+    "bootstrap_ci": {
+      "point_estimate": 4.889,
+      "ci_95_low": 1.444,
+      "ci_95_high": 8.444,
+      "excludes_zero": true,
+      "n": 9
+    }
+  },
+  "captaincy": {
+    "diffs_by_gw": {
+      "4": 12,
+      "5": 8,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 12,
+      "11": -6,
+      "12": 0
+    },
+    "cumulative_actual_minus_model": 26,
+    "n_better": 3,
+    "n_worse": 1,
+    "n_equal": 5,
+    "sign_test": {
+      "n_nonzero": 4,
+      "favoring_actual": 3,
+      "favoring_model": 1,
+      "p_value": 0.625
+    },
+    "bootstrap_ci": {
+      "point_estimate": 2.889,
+      "ci_95_low": -0.667,
+      "ci_95_high": 6.667,
+      "excludes_zero": false,
+      "n": 9
+    }
+  },
+  "transfers": {
+    "primary_gameweeks_considered": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "divergent_gameweeks": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "followed_recommendation_gameweeks": [
+      10,
+      11,
+      12
+    ],
+    "next_1": {
+      "diffs": {
+        "5": 6,
+        "6": -6,
+        "7": 0,
+        "8": -1,
+        "9": 1
+      },
+      "cumulative_actual_minus_model": 0,
+      "n_better": 2,
+      "n_worse": 2,
+      "n_equal": 1,
+      "sign_test": {
+        "n_nonzero": 4,
+        "favoring_actual": 2,
+        "favoring_model": 2,
+        "p_value": 1.0
+      }
+    },
+    "next_5": {
+      "diffs": {
+        "5": -16,
+        "6": -3,
+        "7": -6,
+        "8": -11,
+        "9": -4
+      },
+      "cumulative_actual_minus_model": -40,
+      "n_better": 0,
+      "n_worse": 5,
+      "n_equal": 0,
+      "sign_test": {
+        "n_nonzero": 5,
+        "favoring_actual": 0,
+        "favoring_model": 5,
+        "p_value": 0.0625
+      },
+      "bootstrap_ci": {
+        "point_estimate": -8.0,
+        "ci_95_low": -12.6,
+        "ci_95_high": -4.0,
+        "excludes_zero": true,
+        "n": 5
+      }
+    }
+  }
+}

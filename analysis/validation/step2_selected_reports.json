@@ -1,0 +1,72 @@
+{
+  "2": {
+    "file": "report_gw1_20260828_180102.json",
+    "generated_at_local": "2026-08-28T18:00:50",
+    "generated_at_utc": "2026-08-28T17:00:50+00:00",
+    "real_deadline_utc": "2026-08-28T17:30:00+00:00",
+    "margin_minutes": 29.2
+  },
+  "4": {
+    "file": "report_gw3_20260912_095150.json",
+    "generated_at_local": "2026-09-12T09:51:26",
+    "generated_at_utc": "2026-09-12T08:51:26+00:00",
+    "real_deadline_utc": "2026-09-12T12:30:00+00:00",
+    "margin_minutes": 218.6
+  },
+  "5": {
+    "file": "report_gw4_20260917_105444.json",
+    "generated_at_local": "2026-09-17T10:54:20",
+    "generated_at_utc": "2026-09-17T09:54:20+00:00",
+    "real_deadline_utc": "2026-09-18T17:30:00+00:00",
+    "margin_minutes": 1895.7
+  },
+  "6": {
+    "file": "report_gw5_20261009_135734.json",
+    "generated_at_local": "2026-10-09T13:57:19",
+    "generated_at_utc": "2026-10-09T12:57:19+00:00",
+    "real_deadline_utc": "2026-10-10T10:00:00+00:00",
+    "margin_minutes": 1262.7
+  },
+  "7": {
+    "file": "report_gw6_20261014_135002.json",
+    "generated_at_local": "2026-10-14T13:49:30",
+    "generated_at_utc": "2026-10-14T12:49:30+00:00",
+    "real_deadline_utc": "2026-10-17T10:00:00+00:00",
+    "margin_minutes": 4150.5
+  },
+  "8": {
+    "file": "report_gw7_20261023_162538.json",
+    "generated_at_local": "2026-10-23T16:25:09",
+    "generated_at_utc": "2026-10-23T15:25:09+00:00",
+    "real_deadline_utc": "2026-10-23T17:30:00+00:00",
+    "margin_minutes": 124.8
+  },
+  "9": {
+    "file": "report_gw8_20261030_144035.json",
+    "generated_at_local": "2026-10-30T14:40:15",
+    "generated_at_utc": "2026-10-30T14:40:15+00:00",
+    "real_deadline_utc": "2026-10-31T11:00:00+00:00",
+    "margin_minutes": 1219.8
+  },
+  "10": {
+    "file": "report_gw9_20261105_222052.json",
+    "generated_at_local": "2026-11-05T22:20:10",
+    "generated_at_utc": "2026-11-05T22:20:10+00:00",
+    "real_deadline_utc": "2026-11-06T18:30:00+00:00",
+    "margin_minutes": 1209.8
+  },
+  "11": {
+    "file": "report_gw10_20261120_195639.json",
+    "generated_at_local": "2026-11-20T19:55:40",
+    "generated_at_utc": "2026-11-20T19:55:40+00:00",
+    "real_deadline_utc": "2026-11-21T11:00:00+00:00",
+    "margin_minutes": 904.3
+  },
+  "12": {
+    "file": "report_gw11_20261127_170522.json",
+    "generated_at_local": "2026-11-27T17:03:49",
+    "generated_at_utc": "2026-11-27T17:03:49+00:00",
+    "real_deadline_utc": "2026-11-27T18:30:00+00:00",
+    "margin_minutes": 86.2
+  }
+}

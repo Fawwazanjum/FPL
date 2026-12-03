@@ -1,0 +1,1904 @@
+{
+  "sample_sizes": {
+    "primary_pop1_n": 6002,
+    "primary_pop2_n": 1363,
+    "appendix_pop1_n": 620,
+    "appendix_pop2_n": 114,
+    "primary_gameweeks": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "appendix_gameweeks": [
+      2
+    ]
+  },
+  "pooled_pop1": {
+    "pred_model": {
+      "n": 6002,
+      "mae": 1.3394,
+      "rmse": 2.1548,
+      "bias": -0.2311
+    },
+    "pred_l5": {
+      "n": 6002,
+      "mae": 1.212,
+      "rmse": 2.245,
+      "bias": -0.0155
+    },
+    "pred_season": {
+      "n": 6002,
+      "mae": 2.4332,
+      "rmse": 2.9793,
+      "bias": -1.4268
+    },
+    "pred_posavg": {
+      "n": 6002,
+      "mae": 2.6646,
+      "rmse": 3.0154,
+      "bias": -1.6349
+    }
+  },
+  "pooled_pop2": {
+    "pred_model": {
+      "n": 1363,
+      "mae": 2.489,
+      "rmse": 3.2739,
+      "bias": 0.2253
+    },
+    "pred_l5": {
+      "n": 1363,
+      "mae": 2.6814,
+      "rmse": 3.4628,
+      "bias": -0.2066
+    },
+    "pred_season": {
+      "n": 1363,
+      "mae": 2.6863,
+      "rmse": 3.4387,
+      "bias": -0.2582
+    },
+    "pred_posavg": {
+      "n": 1363,
+      "mae": 2.4465,
+      "rmse": 3.3217,
+      "bias": 0.5105
+    }
+  },
+  "appendix_pop1": {
+    "pred_model": {
+      "n": 620,
+      "mae": 1.4835,
+      "rmse": 2.2776,
+      "bias": -0.2764
+    },
+    "pred_l5": {
+      "n": 620,
+      "mae": 1.4713,
+      "rmse": 2.9539,
+      "bias": -0.1454
+    },
+    "pred_season": {
+      "n": 620,
+      "mae": 2.7864,
+      "rmse": 3.5693,
+      "bias": -1.6397
+    },
+    "pred_posavg": {
+      "n": 620,
+      "mae": 2.6886,
+      "rmse": 3.0859,
+      "bias": -1.6397
+    }
+  },
+  "appendix_pop2": {
+    "pred_model": {
+      "n": 114,
+      "mae": 2.5162,
+      "rmse": 3.4726,
+      "bias": 0.3276
+    },
+    "pred_l5": {
+      "n": 114,
+      "mae": 3.5452,
+      "rmse": 4.9461,
+      "bias": -0.4925
+    },
+    "pred_season": {
+      "n": 114,
+      "mae": 3.574,
+      "rmse": 4.9213,
+      "bias": -0.6292
+    },
+    "pred_posavg": {
+      "n": 114,
+      "mae": 2.6878,
+      "rmse": 3.7073,
+      "bias": 0.2556
+    }
+  },
+  "by_gameweek_pop1": {
+    "4": {
+      "n": 656,
+      "pred_model": {
+        "n": 656,
+        "mae": 1.4088,
+        "rmse": 2.2684,
+        "bias": -0.1968
+      },
+      "pred_l5": {
+        "n": 656,
+        "mae": 1.2824,
+        "rmse": 2.3435,
+        "bias": -0.0309
+      },
+      "pred_season": {
+        "n": 656,
+        "mae": 2.5135,
+        "rmse": 3.0826,
+        "bias": -1.4295
+      },
+      "pred_posavg": {
+        "n": 656,
+        "mae": 2.7102,
+        "rmse": 3.088,
+        "bias": -1.5692
+      }
+    },
+    "5": {
+      "n": 659,
+      "pred_model": {
+        "n": 659,
+        "mae": 1.3394,
+        "rmse": 2.2301,
+        "bias": -0.1182
+      },
+      "pred_l5": {
+        "n": 659,
+        "mae": 1.2382,
+        "rmse": 2.3437,
+        "bias": 0.0438
+      },
+      "pred_season": {
+        "n": 659,
+        "mae": 2.4892,
+        "rmse": 3.0946,
+        "bias": -1.3635
+      },
+      "pred_posavg": {
+        "n": 659,
+        "mae": 2.6622,
+        "rmse": 3.0593,
+        "bias": -1.5295
+      }
+    },
+    "6": {
+      "n": 667,
+      "pred_model": {
+        "n": 667,
+        "mae": 1.3139,
+        "rmse": 2.1564,
+        "bias": -0.2198
+      },
+      "pred_l5": {
+        "n": 667,
+        "mae": 1.2314,
+        "rmse": 2.2558,
+        "bias": -0.0692
+      },
+      "pred_season": {
+        "n": 667,
+        "mae": 2.4543,
+        "rmse": 3.021,
+        "bias": -1.5081
+      },
+      "pred_posavg": {
+        "n": 667,
+        "mae": 2.6613,
+        "rmse": 2.9984,
+        "bias": -1.6971
+      }
+    },
+    "7": {
+      "n": 667,
+      "pred_model": {
+        "n": 667,
+        "mae": 1.3366,
+        "rmse": 2.0914,
+        "bias": -0.2754
+      },
+      "pred_l5": {
+        "n": 667,
+        "mae": 1.2286,
+        "rmse": 2.1947,
+        "bias": -0.0625
+      },
+      "pred_season": {
+        "n": 667,
+        "mae": 2.4659,
+        "rmse": 2.9711,
+        "bias": -1.4938
+      },
+      "pred_posavg": {
+        "n": 667,
+        "mae": 2.6707,
+        "rmse": 2.9815,
+        "bias": -1.6845
+      }
+    },
+    "8": {
+      "n": 668,
+      "pred_model": {
+        "n": 668,
+        "mae": 1.3322,
+        "rmse": 2.1053,
+        "bias": -0.2058
+      },
+      "pred_l5": {
+        "n": 668,
+        "mae": 1.2844,
+        "rmse": 2.3197,
+        "bias": 0.0144
+      },
+      "pred_season": {
+        "n": 668,
+        "mae": 2.4776,
+        "rmse": 3.0265,
+        "bias": -1.3772
+      },
+      "pred_posavg": {
+        "n": 668,
+        "mae": 2.6404,
+        "rmse": 2.9719,
+        "bias": -1.6103
+      }
+    },
+    "9": {
+      "n": 669,
+      "pred_model": {
+        "n": 669,
+        "mae": 1.2534,
+        "rmse": 1.9189,
+        "bias": -0.2862
+      },
+      "pred_l5": {
+        "n": 669,
+        "mae": 1.0856,
+        "rmse": 1.9478,
+        "bias": -0.0638
+      },
+      "pred_season": {
+        "n": 669,
+        "mae": 2.3242,
+        "rmse": 2.7873,
+        "bias": -1.463
+      },
+      "pred_posavg": {
+        "n": 669,
+        "mae": 2.5863,
+        "rmse": 2.8757,
+        "bias": -1.7035
+      }
+    },
+    "10": {
+      "n": 670,
+      "pred_model": {
+        "n": 670,
+        "mae": 1.3123,
+        "rmse": 2.0867,
+        "bias": -0.2415
+      },
+      "pred_l5": {
+        "n": 670,
+        "mae": 1.1511,
+        "rmse": 2.1345,
+        "bias": 0.0065
+      },
+      "pred_season": {
+        "n": 670,
+        "mae": 2.3351,
+        "rmse": 2.8452,
+        "bias": -1.3986
+      },
+      "pred_posavg": {
+        "n": 670,
+        "mae": 2.6547,
+        "rmse": 3.007,
+        "bias": -1.6334
+      }
+    },
+    "11": {
+      "n": 672,
+      "pred_model": {
+        "n": 672,
+        "mae": 1.4284,
+        "rmse": 2.3005,
+        "bias": -0.215
+      },
+      "pred_l5": {
+        "n": 672,
+        "mae": 1.2385,
+        "rmse": 2.3554,
+        "bias": 0.0632
+      },
+      "pred_season": {
+        "n": 672,
+        "mae": 2.4402,
+        "rmse": 3.0024,
+        "bias": -1.3483
+      },
+      "pred_posavg": {
+        "n": 672,
+        "mae": 2.7041,
+        "rmse": 3.0635,
+        "bias": -1.5919
+      }
+    },
+    "12": {
+      "n": 674,
+      "pred_model": {
+        "n": 674,
+        "mae": 1.3305,
+        "rmse": 2.2119,
+        "bias": -0.3181
+      },
+      "pred_l5": {
+        "n": 674,
+        "mae": 1.17,
+        "rmse": 2.2817,
+        "bias": -0.0407
+      },
+      "pred_season": {
+        "n": 674,
+        "mae": 2.4021,
+        "rmse": 2.9733,
+        "bias": -1.4585
+      },
+      "pred_posavg": {
+        "n": 674,
+        "mae": 2.692,
+        "rmse": 3.088,
+        "bias": -1.6921
+      }
+    },
+    "2": {
+      "n": 620,
+      "pred_model": {
+        "n": 620,
+        "mae": 1.4835,
+        "rmse": 2.2776,
+        "bias": -0.2764
+      },
+      "pred_l5": {
+        "n": 620,
+        "mae": 1.4713,
+        "rmse": 2.9539,
+        "bias": -0.1454
+      },
+      "pred_season": {
+        "n": 620,
+        "mae": 2.7864,
+        "rmse": 3.5693,
+        "bias": -1.6397
+      },
+      "pred_posavg": {
+        "n": 620,
+        "mae": 2.6886,
+        "rmse": 3.0859,
+        "bias": -1.6397
+      }
+    }
+  },
+  "by_position_pop1": {
+    "GKP": {
+      "pred_model": {
+        "n": 660,
+        "mae": 1.2184,
+        "rmse": 1.8564,
+        "bias": -0.3196
+      },
+      "pred_l5": {
+        "n": 660,
+        "mae": 0.7176,
+        "rmse": 1.6636,
+        "bias": 0.0119
+      },
+      "pred_season": {
+        "n": 660,
+        "mae": 3.1165,
+        "rmse": 3.3329,
+        "bias": -2.4432
+      },
+      "pred_posavg": {
+        "n": 660,
+        "mae": 3.2235,
+        "rmse": 3.378,
+        "bias": -2.5353
+      }
+    },
+    "DEF": {
+      "pred_model": {
+        "n": 1954,
+        "mae": 1.4866,
+        "rmse": 2.2473,
+        "bias": -0.2567
+      },
+      "pred_l5": {
+        "n": 1954,
+        "mae": 1.3823,
+        "rmse": 2.3726,
+        "bias": -0.0939
+      },
+      "pred_season": {
+        "n": 1954,
+        "mae": 2.4971,
+        "rmse": 3.007,
+        "bias": -1.4172
+      },
+      "pred_posavg": {
+        "n": 1954,
+        "mae": 2.8,
+        "rmse": 3.0932,
+        "bias": -1.6613
+      }
+    },
+    "MID": {
+      "pred_model": {
+        "n": 2679,
+        "mae": 1.2871,
+        "rmse": 2.1129,
+        "bias": -0.2419
+      },
+      "pred_l5": {
+        "n": 2679,
+        "mae": 1.2166,
+        "rmse": 2.2493,
+        "bias": 0.0117
+      },
+      "pred_season": {
+        "n": 2679,
+        "mae": 2.2241,
+        "rmse": 2.8526,
+        "bias": -1.225
+      },
+      "pred_posavg": {
+        "n": 2679,
+        "mae": 2.4118,
+        "rmse": 2.8279,
+        "bias": -1.4367
+      }
+    },
+    "FWD": {
+      "pred_model": {
+        "n": 709,
+        "mae": 1.2441,
+        "rmse": 2.3043,
+        "bias": -0.0371
+      },
+      "pred_l5": {
+        "n": 709,
+        "mae": 1.1854,
+        "rmse": 2.3369,
+        "bias": 0.0727
+      },
+      "pred_season": {
+        "n": 709,
+        "mae": 2.4115,
+        "rmse": 3.0225,
+        "bias": -1.2695
+      },
+      "pred_posavg": {
+        "n": 709,
+        "mae": 2.7263,
+        "rmse": 3.1247,
+        "bias": -1.4733
+      }
+    }
+  },
+  "by_position_pop2": {
+    "GKP": {
+      "pred_model": {
+        "n": 166,
+        "mae": 2.3055,
+        "rmse": 3.2208,
+        "bias": 1.0375
+      },
+      "pred_l5": {
+        "n": 166,
+        "mae": 2.5005,
+        "rmse": 3.1786,
+        "bias": 0.0445
+      },
+      "pred_season": {
+        "n": 166,
+        "mae": 2.5034,
+        "rmse": 3.1593,
+        "bias": 0.0307
+      },
+      "pred_posavg": {
+        "n": 166,
+        "mae": 2.5268,
+        "rmse": 3.0586,
+        "bias": 0.1501
+      }
+    },
+    "DEF": {
+      "pred_model": {
+        "n": 574,
+        "mae": 2.5724,
+        "rmse": 3.2481,
+        "bias": 0.152
+      },
+      "pred_l5": {
+        "n": 574,
+        "mae": 2.7666,
+        "rmse": 3.491,
+        "bias": -0.287
+      },
+      "pred_season": {
+        "n": 574,
+        "mae": 2.7594,
+        "rmse": 3.4643,
+        "bias": -0.3765
+      },
+      "pred_posavg": {
+        "n": 574,
+        "mae": 2.6142,
+        "rmse": 3.3152,
+        "bias": 0.2615
+      }
+    },
+    "MID": {
+      "pred_model": {
+        "n": 515,
+        "mae": 2.3357,
+        "rmse": 3.1473,
+        "bias": -0.0026
+      },
+      "pred_l5": {
+        "n": 515,
+        "mae": 2.5533,
+        "rmse": 3.3755,
+        "bias": -0.247
+      },
+      "pred_season": {
+        "n": 515,
+        "mae": 2.5498,
+        "rmse": 3.321,
+        "bias": -0.3103
+      },
+      "pred_posavg": {
+        "n": 515,
+        "mae": 2.1004,
+        "rmse": 3.1725,
+        "bias": 0.6926
+      }
+    },
+    "FWD": {
+      "pred_model": {
+        "n": 108,
+        "mae": 3.0593,
+        "rmse": 4.0022,
+        "bias": 0.4537
+      },
+      "pred_l5": {
+        "n": 108,
+        "mae": 3.1176,
+        "rmse": 4.0862,
+        "bias": 0.0278
+      },
+      "pred_season": {
+        "n": 108,
+        "mae": 3.2297,
+        "rmse": 4.1855,
+        "bias": 0.1748
+      },
+      "pred_posavg": {
+        "n": 108,
+        "mae": 3.0816,
+        "rmse": 4.2966,
+        "bias": 1.5196
+      }
+    }
+  },
+  "era_b": {
+    "n": 4656,
+    "n_gameweeks": 7,
+    "pred_model": {
+      "n": 4656,
+      "mae": 1.3278,
+      "rmse": 2.1244,
+      "bias": -0.2208
+    },
+    "pred_l5": {
+      "n": 4656,
+      "mae": 1.2143,
+      "rmse": 2.2233,
+      "bias": -0.0232
+    },
+    "pred_season": {
+      "n": 4656,
+      "mae": 2.4367,
+      "rmse": 2.9768,
+      "bias": -1.4335
+    },
+    "pred_posavg": {
+      "n": 4656,
+      "mae": 2.6549,
+      "rmse": 2.9977,
+      "bias": -1.6329
+    }
+  },
+  "era_c": {
+    "n": 1346,
+    "n_gameweeks": 2,
+    "pred_model": {
+      "n": 1346,
+      "mae": 1.3794,
+      "rmse": 2.2565,
+      "bias": -0.2666
+    },
+    "pred_l5": {
+      "n": 1346,
+      "mae": 1.2042,
+      "rmse": 2.3187,
+      "bias": 0.0112
+    },
+    "pred_season": {
+      "n": 1346,
+      "mae": 2.4211,
+      "rmse": 2.9878,
+      "bias": -1.4035
+    },
+    "pred_posavg": {
+      "n": 1346,
+      "mae": 2.698,
+      "rmse": 3.0758,
+      "bias": -1.6421
+    }
+  },
+  "spearman_by_gw_position": {
+    "4": {
+      "GKP": {
+        "pred_model": 0.7047043790147357,
+        "pred_l5": 0.8801018276253847,
+        "pred_season": 0.09463460512100912,
+        "pred_posavg": null,
+        "n": 71
+      },
+      "DEF": {
+        "pred_model": 0.5760324636984446,
+        "pred_l5": 0.5472159559293176,
+        "pred_season": 0.05360270639946078,
+        "pred_posavg": null,
+        "n": 215
+      },
+      "MID": {
+        "pred_model": 0.7344919434656781,
+        "pred_l5": 0.7028211589310003,
+        "pred_season": 0.08125589924522782,
+        "pred_posavg": null,
+        "n": 292
+      },
+      "FWD": {
+        "pred_model": 0.7083033176381125,
+        "pred_l5": 0.6477681876460558,
+        "pred_season": 0.043582798696294944,
+        "pred_posavg": null,
+        "n": 78
+      }
+    },
+    "5": {
+      "GKP": {
+        "pred_model": 0.7100935677108811,
+        "pred_l5": 0.8456982429167116,
+        "pred_season": 0.15185332965974876,
+        "pred_posavg": null,
+        "n": 71
+      },
+      "DEF": {
+        "pred_model": 0.6737226220594887,
+        "pred_l5": 0.64264655419945,
+        "pred_season": 0.1898471228204958,
+        "pred_posavg": null,
+        "n": 215
+      },
+      "MID": {
+        "pred_model": 0.7404042475624117,
+        "pred_l5": 0.690765932831643,
+        "pred_season": 0.142363086883192,
+        "pred_posavg": null,
+        "n": 295
+      },
+      "FWD": {
+        "pred_model": 0.7986993984391618,
+        "pred_l5": 0.7164075321053139,
+        "pred_season": 0.07783008276596053,
+        "pred_posavg": null,
+        "n": 78
+      }
+    },
+    "6": {
+      "GKP": {
+        "pred_model": 0.6981077397031679,
+        "pred_l5": 0.8633296901394638,
+        "pred_season": 0.18017352302449638,
+        "pred_posavg": null,
+        "n": 73
+      },
+      "DEF": {
+        "pred_model": 0.6098553403566748,
+        "pred_l5": 0.5700668883425366,
+        "pred_season": 0.20946227030582587,
+        "pred_posavg": null,
+        "n": 217
+      },
+      "MID": {
+        "pred_model": 0.6941959343603892,
+        "pred_l5": 0.6579122652766224,
+        "pred_season": 0.08938654554880267,
+        "pred_posavg": null,
+        "n": 298
+      },
+      "FWD": {
+        "pred_model": 0.6991504530739707,
+        "pred_l5": 0.7022550738973715,
+        "pred_season": -0.039493311299858086,
+        "pred_posavg": null,
+        "n": 79
+      }
+    },
+    "7": {
+      "GKP": {
+        "pred_model": 0.6758472721590234,
+        "pred_l5": 0.9199706281878852,
+        "pred_season": 0.1385122521345476,
+        "pred_posavg": null,
+        "n": 73
+      },
+      "DEF": {
+        "pred_model": 0.6627878006046338,
+        "pred_l5": 0.5800579919357739,
+        "pred_season": 0.16585292142631008,
+        "pred_posavg": null,
+        "n": 217
+      },
+      "MID": {
+        "pred_model": 0.656167914223314,
+        "pred_l5": 0.613234999930122,
+        "pred_season": 0.19518356058032957,
+        "pred_posavg": null,
+        "n": 298
+      },
+      "FWD": {
+        "pred_model": 0.7463907314602478,
+        "pred_l5": 0.7805516372216035,
+        "pred_season": 0.12016711310921968,
+        "pred_posavg": null,
+        "n": 79
+      }
+    },
+    "8": {
+      "GKP": {
+        "pred_model": 0.7500893432737696,
+        "pred_l5": 0.8932878854360732,
+        "pred_season": 0.043854719446523964,
+        "pred_posavg": null,
+        "n": 73
+      },
+      "DEF": {
+        "pred_model": 0.6587542195097532,
+        "pred_l5": 0.5884049674995303,
+        "pred_season": 0.19041563816744558,
+        "pred_posavg": null,
+        "n": 217
+      },
+      "MID": {
+        "pred_model": 0.6871873308443062,
+        "pred_l5": 0.6017096858915228,
+        "pred_season": -0.0009605912525791762,
+        "pred_posavg": null,
+        "n": 299
+      },
+      "FWD": {
+        "pred_model": 0.7612270746271577,
+        "pred_l5": 0.7352658061986671,
+        "pred_season": 0.05044824698663115,
+        "pred_posavg": null,
+        "n": 79
+      }
+    },
+    "9": {
+      "GKP": {
+        "pred_model": 0.7445640039615883,
+        "pred_l5": 0.8729905242114432,
+        "pred_season": 0.05214069783191136,
+        "pred_posavg": null,
+        "n": 74
+      },
+      "DEF": {
+        "pred_model": 0.6792031480616384,
+        "pred_l5": 0.6858192249188614,
+        "pred_season": 0.2206349267537507,
+        "pred_posavg": null,
+        "n": 217
+      },
+      "MID": {
+        "pred_model": 0.7195213975909002,
+        "pred_l5": 0.6914163490570491,
+        "pred_season": 0.24144874894602353,
+        "pred_posavg": null,
+        "n": 299
+      },
+      "FWD": {
+        "pred_model": 0.7904619042538137,
+        "pred_l5": 0.7440039574475232,
+        "pred_season": 0.16307131698764726,
+        "pred_posavg": null,
+        "n": 79
+      }
+    },
+    "10": {
+      "GKP": {
+        "pred_model": 0.719538227696428,
+        "pred_l5": 0.9062997865614851,
+        "pred_season": 0.09355368635622861,
+        "pred_posavg": null,
+        "n": 74
+      },
+      "DEF": {
+        "pred_model": 0.7242174129565785,
+        "pred_l5": 0.6688115304364882,
+        "pred_season": 0.26682110642691964,
+        "pred_posavg": null,
+        "n": 218
+      },
+      "MID": {
+        "pred_model": 0.7104662212619222,
+        "pred_l5": 0.6995141872812324,
+        "pred_season": 0.24005251036359587,
+        "pred_posavg": null,
+        "n": 299
+      },
+      "FWD": {
+        "pred_model": 0.7164692496246229,
+        "pred_l5": 0.7220390036581433,
+        "pred_season": 0.1191543665573363,
+        "pred_posavg": null,
+        "n": 79
+      }
+    },
+    "11": {
+      "GKP": {
+        "pred_model": 0.7592300151588298,
+        "pred_l5": 0.9190554701539261,
+        "pred_season": -0.08727185036232055,
+        "pred_posavg": null,
+        "n": 75
+      },
+      "DEF": {
+        "pred_model": 0.5876527917285742,
+        "pred_l5": 0.5677597026485643,
+        "pred_season": 0.1452139013123238,
+        "pred_posavg": null,
+        "n": 219
+      },
+      "MID": {
+        "pred_model": 0.7337851996407246,
+        "pred_l5": 0.7274422968269928,
+        "pred_season": 0.2802375631485992,
+        "pred_posavg": null,
+        "n": 299
+      },
+      "FWD": {
+        "pred_model": 0.765820256908338,
+        "pred_l5": 0.7434037008176938,
+        "pred_season": 0.11827284333761753,
+        "pred_posavg": null,
+        "n": 79
+      }
+    },
+    "12": {
+      "GKP": {
+        "pred_model": 0.7136370292704313,
+        "pred_l5": 0.9033408909835594,
+        "pred_season": 0.24025104019095503,
+        "pred_posavg": null,
+        "n": 76
+      },
+      "DEF": {
+        "pred_model": 0.6672730177692248,
+        "pred_l5": 0.6510235112019802,
+        "pred_season": 0.2650972606353673,
+        "pred_posavg": null,
+        "n": 219
+      },
+      "MID": {
+        "pred_model": 0.7354407268731535,
+        "pred_l5": 0.7018019180666759,
+        "pred_season": 0.18166725356036528,
+        "pred_posavg": null,
+        "n": 300
+      },
+      "FWD": {
+        "pred_model": 0.783679224549578,
+        "pred_l5": 0.7545591600575373,
+        "pred_season": 0.1771811639973318,
+        "pred_posavg": null,
+        "n": 79
+      }
+    },
+    "2": {
+      "GKP": {
+        "pred_model": 0.4774719049195757,
+        "pred_l5": 0.7064231536650943,
+        "pred_season": -0.1911704358131543,
+        "pred_posavg": null,
+        "n": 68
+      },
+      "DEF": {
+        "pred_model": 0.48081228475506654,
+        "pred_l5": 0.4787921834188196,
+        "pred_season": -0.1443401940871483,
+        "pred_posavg": null,
+        "n": 206
+      },
+      "MID": {
+        "pred_model": 0.6264944022883606,
+        "pred_l5": 0.6745203828634443,
+        "pred_season": -0.1665142313709331,
+        "pred_posavg": null,
+        "n": 273
+      },
+      "FWD": {
+        "pred_model": 0.5519720467680582,
+        "pred_l5": 0.49233829965113646,
+        "pred_season": -0.1307015843105775,
+        "pred_posavg": null,
+        "n": 73
+      }
+    }
+  },
+  "spearman_pooled_primary": {
+    "GKP": {
+      "pred_model": 0.7195,
+      "pred_l5": 0.8893,
+      "pred_season": 0.1009,
+      "pred_posavg": null
+    },
+    "DEF": {
+      "pred_model": 0.6488,
+      "pred_l5": 0.6113,
+      "pred_season": 0.1897,
+      "pred_posavg": null
+    },
+    "MID": {
+      "pred_model": 0.7124,
+      "pred_l5": 0.6763,
+      "pred_season": 0.1612,
+      "pred_posavg": null
+    },
+    "FWD": {
+      "pred_model": 0.7522,
+      "pred_l5": 0.7274,
+      "pred_season": 0.0922,
+      "pred_posavg": null
+    }
+  },
+  "spearman_pooled_appendix": {
+    "GKP": {
+      "pred_model": 0.4775,
+      "pred_l5": 0.7064,
+      "pred_season": -0.1912,
+      "pred_posavg": null
+    },
+    "DEF": {
+      "pred_model": 0.4808,
+      "pred_l5": 0.4788,
+      "pred_season": -0.1443,
+      "pred_posavg": null
+    },
+    "MID": {
+      "pred_model": 0.6265,
+      "pred_l5": 0.6745,
+      "pred_season": -0.1665,
+      "pred_posavg": null
+    },
+    "FWD": {
+      "pred_model": 0.552,
+      "pred_l5": 0.4923,
+      "pred_season": -0.1307,
+      "pred_posavg": null
+    }
+  },
+  "top10_overlap_primary": {
+    "per_gameweek": {
+      "4": {
+        "GKP": {
+          "n_pool": 71,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 6,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 7,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 6,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 2,
+            "slots": 10
+          }
+        },
+        "DEF": {
+          "n_pool": 215,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 1,
+            "slots": 10
+          }
+        },
+        "MID": {
+          "n_pool": 292,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 1,
+            "slots": 10
+          }
+        },
+        "FWD": {
+          "n_pool": 78,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 4,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 1,
+            "slots": 10
+          }
+        }
+      },
+      "5": {
+        "GKP": {
+          "n_pool": 71,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 7,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 6,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 1,
+            "slots": 10
+          }
+        },
+        "DEF": {
+          "n_pool": 215,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 0,
+            "slots": 10
+          }
+        },
+        "MID": {
+          "n_pool": 295,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 0,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 0,
+            "slots": 10
+          }
+        },
+        "FWD": {
+          "n_pool": 78,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 6,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 6,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 3,
+            "slots": 10
+          }
+        }
+      },
+      "6": {
+        "GKP": {
+          "n_pool": 73,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 6,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 3,
+            "slots": 10
+          }
+        },
+        "DEF": {
+          "n_pool": 217,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 1,
+            "slots": 10
+          }
+        },
+        "MID": {
+          "n_pool": 298,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 0,
+            "slots": 10
+          }
+        },
+        "FWD": {
+          "n_pool": 79,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 4,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 1,
+            "slots": 10
+          }
+        }
+      },
+      "7": {
+        "GKP": {
+          "n_pool": 73,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 6,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 4,
+            "slots": 10
+          }
+        },
+        "DEF": {
+          "n_pool": 217,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 3,
+            "slots": 10
+          }
+        },
+        "MID": {
+          "n_pool": 298,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 0,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 1,
+            "slots": 10
+          }
+        },
+        "FWD": {
+          "n_pool": 79,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 2,
+            "slots": 10
+          }
+        }
+      },
+      "8": {
+        "GKP": {
+          "n_pool": 73,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 6,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 2,
+            "slots": 10
+          }
+        },
+        "DEF": {
+          "n_pool": 217,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 0,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 3,
+            "slots": 10
+          }
+        },
+        "MID": {
+          "n_pool": 299,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 0,
+            "slots": 10
+          }
+        },
+        "FWD": {
+          "n_pool": 79,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 6,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 4,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 3,
+            "slots": 10
+          }
+        }
+      },
+      "9": {
+        "GKP": {
+          "n_pool": 74,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 4,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 4,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 4,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 3,
+            "slots": 10
+          }
+        },
+        "DEF": {
+          "n_pool": 217,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 1,
+            "slots": 10
+          }
+        },
+        "MID": {
+          "n_pool": 299,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 0,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 1,
+            "slots": 10
+          }
+        },
+        "FWD": {
+          "n_pool": 79,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 6,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 3,
+            "slots": 10
+          }
+        }
+      },
+      "10": {
+        "GKP": {
+          "n_pool": 74,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 7,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 7,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 7,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 2,
+            "slots": 10
+          }
+        },
+        "DEF": {
+          "n_pool": 218,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 2,
+            "slots": 10
+          }
+        },
+        "MID": {
+          "n_pool": 299,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 1,
+            "slots": 10
+          }
+        },
+        "FWD": {
+          "n_pool": 79,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 4,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 2,
+            "slots": 10
+          }
+        }
+      },
+      "11": {
+        "GKP": {
+          "n_pool": 75,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 6,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 6,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 4,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 2,
+            "slots": 10
+          }
+        },
+        "DEF": {
+          "n_pool": 219,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 0,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 0,
+            "slots": 10
+          }
+        },
+        "MID": {
+          "n_pool": 299,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 0,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 1,
+            "slots": 10
+          }
+        },
+        "FWD": {
+          "n_pool": 79,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 4,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 4,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 2,
+            "slots": 10
+          }
+        }
+      },
+      "12": {
+        "GKP": {
+          "n_pool": 76,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 7,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 6,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 4,
+            "slots": 10
+          }
+        },
+        "DEF": {
+          "n_pool": 219,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 0,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 0,
+            "slots": 10
+          }
+        },
+        "MID": {
+          "n_pool": 300,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 0,
+            "slots": 10
+          }
+        },
+        "FWD": {
+          "n_pool": 79,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 5,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 2,
+            "slots": 10
+          }
+        }
+      }
+    },
+    "totals": {
+      "pred_model": {
+        "hits": 115,
+        "slots": 360
+      },
+      "pred_l5": {
+        "hits": 130,
+        "slots": 360
+      },
+      "pred_season": {
+        "hits": 106,
+        "slots": 360
+      },
+      "pred_posavg": {
+        "hits": 58,
+        "slots": 360
+      }
+    }
+  },
+  "top10_overlap_appendix": {
+    "per_gameweek": {
+      "2": {
+        "GKP": {
+          "n_pool": 68,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 4,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 6,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 6,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 4,
+            "slots": 10
+          }
+        },
+        "DEF": {
+          "n_pool": 206,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 2,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 3,
+            "slots": 10
+          }
+        },
+        "MID": {
+          "n_pool": 273,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 1,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 1,
+            "slots": 10
+          }
+        },
+        "FWD": {
+          "n_pool": 73,
+          "actual_top10_size": 10,
+          "pred_model": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_l5": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_season": {
+            "hits": 3,
+            "slots": 10
+          },
+          "pred_posavg": {
+            "hits": 1,
+            "slots": 10
+          }
+        }
+      }
+    },
+    "totals": {
+      "pred_model": {
+        "hits": 11,
+        "slots": 40
+      },
+      "pred_l5": {
+        "hits": 12,
+        "slots": 40
+      },
+      "pred_season": {
+        "hits": 12,
+        "slots": 40
+      },
+      "pred_posavg": {
+        "hits": 9,
+        "slots": 40
+      }
+    }
+  },
+  "best_baseline_key": "pred_l5",
+  "bootstrap_model_vs_best_baseline": {
+    "baseline_compared": "pred_l5",
+    "point_estimate_model_minus_baseline_mae": 0.1274,
+    "ci_95_low": 0.1003,
+    "ci_95_high": 0.1543,
+    "excludes_zero": true,
+    "n_bootstrap": 10000,
+    "n_rows": 6002
+  },
+  "best_baseline_key_pop2": "pred_posavg",
+  "bootstrap_model_vs_best_baseline_pop2": {
+    "baseline_compared": "pred_posavg",
+    "point_estimate_model_minus_baseline_mae": 0.0425,
+    "ci_95_low": -0.0111,
+    "ci_95_high": 0.0955,
+    "excludes_zero": false,
+    "n_bootstrap": 10000,
+    "n_rows": 1363
+  }
+}

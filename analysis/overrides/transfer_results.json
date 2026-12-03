@@ -1,0 +1,309 @@
+{
+  "2": {
+    "gameweek": 2,
+    "model_recommended": "hit",
+    "model_transfer_in": [
+      84,
+      200,
+      304,
+      388
+    ],
+    "model_transfer_out": [
+      362,
+      142,
+      11,
+      499
+    ],
+    "model_hit_cost": 12,
+    "actual_transfer_in": [
+      86
+    ],
+    "actual_transfer_out": [
+      372
+    ],
+    "actual_hit_cost": 0,
+    "followed_recommendation": false,
+    "windows_available": {
+      "next_1": 1,
+      "next_5": 5
+    },
+    "model_forward_players": [
+      84,
+      200,
+      304,
+      388
+    ],
+    "actual_forward_players": [
+      86
+    ],
+    "next_1_model_points_after_hit": 2,
+    "next_1_actual_points_after_hit": 2,
+    "next_1_diff_actual_minus_model": 0,
+    "next_5_model_points_after_hit": 48,
+    "next_5_actual_points_after_hit": 17,
+    "next_5_diff_actual_minus_model": -31
+  },
+  "4": {
+    "gameweek": 4,
+    "excluded": true,
+    "reason": "wildcard chip used this gameweek (full squad rebuild, not a like-for-like single transfer)"
+  },
+  "5": {
+    "gameweek": 5,
+    "model_recommended": "hit",
+    "model_transfer_in": [
+      346,
+      427
+    ],
+    "model_transfer_out": [
+      165,
+      454
+    ],
+    "model_hit_cost": 4,
+    "actual_transfer_in": [],
+    "actual_transfer_out": [],
+    "actual_hit_cost": 0,
+    "followed_recommendation": false,
+    "windows_available": {
+      "next_1": 1,
+      "next_5": 5
+    },
+    "model_forward_players": [
+      346,
+      427
+    ],
+    "actual_forward_players": [
+      165,
+      454
+    ],
+    "next_1_model_points_after_hit": 6,
+    "next_1_actual_points_after_hit": 12,
+    "next_1_diff_actual_minus_model": 6,
+    "next_5_model_points_after_hit": 34,
+    "next_5_actual_points_after_hit": 18,
+    "next_5_diff_actual_minus_model": -16
+  },
+  "6": {
+    "gameweek": 6,
+    "model_recommended": "bank",
+    "model_transfer_in": [
+      427,
+      553
+    ],
+    "model_transfer_out": [
+      165,
+      454
+    ],
+    "model_hit_cost": 0,
+    "actual_transfer_in": [
+      268
+    ],
+    "actual_transfer_out": [
+      454
+    ],
+    "actual_hit_cost": 0,
+    "followed_recommendation": false,
+    "windows_available": {
+      "next_1": 1,
+      "next_5": 5
+    },
+    "model_forward_players": [
+      427,
+      553
+    ],
+    "actual_forward_players": [
+      268
+    ],
+    "next_1_model_points_after_hit": 8,
+    "next_1_actual_points_after_hit": 2,
+    "next_1_diff_actual_minus_model": -6,
+    "next_5_model_points_after_hit": 18,
+    "next_5_actual_points_after_hit": 15,
+    "next_5_diff_actual_minus_model": -3
+  },
+  "7": {
+    "gameweek": 7,
+    "model_recommended": "bank",
+    "model_transfer_in": [
+      124,
+      229
+    ],
+    "model_transfer_out": [
+      40,
+      233
+    ],
+    "model_hit_cost": 0,
+    "actual_transfer_in": [
+      399,
+      427
+    ],
+    "actual_transfer_out": [
+      426,
+      338
+    ],
+    "actual_hit_cost": 0,
+    "followed_recommendation": false,
+    "windows_available": {
+      "next_1": 1,
+      "next_5": 5
+    },
+    "model_forward_players": [
+      124,
+      229
+    ],
+    "actual_forward_players": [
+      399,
+      427
+    ],
+    "next_1_model_points_after_hit": 2,
+    "next_1_actual_points_after_hit": 2,
+    "next_1_diff_actual_minus_model": 0,
+    "next_5_model_points_after_hit": 24,
+    "next_5_actual_points_after_hit": 18,
+    "next_5_diff_actual_minus_model": -6
+  },
+  "8": {
+    "gameweek": 8,
+    "model_recommended": "bank",
+    "model_transfer_in": [
+      68
+    ],
+    "model_transfer_out": [
+      268
+    ],
+    "model_hit_cost": 0,
+    "actual_transfer_in": [],
+    "actual_transfer_out": [],
+    "actual_hit_cost": 0,
+    "followed_recommendation": false,
+    "windows_available": {
+      "next_1": 1,
+      "next_5": 4
+    },
+    "model_forward_players": [
+      68
+    ],
+    "actual_forward_players": [
+      268
+    ],
+    "next_1_model_points_after_hit": 3,
+    "next_1_actual_points_after_hit": 2,
+    "next_1_diff_actual_minus_model": -1,
+    "next_5_model_points_after_hit": 24,
+    "next_5_actual_points_after_hit": 13,
+    "next_5_diff_actual_minus_model": -11
+  },
+  "9": {
+    "gameweek": 9,
+    "model_recommended": "bank",
+    "model_transfer_in": [
+      68,
+      379
+    ],
+    "model_transfer_out": [
+      40,
+      165
+    ],
+    "model_hit_cost": 0,
+    "actual_transfer_in": [
+      112,
+      379
+    ],
+    "actual_transfer_out": [
+      233,
+      165
+    ],
+    "actual_hit_cost": 0,
+    "followed_recommendation": false,
+    "windows_available": {
+      "next_1": 1,
+      "next_5": 3
+    },
+    "model_forward_players": [
+      68,
+      379
+    ],
+    "actual_forward_players": [
+      112,
+      379
+    ],
+    "next_1_model_points_after_hit": 11,
+    "next_1_actual_points_after_hit": 12,
+    "next_1_diff_actual_minus_model": 1,
+    "next_5_model_points_after_hit": 36,
+    "next_5_actual_points_after_hit": 32,
+    "next_5_diff_actual_minus_model": -4
+  },
+  "10": {
+    "gameweek": 10,
+    "model_recommended": "bank",
+    "model_transfer_in": [
+      68
+    ],
+    "model_transfer_out": [
+      399
+    ],
+    "model_hit_cost": 0,
+    "actual_transfer_in": [
+      68
+    ],
+    "actual_transfer_out": [
+      399
+    ],
+    "actual_hit_cost": 0,
+    "followed_recommendation": true,
+    "windows_available": {
+      "next_1": 1,
+      "next_5": 2
+    },
+    "note": "followed the model's recommendation exactly (or both made no move) - no divergence to score"
+  },
+  "11": {
+    "gameweek": 11,
+    "model_recommended": "bank",
+    "model_transfer_in": [
+      60
+    ],
+    "model_transfer_out": [
+      305
+    ],
+    "model_hit_cost": 0,
+    "actual_transfer_in": [
+      60
+    ],
+    "actual_transfer_out": [
+      305
+    ],
+    "actual_hit_cost": 0,
+    "followed_recommendation": true,
+    "windows_available": {
+      "next_1": 1,
+      "next_5": 1
+    },
+    "note": "followed the model's recommendation exactly (or both made no move) - no divergence to score"
+  },
+  "12": {
+    "gameweek": 12,
+    "model_recommended": "bank",
+    "model_transfer_in": [
+      385
+    ],
+    "model_transfer_out": [
+      1
+    ],
+    "model_hit_cost": 0,
+    "actual_transfer_in": [
+      385
+    ],
+    "actual_transfer_out": [
+      1
+    ],
+    "actual_hit_cost": 0,
+    "followed_recommendation": true,
+    "windows_available": {
+      "next_1": 0,
+      "next_5": 0
+    },
+    "note": "followed the model's recommendation exactly (or both made no move) - no divergence to score"
+  }
+}

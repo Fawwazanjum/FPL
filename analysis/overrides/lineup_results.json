@@ -1,0 +1,536 @@
+{
+  "2": {
+    "gameweek": 2,
+    "model_starting_xi": [
+      529,
+      423,
+      362,
+      427,
+      426,
+      542,
+      86,
+      165,
+      411,
+      499,
+      124
+    ],
+    "model_captain": 411,
+    "actual_starting_xi": [
+      529,
+      423,
+      142,
+      11,
+      362,
+      427,
+      426,
+      542,
+      86,
+      165,
+      411
+    ],
+    "actual_captain": 426,
+    "model_lineup_points": 103,
+    "actual_lineup_points": 106,
+    "lineup_diff_actual_minus_model": 3,
+    "players_model_started_i_benched": [
+      {
+        "player_id": 124,
+        "actual_points": 13
+      },
+      {
+        "player_id": 499,
+        "actual_points": 1
+      }
+    ],
+    "players_i_started_model_benched": [
+      {
+        "player_id": 11,
+        "actual_points": 6
+      },
+      {
+        "player_id": 142,
+        "actual_points": 1
+      }
+    ],
+    "captain_differs": true,
+    "model_captain_points_doubled": 26,
+    "actual_captain_points_doubled": 46,
+    "captaincy_diff_actual_minus_model": 20,
+    "highest_owned_player": 529,
+    "highest_owned_ownership_pct": null,
+    "highest_owned_captain_points_doubled": 12
+  },
+  "4": {
+    "gameweek": 4,
+    "model_starting_xi": [
+      1,
+      115,
+      449,
+      233,
+      40,
+      426,
+      15,
+      165,
+      411,
+      249,
+      338
+    ],
+    "model_captain": 426,
+    "actual_starting_xi": [
+      1,
+      31,
+      115,
+      449,
+      233,
+      40,
+      426,
+      15,
+      165,
+      411,
+      249
+    ],
+    "actual_captain": 40,
+    "model_lineup_points": 81,
+    "actual_lineup_points": 86,
+    "lineup_diff_actual_minus_model": 5,
+    "players_model_started_i_benched": [
+      {
+        "player_id": 338,
+        "actual_points": 7
+      }
+    ],
+    "players_i_started_model_benched": [
+      {
+        "player_id": 31,
+        "actual_points": 6
+      }
+    ],
+    "captain_differs": true,
+    "model_captain_points_doubled": 4,
+    "actual_captain_points_doubled": 16,
+    "captaincy_diff_actual_minus_model": 12,
+    "highest_owned_player": 165,
+    "highest_owned_ownership_pct": 74.5,
+    "highest_owned_captain_points_doubled": 24
+  },
+  "5": {
+    "gameweek": 5,
+    "model_starting_xi": [
+      1,
+      233,
+      449,
+      305,
+      40,
+      338,
+      426,
+      15,
+      249,
+      411,
+      115
+    ],
+    "model_captain": 426,
+    "actual_starting_xi": [
+      1,
+      233,
+      31,
+      449,
+      305,
+      40,
+      338,
+      426,
+      15,
+      249,
+      411
+    ],
+    "actual_captain": 411,
+    "model_lineup_points": 52,
+    "actual_lineup_points": 51,
+    "lineup_diff_actual_minus_model": -1,
+    "players_model_started_i_benched": [
+      {
+        "player_id": 115,
+        "actual_points": 6
+      }
+    ],
+    "players_i_started_model_benched": [
+      {
+        "player_id": 31,
+        "actual_points": 1
+      }
+    ],
+    "captain_differs": true,
+    "model_captain_points_doubled": 4,
+    "actual_captain_points_doubled": 12,
+    "captaincy_diff_actual_minus_model": 8,
+    "highest_owned_player": 411,
+    "highest_owned_ownership_pct": 74.0,
+    "highest_owned_captain_points_doubled": 12
+  },
+  "6": {
+    "gameweek": 6,
+    "model_starting_xi": [
+      1,
+      449,
+      115,
+      40,
+      426,
+      15,
+      268,
+      411,
+      249,
+      338,
+      305
+    ],
+    "model_captain": 426,
+    "actual_starting_xi": [
+      1,
+      31,
+      449,
+      115,
+      40,
+      426,
+      15,
+      268,
+      165,
+      411,
+      249
+    ],
+    "actual_captain": 426,
+    "model_lineup_points": 46,
+    "actual_lineup_points": 60,
+    "lineup_diff_actual_minus_model": 14,
+    "players_model_started_i_benched": [
+      {
+        "player_id": 305,
+        "actual_points": 1
+      },
+      {
+        "player_id": 338,
+        "actual_points": 1
+      }
+    ],
+    "players_i_started_model_benched": [
+      {
+        "player_id": 31,
+        "actual_points": 4
+      },
+      {
+        "player_id": 165,
+        "actual_points": 12
+      }
+    ],
+    "captain_differs": false,
+    "model_captain_points_doubled": 2,
+    "actual_captain_points_doubled": 2,
+    "captaincy_diff_actual_minus_model": 0,
+    "highest_owned_player": 411,
+    "highest_owned_ownership_pct": 75.2,
+    "highest_owned_captain_points_doubled": 12
+  },
+  "7": {
+    "gameweek": 7,
+    "model_starting_xi": [
+      1,
+      115,
+      449,
+      40,
+      427,
+      15,
+      249,
+      411,
+      165,
+      399,
+      305
+    ],
+    "model_captain": 411,
+    "actual_starting_xi": [
+      1,
+      31,
+      115,
+      449,
+      40,
+      427,
+      15,
+      268,
+      249,
+      411,
+      165
+    ],
+    "actual_captain": 411,
+    "model_lineup_points": 62,
+    "actual_lineup_points": 73,
+    "lineup_diff_actual_minus_model": 11,
+    "players_model_started_i_benched": [
+      {
+        "player_id": 305,
+        "actual_points": 0
+      },
+      {
+        "player_id": 399,
+        "actual_points": 0
+      }
+    ],
+    "players_i_started_model_benched": [
+      {
+        "player_id": 31,
+        "actual_points": 9
+      },
+      {
+        "player_id": 268,
+        "actual_points": 2
+      }
+    ],
+    "captain_differs": false,
+    "model_captain_points_doubled": 26,
+    "actual_captain_points_doubled": 26,
+    "captaincy_diff_actual_minus_model": 0,
+    "highest_owned_player": 411,
+    "highest_owned_ownership_pct": 77.3,
+    "highest_owned_captain_points_doubled": 26
+  },
+  "8": {
+    "gameweek": 8,
+    "model_starting_xi": [
+      1,
+      31,
+      115,
+      449,
+      40,
+      427,
+      399,
+      15,
+      411,
+      249,
+      165
+    ],
+    "model_captain": 411,
+    "actual_starting_xi": [
+      1,
+      31,
+      115,
+      449,
+      40,
+      427,
+      399,
+      15,
+      268,
+      411,
+      249
+    ],
+    "actual_captain": 411,
+    "model_lineup_points": 51,
+    "actual_lineup_points": 57,
+    "lineup_diff_actual_minus_model": 6,
+    "players_model_started_i_benched": [
+      {
+        "player_id": 165,
+        "actual_points": 0
+      }
+    ],
+    "players_i_started_model_benched": [
+      {
+        "player_id": 268,
+        "actual_points": 6
+      }
+    ],
+    "captain_differs": false,
+    "model_captain_points_doubled": 16,
+    "actual_captain_points_doubled": 16,
+    "captaincy_diff_actual_minus_model": 0,
+    "highest_owned_player": 411,
+    "highest_owned_ownership_pct": 78.5,
+    "highest_owned_captain_points_doubled": 16
+  },
+  "9": {
+    "gameweek": 9,
+    "model_starting_xi": [
+      1,
+      31,
+      115,
+      449,
+      112,
+      399,
+      427,
+      379,
+      411,
+      249,
+      15
+    ],
+    "model_captain": 411,
+    "actual_starting_xi": [
+      1,
+      31,
+      115,
+      449,
+      112,
+      40,
+      399,
+      427,
+      379,
+      411,
+      249
+    ],
+    "actual_captain": 411,
+    "model_lineup_points": 61,
+    "actual_lineup_points": 67,
+    "lineup_diff_actual_minus_model": 6,
+    "players_model_started_i_benched": [
+      {
+        "player_id": 15,
+        "actual_points": 3
+      }
+    ],
+    "players_i_started_model_benched": [
+      {
+        "player_id": 40,
+        "actual_points": 9
+      }
+    ],
+    "captain_differs": false,
+    "model_captain_points_doubled": 4,
+    "actual_captain_points_doubled": 4,
+    "captaincy_diff_actual_minus_model": 0,
+    "highest_owned_player": 411,
+    "highest_owned_ownership_pct": 79.1,
+    "highest_owned_captain_points_doubled": 4
+  },
+  "10": {
+    "gameweek": 10,
+    "model_starting_xi": [
+      1,
+      31,
+      115,
+      112,
+      40,
+      15,
+      427,
+      68,
+      379,
+      411,
+      249
+    ],
+    "model_captain": 411,
+    "actual_starting_xi": [
+      1,
+      31,
+      115,
+      112,
+      40,
+      15,
+      427,
+      68,
+      379,
+      411,
+      249
+    ],
+    "actual_captain": 379,
+    "model_lineup_points": 70,
+    "actual_lineup_points": 76,
+    "lineup_diff_actual_minus_model": 6,
+    "players_model_started_i_benched": [],
+    "players_i_started_model_benched": [],
+    "captain_differs": true,
+    "model_captain_points_doubled": 4,
+    "actual_captain_points_doubled": 16,
+    "captaincy_diff_actual_minus_model": 12,
+    "highest_owned_player": 411,
+    "highest_owned_ownership_pct": 78.8,
+    "highest_owned_captain_points_doubled": 4
+  },
+  "11": {
+    "gameweek": 11,
+    "model_starting_xi": [
+      1,
+      31,
+      115,
+      112,
+      60,
+      15,
+      427,
+      68,
+      379,
+      411,
+      249
+    ],
+    "model_captain": 379,
+    "actual_starting_xi": [
+      1,
+      31,
+      115,
+      112,
+      60,
+      15,
+      427,
+      68,
+      379,
+      411,
+      249
+    ],
+    "actual_captain": 411,
+    "model_lineup_points": 51,
+    "actual_lineup_points": 48,
+    "lineup_diff_actual_minus_model": -3,
+    "players_model_started_i_benched": [],
+    "players_i_started_model_benched": [],
+    "captain_differs": true,
+    "model_captain_points_doubled": 10,
+    "actual_captain_points_doubled": 4,
+    "captaincy_diff_actual_minus_model": -6,
+    "highest_owned_player": 411,
+    "highest_owned_ownership_pct": 74.8,
+    "highest_owned_captain_points_doubled": 4
+  },
+  "12": {
+    "gameweek": 12,
+    "model_starting_xi": [
+      385,
+      31,
+      115,
+      112,
+      60,
+      40,
+      68,
+      379,
+      411,
+      249,
+      15
+    ],
+    "model_captain": 379,
+    "actual_starting_xi": [
+      385,
+      31,
+      115,
+      112,
+      60,
+      40,
+      427,
+      68,
+      379,
+      411,
+      249
+    ],
+    "actual_captain": 379,
+    "model_lineup_points": 49,
+    "actual_lineup_points": 49,
+    "lineup_diff_actual_minus_model": 0,
+    "players_model_started_i_benched": [
+      {
+        "player_id": 15,
+        "actual_points": 1
+      }
+    ],
+    "players_i_started_model_benched": [
+      {
+        "player_id": 427,
+        "actual_points": 1
+      }
+    ],
+    "captain_differs": false,
+    "model_captain_points_doubled": 4,
+    "actual_captain_points_doubled": 4,
+    "captaincy_diff_actual_minus_model": 0,
+    "highest_owned_player": 411,
+    "highest_owned_ownership_pct": 75.7,
+    "highest_owned_captain_points_doubled": 18
+  }
+}
