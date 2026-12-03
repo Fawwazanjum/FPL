@@ -30,6 +30,30 @@ def _today_iso() -> str:
     return time.strftime("%Y-%m-%dT%H:%M:%S")
 
 
+def resolve_gameweek(bootstrap: dict, entry_history: dict) -> int | None:
+    """Which gameweek to treat as 'the last finished one' for this ingest run.
+
+    Prefers the manager's own entry-history latest gameweek when it's more
+    advanced than bootstrap's 'finished' flag — that flag (plus
+    'data_checked') can lag actual scoring by a day or more (pending final
+    bonus-point confirmation), while entry-history reflects a gameweek as
+    soon as it's genuinely scored for this manager. Caught when this
+    under-counted a just-finished gameweek by one, three days after its
+    deadline, leaving squad_state unable to find any picks at all for the
+    gameweek being reviewed (see memory: fpl-model-project)."""
+    current_event = current_or_next_event(bootstrap)
+    gw = last_finished_event_id(bootstrap)
+    if gw is None and current_event is not None:
+        gw = current_event["id"]
+
+    entry_gws = [row["event"] for row in entry_history.get("current", []) if row.get("event") is not None]
+    if entry_gws:
+        entry_latest_gw = max(entry_gws)
+        if gw is None or entry_latest_gw > gw:
+            gw = entry_latest_gw
+    return gw
+
+
 def run_full_refresh(
     config: AppConfig,
     conn: sqlite3.Connection,
@@ -65,13 +89,7 @@ def run_full_refresh(
     except FplApiError as exc:
         raise CriticalDataSourceError(f"Failed to fetch entry history for team_id={config.team_id}: {exc}") from exc
 
-    if gw_override is not None:
-        gw = gw_override
-    else:
-        current_event = current_or_next_event(bootstrap)
-        gw = last_finished_event_id(bootstrap)
-        if gw is None and current_event is not None:
-            gw = current_event["id"]
+    gw = gw_override if gw_override is not None else resolve_gameweek(bootstrap, entry_history)
     report.gameweek = gw
 
     snapshot_date = _today_iso()

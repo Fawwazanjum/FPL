@@ -109,6 +109,50 @@ def test_no_free_hit_uses_the_last_gameweek_directly(conn):
     assert not any("Free Hit" in f for f in state.data_quality_flags)
 
 
+def _gw_history_row_with_value(player_id, gw, value):
+    return {
+        "player_id": player_id, "gameweek": gw, "minutes": 90, "total_points": 2,
+        "goals_scored": 0, "assists": 0, "clean_sheets": 0, "goals_conceded": 0, "bonus": 0, "bps": 0,
+        "expected_goals": 0.0, "expected_assists": 0.0, "expected_goal_involvements": 0.0,
+        "expected_goals_conceded": 0.0, "clearances_blocks_interceptions": 0, "tackles": 0, "recoveries": 0,
+        "defensive_contribution": 0, "yellow_cards": 0, "red_cards": 0, "was_home": 1, "opponent_team": 2,
+        "kickoff_time": "2026-08-23T13:00:00Z", "value": value,
+    }
+
+
+def _player_snapshot_with_cost(player_id, now_cost):
+    return {
+        "player_id": player_id, "gameweek": 2, "snapshot_date": "2026-09-01T00:00:00",
+        "web_name": f"P{player_id}", "team_id": 1, "element_type": 3, "now_cost": now_cost,
+        "selected_by_percent": 5.0, "total_points": 10, "event_points": 2, "form": 3.0,
+        "points_per_game": 3.0, "bps": 10, "expected_goals": 0.0, "expected_assists": 0.0,
+        "expected_goal_involvements": 0.0, "expected_goals_conceded": 0.0, "ict_index": 5.0,
+        "influence": 1.0, "creativity": 1.0, "threat": 1.0, "status": "a", "news": None,
+        "chance_of_playing_this_round": None, "chance_of_playing_next_round": None,
+        "transfers_in_event": 0, "transfers_out_event": 0, "minutes": 90,
+    }
+
+
+def test_squad_value_uses_live_sell_prices_not_the_stale_cached_history_value(conn):
+    # The exact bug a user caught: their real FPL wildcard rejected a squad
+    # this tool said was affordable, by precisely the gap this closes.
+    # manager_history's 'value' field is a point-in-time snapshot that can
+    # drift stale after ordinary market-wide price movement; the live sell
+    # price (purchase price + 50% of any since-bought profit, per FPL's
+    # real rule) was already being computed correctly elsewhere and just
+    # never used for the reported total. Player bought at £5.0m, now costs
+    # £7.0m -> true sell price is £5.0m + 50% of £2.0m profit = £6.0m.
+    repository.upsert_manager_picks(conn, [_pick_row(2, 1, is_captain=True)])
+    repository.upsert_manager_history(conn, [_history_row(1), _history_row(2, value=9999)])
+    repository.upsert_player_gw_history(conn, [_gw_history_row_with_value(1, 1, value=50)])
+    repository.upsert_player_snapshots(conn, [_player_snapshot_with_cost(1, now_cost=70)])
+
+    state = compute_squad_state(conn, _minimal_config())
+
+    assert state.squad_value_tenths == 60  # true live sell price, not the stale 9999 cached value
+    assert state.sell_prices[1] == 60
+
+
 def test_free_hit_walks_back_past_a_second_free_hit(conn):
     # Edge case: Free Hit used in both GW3 and GW5 — GW5's squad state should
     # walk back to GW4 (the real squad), not GW3 (also a Free Hit team).

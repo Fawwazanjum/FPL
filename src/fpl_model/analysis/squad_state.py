@@ -128,7 +128,6 @@ def compute_squad_state(conn: sqlite3.Connection, config: AppConfig) -> SquadSta
     free_transfers_available = compute_free_transfers(history_rows, chips_used_rows, upcoming_gw)
 
     bank_tenths = last_row["bank"] or 0
-    squad_value_tenths = last_row["value"] or 0
 
     latest_snapshots = repository.get_latest_player_snapshots(conn)
     fallback_now_cost = {row["player_id"]: row["now_cost"] for row in latest_snapshots}
@@ -136,6 +135,19 @@ def compute_squad_state(conn: sqlite3.Connection, config: AppConfig) -> SquadSta
     purchase_prices, sell_prices = purchase_price.compute_squad_prices(
         conn, team_id, current_squad, config.purchase_price_overrides, fallback_now_cost
     )
+
+    # BUG FIX (caught by a user's real FPL wildcard rejecting a squad this
+    # tool said was affordable, by exactly the gap this fix closes — see
+    # memory: fpl-model-project): squad value must be the LIVE sum of each
+    # player's actual sell price (which already correctly applies the 50%
+    # profit-on-rises tax via purchase_price.compute_squad_prices above),
+    # not manager_history's cached 'value' field. That field is a point-in-
+    # time snapshot from whenever the gameweek's history row was recorded —
+    # days can pass with ordinary market-wide price drift before a report is
+    # next run, silently making the cached figure stale even though the
+    # correct live number was being computed one line below it the whole
+    # time and just never used for the total.
+    squad_value_tenths = sum(sell_prices.values()) if current_squad else (last_row["value"] or 0)
 
     return SquadState(
         team_id=team_id,
