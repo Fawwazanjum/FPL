@@ -1,0 +1,453 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}</style></head><body>
+<title>FPL Weekly Briefing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ground: #EEF0F4; --surface: #FFFFFF; --surface-2: #F5F6FA; --ink: #1B1E27; --muted: #5B6072;
+    --line: rgba(27,30,39,0.12); --accent: #C77F1F; --accent-ink: #4A2E05; --accent-surface: rgba(199,127,31,0.10);
+    --good: #2E8B63; --good-surface: rgba(46,139,99,0.10); --risk: #C23B4C; --risk-surface: rgba(194,59,76,0.10);
+    --info: #3568B0; --info-surface: rgba(53,104,176,0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground: #12141A; --surface: #1B1F27; --surface-2: #21252F; --ink: #ECEDF2; --muted: #9498A8;
+      --line: rgba(236,237,242,0.09); --accent: #E8A33D; --accent-ink: #2A1B04; --accent-surface: rgba(232,163,61,0.12);
+      --good: #5CC494; --good-surface: rgba(92,196,148,0.12); --risk: #E1616B; --risk-surface: rgba(225,97,107,0.12);
+      --info: #6C9BD1; --info-surface: rgba(108,155,209,0.12);
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground: #12141A; --surface: #1B1F27; --surface-2: #21252F; --ink: #ECEDF2; --muted: #9498A8;
+    --line: rgba(236,237,242,0.09); --accent: #E8A33D; --accent-ink: #2A1B04; --accent-surface: rgba(232,163,61,0.12);
+    --good: #5CC494; --good-surface: rgba(92,196,148,0.12); --risk: #E1616B; --risk-surface: rgba(225,97,107,0.12);
+    --info: #6C9BD1; --info-surface: rgba(108,155,209,0.12);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--ground); color: var(--ink); font-family: "IBM Plex Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  .page { max-width: 920px; margin: 0 auto; padding: 2.75rem 1.5rem 5rem; display: flex; flex-direction: column; gap: 2.25rem; }
+  .num { font-family: "IBM Plex Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+  .masthead { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; border-bottom: 1px solid var(--line); padding-bottom: 1.25rem; }
+  .masthead .eyebrow { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin: 0 0 0.35rem; }
+  .masthead h1 { font-family: "Teko", sans-serif; font-weight: 600; font-size: 2.9rem; line-height: 0.95; margin: 0; text-wrap: balance; }
+  .masthead .meta { text-align: right; font-size: 0.82rem; color: var(--muted); line-height: 1.5; }
+  .masthead .meta .deadline { color: var(--ink); font-weight: 600; }
+  .headline { background: var(--accent-surface); border: 1px solid var(--accent); border-radius: 6px; padding: 1.75rem 2rem; display: grid; grid-template-columns: auto 1fr; gap: 1.75rem; align-items: center; }
+  .headline .stat { text-align: center; min-width: 118px; }
+  .headline .stat .value { font-family: "Teko", sans-serif; font-size: 4.2rem; line-height: 0.85; color: var(--accent-ink); font-weight: 700; }
+  :root:not([data-theme="light"]) .headline .stat .value, :root[data-theme="dark"] .headline .stat .value { color: var(--accent); }
+  .headline .stat .label { font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-top: 0.25rem; font-weight: 600; }
+  .headline .body .tag { display: inline-block; font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; color: var(--accent-ink); background: var(--accent); padding: 0.2rem 0.55rem; border-radius: 3px; margin-bottom: 0.6rem; }
+  .headline .body h2 { margin: 0 0 0.4rem; font-size: 1.35rem; font-weight: 600; text-wrap: balance; }
+  .headline .body p { margin: 0; color: var(--muted); font-size: 0.92rem; line-height: 1.55; max-width: 62ch; }
+  .stat-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  .stat-strip .cell { background: var(--surface); padding: 0.9rem 1.1rem; }
+  .stat-strip .cell .value { font-size: 1.5rem; font-weight: 600; }
+  .stat-strip .cell .label { font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-top: 0.15rem; }
+  .chip-pills { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-top: 0.3rem; }
+  .pill { font-size: 0.68rem; font-weight: 600; padding: 0.15rem 0.5rem; border-radius: 3px; border: 1px solid var(--line); color: var(--muted); background: var(--surface-2); }
+  .pill.used { color: var(--muted); text-decoration: line-through; opacity: 0.6; }
+  section { display: flex; flex-direction: column; gap: 0.9rem; }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  .section-head h3 { font-family: "Teko", sans-serif; font-weight: 600; font-size: 1.55rem; letter-spacing: 0.01em; margin: 0; }
+  .section-head .note { font-size: 0.8rem; color: var(--muted); max-width: 46ch; text-align: right; }
+  .chip-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.75rem; }
+  .chip-card { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 0.95rem 1.1rem; display: flex; flex-direction: column; gap: 0.4rem; }
+  .chip-card .top { display: flex; justify-content: space-between; align-items: center; }
+  .chip-card .name { font-weight: 600; font-size: 0.95rem; }
+  .status-badge { font-size: 0.65rem; font-weight: 700; letter-spacing: 0.06em; padding: 0.15rem 0.45rem; border-radius: 3px; }
+  .status-badge.go { color: var(--good); background: var(--good-surface); }
+  .status-badge.hold { color: var(--muted); background: var(--surface-2); }
+  .chip-card p { margin: 0; font-size: 0.82rem; color: var(--muted); line-height: 1.45; }
+  .decision-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .decision-card { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 1.1rem 1.25rem; display: flex; flex-direction: column; gap: 0.65rem; }
+  .decision-card.win { border-color: var(--good); background: linear-gradient(var(--good-surface), var(--good-surface)), var(--surface); }
+  .decision-card .head { display: flex; justify-content: space-between; align-items: center; }
+  .decision-card .head .title { font-weight: 600; font-size: 0.95rem; }
+  .decision-card .head .net { font-family: "IBM Plex Mono", monospace; font-size: 0.85rem; color: var(--muted); }
+  .decision-card.win .head .net { color: var(--good); font-weight: 600; }
+  .move-row { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; }
+  .move-row .out { color: var(--risk); }
+  .move-row .in { color: var(--good); }
+  .move-row .pos { font-size: 0.65rem; color: var(--muted); border: 1px solid var(--line); border-radius: 3px; padding: 0 0.3rem; }
+  .decision-card .foot { font-size: 0.78rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 0.55rem; margin-top: 0.15rem; }
+  .position-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.9rem; }
+  .position-card { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: 0.75rem; }
+  .position-card h4 { margin: 0; font-family: "Teko", sans-serif; font-size: 1.2rem; font-weight: 600; letter-spacing: 0.03em; color: var(--muted); text-transform: uppercase; }
+  .pick-list { display: flex; flex-direction: column; gap: 0.1rem; }
+  .pick-list .group-label { font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0.4rem 0 0.15rem; }
+  .pick-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 0.83rem; padding: 0.2rem 0; border-bottom: 1px dotted var(--line); gap: 0.5rem; }
+  .pick-row:last-child { border-bottom: none; }
+  .pick-row .name { font-weight: 500; }
+  .pick-row .stats { color: var(--muted); font-family: "IBM Plex Mono", monospace; font-size: 0.76rem; white-space: nowrap; }
+  .midweek-log { display: flex; flex-direction: column; gap: 0.55rem; }
+  .midweek-item { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--info); border-radius: 4px; padding: 0.7rem 1rem; display: flex; gap: 0.9rem; align-items: flex-start; }
+  .midweek-item .comp-tag { flex-shrink: 0; font-size: 0.64rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--info); background: var(--info-surface); padding: 0.2rem 0.45rem; border-radius: 3px; margin-top: 0.15rem; white-space: nowrap; }
+  .midweek-item.injury { border-left-color: var(--risk); }
+  .midweek-item.injury .comp-tag { color: var(--risk); background: var(--risk-surface); }
+  .midweek-item.good { border-left-color: var(--good); }
+  .midweek-item.good .comp-tag { color: var(--good); background: var(--good-surface); }
+  .midweek-item .content { display: flex; flex-direction: column; gap: 0.15rem; }
+  .midweek-item .line1 { font-size: 0.88rem; font-weight: 600; }
+  .midweek-item .line1 .stat-inline { font-family: "IBM Plex Mono", monospace; font-weight: 400; color: var(--muted); font-size: 0.8rem; margin-left: 0.4rem; }
+  .midweek-item .line2 { font-size: 0.8rem; color: var(--muted); line-height: 1.4; }
+  footer { border-top: 1px solid var(--line); padding-top: 1.1rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; font-size: 0.76rem; color: var(--muted); }
+  footer .flag { color: var(--risk); }
+  .pitch-wrap { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .pitch { background: repeating-linear-gradient(180deg, rgba(255,255,255,0.05) 0 44px, rgba(255,255,255,0.09) 44px 88px), linear-gradient(180deg, #1D4B2C 0%, #123420 100%); padding: 1.6rem 1rem 1.1rem; display: flex; flex-direction: column; gap: 1.3rem; }
+  .pitch-row { display: flex; justify-content: center; gap: 0.7rem; flex-wrap: wrap; }
+  .pcard { background: #F7F8F5; color: #1B1E27; border-radius: 5px; width: 96px; padding: 0.4rem 0.4rem 0.5rem; text-align: center; position: relative; box-shadow: 0 1px 3px rgba(0,0,0,0.35); }
+  .pcard .price { position: absolute; top: -0.5rem; left: 50%; transform: translateX(-50%); background: #1B1E27; color: #ECEDF2; font-family: "IBM Plex Mono", monospace; font-size: 0.62rem; font-weight: 600; padding: 0.08rem 0.4rem; border-radius: 3px; white-space: nowrap; }
+  .pcard .badge { width: 30px; height: 30px; border-radius: 50%; margin: 0.55rem auto 0.3rem; display: flex; align-items: center; justify-content: center; color: #fff; font-family: "Teko", sans-serif; font-weight: 600; font-size: 0.85rem; letter-spacing: 0.02em; }
+  .pcard .pname { font-size: 0.74rem; font-weight: 600; line-height: 1.15; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .pcard .popp { font-size: 0.62rem; color: #6B7080; font-family: "IBM Plex Mono", monospace; margin-top: 0.1rem; }
+  .pcard .capbadge { position: absolute; top: -0.5rem; right: -0.35rem; width: 1.15rem; height: 1.15rem; border-radius: 50%; font-size: 0.6rem; font-weight: 700; display: flex; align-items: center; justify-content: center; color: #1B1E27; font-family: "IBM Plex Sans", sans-serif; }
+  .pcard .capbadge.c { background: #F3C64B; }
+  .pcard .capbadge.vc { background: #C9CDD6; }
+  .bench-strip { background: var(--surface-2); border-top: 1px solid var(--line); padding: 0.9rem 1rem 1.1rem; }
+  .bench-strip .bench-label { font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-bottom: 0.6rem; }
+  .bench-row { display: flex; gap: 0.7rem; flex-wrap: wrap; }
+  .bench-row .pcard { background: #ECEEF2; }
+  .pcard.unavailable { opacity: 0.55; }
+  .pcard .outtag { position: absolute; bottom: -0.5rem; left: 50%; transform: translateX(-50%); background: var(--risk); color: #fff; font-size: 0.58rem; font-weight: 700; letter-spacing: 0.04em; padding: 0.06rem 0.35rem; border-radius: 3px; white-space: nowrap; }
+  .caveat-banner { background: var(--risk-surface); border: 1px solid var(--risk); border-radius: 6px; padding: 0.85rem 1.1rem; font-size: 0.82rem; color: var(--ink); line-height: 1.5; }
+  .caveat-banner strong { color: var(--risk); }
+  .info-banner { background: var(--info-surface); border: 1px solid var(--info); border-radius: 6px; padding: 0.85rem 1.1rem; font-size: 0.82rem; color: var(--ink); line-height: 1.5; }
+  .info-banner strong { color: var(--info); }
+  .transfer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0.75rem; }
+  .transfer-card { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 0.9rem 1rem; display: flex; flex-direction: column; gap: 0.5rem; }
+  .transfer-card h5 { margin: 0; font-family: "Teko", sans-serif; font-size: 1.1rem; letter-spacing: 0.03em; color: var(--muted); text-transform: uppercase; }
+  .transfer-pair { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; }
+  .transfer-pair .out { color: var(--risk); text-decoration: line-through; text-decoration-thickness: 1px; flex: 1; }
+  .transfer-pair .arrow { color: var(--muted); font-size: 0.75rem; }
+  .transfer-pair .in { color: var(--good); font-weight: 600; flex: 1; }
+  @media (max-width: 640px) {
+    .decision-grid { grid-template-columns: 1fr; }
+    .headline { grid-template-columns: 1fr; text-align: center; }
+    .headline .stat { justify-self: center; }
+    .masthead { flex-direction: column; align-items: flex-start; }
+    .masthead .meta { text-align: left; }
+    .pcard { width: 82px; }
+  }
+</style>
+
+<div class="page">
+
+  <div class="masthead">
+    <div>
+      <p class="eyebrow">Weekly briefing &middot; Team 1062551</p>
+      <h1>Gameweek 9</h1>
+    </div>
+    <div class="meta">
+      <div class="deadline">Deadline this weekend</div>
+      <div>Generated 30 Oct 2026, 14:00</div>
+    </div>
+  </div>
+
+  <div class="headline">
+    <div class="stat">
+      <div class="value num">2</div>
+      <div class="label">transfers, both FTs used, no hit</div>
+    </div>
+    <div class="body">
+      <span class="tag">Final plan &mdash; Jo&atilde;o Pedro &amp; Mykolenko out</span>
+      <h2>João Pedro &amp; Mykolenko &rarr; Isak &amp; Van Hecke</h2>
+      <p>Rogers stays, as agreed. João Pedro's new thigh injury forces that fix regardless &mdash; Isak (&pound;9.1m) is fully fit and in form, though worth knowing his first game is actually a tough one: Liverpool host Arsenal (corrected from an earlier wrong fixture tag). Mykolenko &rarr; Van Hecke (£4.9m, Spurs) is the defensive upgrade: Spurs are now the #1 defensive target in the whole league by recent-form data, and Van Hecke fits the budget exactly (£14.3m raised from both sales + bank, £14.0m spent, £0.3m left over).</p>
+    </div>
+  </div>
+
+  <div class="caveat-banner">
+    <strong>João Pedro: out, unknown return.</strong> New thigh injury, separate from the (fully resolved) September knee issue. No return date yet.
+  </div>
+
+  <div class="info-banner">
+    <strong>Why Van Hecke over Hill/Gabriel:</strong> Hill (Bournemouth) is marginally better on paper but doesn't fit the budget this week once Isak is in. Gabriel (Arsenal) is the single best defender in the league but would be a 4th Arsenal asset (Raya/Konsa/Ødegaard already owned) and isn't affordable alongside Isak anyway. Van Hecke is both affordable and, by the last-4-games recent-form view, sits behind a Spurs defense that's now ranked #1 in the league.
+  </div>
+
+  <div class="stat-strip">
+    <div class="cell"><div class="value num">&pound;0.3m</div><div class="label">Bank (after swap)</div></div>
+    <div class="cell"><div class="value num">&pound;97.9m</div><div class="label">Squad value</div></div>
+    <div class="cell"><div class="value num">2</div><div class="label">Free transfers used</div></div>
+    <div class="cell">
+      <div class="label" style="margin-top:0;">Chips</div>
+      <div class="chip-pills">
+        <span class="pill">Bench Boost</span>
+        <span class="pill">Triple Capt.</span>
+        <span class="pill used">Wildcard</span>
+        <span class="pill used">Free Hit</span>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="section-head">
+      <h3>Recommended starting XI (after the swap)</h3>
+      <div class="note">Best legal XI from the post-transfer 15, 4-3-3 &mdash; all fixtures double-checked against live data.</div>
+    </div>
+    <div class="pitch-wrap">
+      <div class="pitch">
+
+        <div class="pitch-row">
+          <div class="pcard">
+            <div class="price">&pound;6.2m</div>
+            <div class="badge" style="background:#D91E18">ARS</div>
+            <div class="pname">Raya</div>
+            <div class="popp">LIV (A)</div>
+          </div>
+        </div>
+
+        <div class="pitch-row">
+          <div class="pcard">
+            <div class="price">&pound;4.9m</div>
+            <div class="badge" style="background:#132257">TOT</div>
+            <div class="pname">Van Hecke</div>
+            <div class="popp">CRY (H)</div>
+          </div>
+          <div class="pcard">
+            <div class="price">&pound;4.7m</div>
+            <div class="badge" style="background:#D91E18">ARS</div>
+            <div class="pname">Konsa</div>
+            <div class="popp">LIV (A)</div>
+          </div>
+          <div class="pcard">
+            <div class="price">&pound;5.1m</div>
+            <div class="badge" style="background:#0057B8">BHA</div>
+            <div class="pname">De Cuyper</div>
+            <div class="popp">MCI (A)</div>
+          </div>
+          <div class="pcard">
+            <div class="price">&pound;5.3m</div>
+            <div class="badge" style="background:#2B2B2B">NEW</div>
+            <div class="pname">Hall</div>
+            <div class="popp">EVE (H)</div>
+          </div>
+        </div>
+
+        <div class="pitch-row">
+          <div class="pcard">
+            <div class="price">&pound;7.8m</div>
+            <div class="badge" style="background:#C8102E">MUN</div>
+            <div class="pname">Mbeumo</div>
+            <div class="popp">CHE (A)</div>
+          </div>
+          <div class="pcard">
+            <div class="price">&pound;6.8m</div>
+            <div class="badge" style="background:#D91E18">ARS</div>
+            <div class="pname">&Oslash;degaard</div>
+            <div class="popp">LIV (A)</div>
+          </div>
+          <div class="pcard">
+            <div class="price">&pound;8.0m</div>
+            <div class="badge" style="background:#6CABDD">MCI</div>
+            <div class="pname">Cherki</div>
+            <div class="popp">BHA (H)</div>
+          </div>
+        </div>
+
+        <div class="pitch-row">
+          <div class="pcard">
+            <div class="price">&pound;5.7m</div>
+            <div class="badge" style="background:#1F3A6E">EVE</div>
+            <div class="pname">Barry</div>
+            <div class="popp">NEW (A)</div>
+          </div>
+          <div class="pcard">
+            <div class="capbadge c">C</div>
+            <div class="price">&pound;15.8m</div>
+            <div class="badge" style="background:#6CABDD">MCI</div>
+            <div class="pname">Haaland</div>
+            <div class="popp">BHA (H)</div>
+          </div>
+          <div class="pcard">
+            <div class="price">&pound;9.1m</div>
+            <div class="badge" style="background:#D00027">LIV</div>
+            <div class="pname">Isak</div>
+            <div class="popp">ARS (H)</div>
+          </div>
+        </div>
+
+      </div>
+      <div class="bench-strip">
+        <div class="bench-label">Bench (auto-sub order)</div>
+        <div class="bench-row">
+          <div class="pcard">
+            <div class="price">&pound;5.6m</div>
+            <div class="badge" style="background:#000000">FUL</div>
+            <div class="pname">King</div>
+            <div class="popp">AVL (A)</div>
+          </div>
+          <div class="pcard">
+            <div class="price">&pound;8.0m</div>
+            <div class="badge" style="background:#1D428A">CHE</div>
+            <div class="pname">Rogers</div>
+            <div class="popp">MUN (H)</div>
+          </div>
+          <div class="pcard">
+            <div class="price">&pound;4.0m</div>
+            <div class="badge" style="background:#0044A9">IPS</div>
+            <div class="pname">Davis</div>
+            <div class="popp">HUL (A)</div>
+          </div>
+          <div class="pcard">
+            <div class="price">&pound;4.0m</div>
+            <div class="badge" style="background:#132257">TOT</div>
+            <div class="pname">Dubravka</div>
+            <div class="popp">CRY (H)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h3>The two transfers</h3>
+      <div class="note">Free &mdash; uses both banked FTs, no points cost.</div>
+    </div>
+    <div class="transfer-grid">
+      <div class="transfer-card">
+        <h5>Forwards</h5>
+        <div class="transfer-pair"><span class="out">Jo&atilde;o Pedro (thigh injury, out)</span><span class="arrow">&rarr;</span><span class="in">Isak</span></div>
+      </div>
+      <div class="transfer-card">
+        <h5>Defenders</h5>
+        <div class="transfer-pair"><span class="out">Mykolenko (low confidence all season)</span><span class="arrow">&rarr;</span><span class="in">Van Hecke</span></div>
+      </div>
+    </div>
+    <p style="font-size:0.82rem;color:var(--muted);line-height:1.5;margin:0;">Rogers stays in the squad (not sold) &mdash; drops to the bench this gameweek on pure value terms (3.45 xPts vs. the back four/midfield ahead of him), not because of any new concern.</p>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h3>Chip &amp; captaincy advisory</h3>
+    </div>
+    <div class="chip-grid">
+      <div class="chip-card">
+        <div class="top"><span class="name">Captain</span><span class="status-badge go">Haaland</span></div>
+        <p>7.18 xPts, home to Brighton. Man City's attack remains the strongest in the league. Vice: Mbeumo (4.84) &mdash; despite United's trip to Chelsea, he's still the next-best number; treat it as fixture-driven, not a form endorsement.</p>
+      </div>
+      <div class="chip-card">
+        <div class="top"><span class="name">Bench Boost</span><span class="status-badge hold">Hold</span></div>
+        <p>Bench strength still below threshold.</p>
+      </div>
+      <div class="chip-card">
+        <div class="top"><span class="name">Triple Captain</span><span class="status-badge hold">Hold</span></div>
+        <p>No double gameweeks in the horizon yet.</p>
+      </div>
+      <div class="chip-card">
+        <div class="top"><span class="name">Wildcard / Free Hit</span><span class="status-badge hold">Used</span></div>
+        <p>Both already played &mdash; unavailable until they reset.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h3>Top picks by position</h3>
+      <div class="note">Compared only within their own position &mdash; a defender is never ranked against a midfielder.</div>
+    </div>
+    <div class="position-grid">
+      <div class="position-card">
+        <h4>Goalkeepers</h4>
+        <div class="pick-list">
+          <div class="group-label">Template</div>
+          <div class="pick-row"><span class="name">Raya</span><span class="stats num">&pound;6.2m</span></div>
+          <div class="pick-row"><span class="name">Kinsky</span><span class="stats num">&pound;4.4m</span></div>
+          <div class="group-label">Differentials</div>
+          <div class="pick-row"><span class="name">A.Becker</span><span class="stats num">&pound;5.5m</span></div>
+        </div>
+      </div>
+      <div class="position-card">
+        <h4>Defenders</h4>
+        <div class="pick-list">
+          <div class="group-label">Template</div>
+          <div class="pick-row"><span class="name">Gabriel</span><span class="stats num">&pound;7.9m</span></div>
+          <div class="pick-row"><span class="name">Konsa</span><span class="stats num">&pound;4.7m</span></div>
+          <div class="group-label">Differentials</div>
+          <div class="pick-row"><span class="name">Hill</span><span class="stats num">&pound;5.5m</span></div>
+          <div class="pick-row"><span class="name">Silva</span><span class="stats num">&pound;5.0m</span></div>
+        </div>
+      </div>
+      <div class="position-card">
+        <h4>Midfielders</h4>
+        <div class="pick-list">
+          <div class="group-label">Template</div>
+          <div class="pick-row"><span class="name">Groß</span><span class="stats num">&pound;6.2m</span></div>
+          <div class="pick-row"><span class="name">Tavernier</span><span class="stats num">&pound;6.4m</span></div>
+          <div class="group-label">Differentials</div>
+          <div class="pick-row"><span class="name">Iwobi</span><span class="stats num">&pound;5.4m</span></div>
+        </div>
+      </div>
+      <div class="position-card">
+        <h4>Forwards</h4>
+        <div class="pick-list">
+          <div class="group-label">Template</div>
+          <div class="pick-row"><span class="name">Haaland</span><span class="stats num">&pound;15.8m</span></div>
+          <div class="pick-row"><span class="name">Isak</span><span class="stats num">&pound;9.1m</span></div>
+          <div class="group-label">Differentials</div>
+          <div class="pick-row"><span class="name">Delap</span><span class="stats num">&pound;5.5m</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <h3>Midweek intelligence</h3>
+      <div class="note">Carabao Cup 4th round, 28-29 Oct &mdash; confirmed via date-indexed sweep (CL/EL/UECL/Carabao). No European fixtures fell in this window.</div>
+    </div>
+    <div class="midweek-log">
+      <div class="midweek-item injury">
+        <span class="comp-tag">Injury</span>
+        <div class="content">
+          <div class="line1">João Pedro <span class="stat-inline">NEW thigh injury, out</span></div>
+          <div class="line2">Missed the Liverpool Carabao Cup tie entirely; Alonso said he "would not be ready for the next games." Separate from the earlier (fully resolved) knee issue.</div>
+        </div>
+      </div>
+      <div class="midweek-item good">
+        <span class="comp-tag">Carabao Cup</span>
+        <div class="content">
+          <div class="line1">Cherki <span class="stat-inline">90' &middot; Man City 2-2 Brighton (won pens)</span></div>
+          <div class="line2">Started (Haaland rested), scored the winning penalty in the shootout. Full, uninterrupted 90 minutes &mdash; good for rhythm even without a stats return.</div>
+        </div>
+      </div>
+      <div class="midweek-item">
+        <span class="comp-tag">Carabao Cup</span>
+        <div class="content">
+          <div class="line1">Barry &amp; Mykolenko <span class="stat-inline">started &middot; Everton 3-1 Newcastle</span></div>
+          <div class="line2">Both played (Mykolenko 86', booked). Everton advance to face Fleetwood.</div>
+        </div>
+      </div>
+      <div class="midweek-item">
+        <span class="comp-tag">Carabao Cup</span>
+        <div class="content">
+          <div class="line1">Hall <span class="stat-inline">90' &middot; lost 3-1</span></div>
+          <div class="line2">Started at LB for Newcastle, no goal involvement, side eliminated.</div>
+        </div>
+      </div>
+      <div class="midweek-item">
+        <span class="comp-tag">Carabao Cup</span>
+        <div class="content">
+          <div class="line1">King <span class="stat-inline">~32' sub &middot; Fulham lost 0-1</span></div>
+          <div class="line2">Didn't start despite pre-match predictions; came on 58' for Palacios. Fulham exit the competition.</div>
+        </div>
+      </div>
+      <div class="midweek-item">
+        <span class="comp-tag">Carabao Cup</span>
+        <div class="content">
+          <div class="line1">Rogers <span class="stat-inline">90' &middot; Liverpool 1-1 Chelsea (lost pens)</span></div>
+          <div class="line2">Started, no goal involvement, Chelsea exit on penalties.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span class="flag">&#9888; Fixed a real data bug this week &mdash; duplicate player keys in the research file were silently overwriting each other (one had Elanga's old injury note mislabeled onto Hall's id). Cleaned up; worth knowing the history here wasn't always applied correctly.</span>
+    <span>Model v.2026-10-30 &middot; built from live FPL data + manually verified midweek research</span>
+  </footer>
+
+</div>
+
+</body></html>
