@@ -84,6 +84,7 @@ class PlayerXptsOut(BaseModel):
     defcon_per90: float = 0.0
     defcon_percentile: float | None = None  # 0-100 within this player's position, across the full league pool
     minutes_stdev: float = 0.0  # game-to-game std dev of minutes played this season — high = unpredictable, not just low-share
+    confidence: str = "medium"  # low/medium/high — how much to trust this specific estimate, not the xPts value itself
 
 
 class TeamStrengthOut(BaseModel):
@@ -100,6 +101,14 @@ class TeamStrengthOut(BaseModel):
     defense_index: float
     attack_sos_adjustment: float = 0.0
     defense_sos_adjustment: float = 0.0
+    # Rolling recent-form window (last 5 finished gameweeks) and the
+    # season+recent blend that fixtures are actually scored with — see
+    # team_strength.py's TeamStrengthResult docstring.
+    recent_attack_index: float = 0.0
+    recent_defense_index: float = 0.0
+    recent_games_played: int = 0
+    blended_attack_index: float = 0.0
+    blended_defense_index: float = 0.0
 
 
 class ValuePickOut(BaseModel):

@@ -195,6 +195,7 @@ def build_analysis_section(
             defcon_per90=round(xr.defcon_per90, 2),
             defcon_percentile=_defcon_percentile(pid, xr.defcon_per90),
             minutes_stdev=xr.minutes_stdev,
+            confidence=xr.confidence,
         )
         for pid, xr in xpts_results.items()
     }
@@ -214,6 +215,11 @@ def build_analysis_section(
             defense_index=round(ts.defense_index, 2),
             attack_sos_adjustment=ts.attack_sos_adjustment,
             defense_sos_adjustment=ts.defense_sos_adjustment,
+            recent_attack_index=round(ts.recent_attack_index, 2),
+            recent_defense_index=round(ts.recent_defense_index, 2),
+            recent_games_played=ts.recent_games_played,
+            blended_attack_index=round(ts.blended_attack_index, 2),
+            blended_defense_index=round(ts.blended_defense_index, 2),
         )
         for ts in team_strength.values()
     ]

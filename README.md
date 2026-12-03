@@ -50,3 +50,8 @@ Point Claude at this folder (or just say "check my FPL model") and ask it to
 read `README.md` and the plan file above for full context — it also keeps
 its own memory of this project's design decisions and open questions between
 sessions.
+
+See `CLAUDE.md` for the standing checklist Claude follows before giving any
+recommendation (midweek competition sweep, position-relative comparisons,
+dashboard redeploy) and how to run a backtest (`analysis/backtest.py`) to
+grade a past prediction against what actually happened.
