@@ -45,8 +45,12 @@ def upsert_player_gw_history(conn: sqlite3.Connection, rows: list[dict[str, Any]
         "expected_assists", "expected_goal_involvements", "expected_goals_conceded",
         "clearances_blocks_interceptions", "tackles", "recoveries",
         "defensive_contribution", "yellow_cards", "red_cards",
-        "was_home", "opponent_team", "kickoff_time", "value",
+        "was_home", "opponent_team", "kickoff_time", "value", "saves",
     ]
+    # saves defaults to None for any row (existing test fixtures, older callers)
+    # built before this column existed, rather than requiring every call site
+    # to know about it.
+    rows = [{"saves": None, **row} for row in rows]
     _upsert_many(conn, "player_gw_history", cols, rows)
 
 

@@ -22,6 +22,10 @@ from fpl_model.data.fpl_client import FplClient
 
 # Not available from the API — documented FPL rule, not derived from live data.
 DEFCON_THRESHOLD = {"GKP": None, "DEF": 10, "MID": 12, "FWD": 12}
+# Also not available from the API — game_config.scoring.saves only gives the
+# POINT VALUE (currently 1), not this divisor; the "3 saves = 1 point" rule
+# itself is documented but not exposed anywhere live.
+SAVES_PER_POINT = 3
 
 _FALLBACK_GOALS_SCORED = {"GKP": 10, "DEF": 6, "MID": 5, "FWD": 4}
 _FALLBACK_CLEAN_SHEETS = {"GKP": 4, "DEF": 4, "MID": 1, "FWD": 0}
@@ -40,6 +44,7 @@ class ScoringRules:
     short_play: int
     yellow_cards: int
     red_cards: int
+    saves: int = 1
 
     def attacking_points(self, position: str, expected_goals: float, expected_assists: float) -> float:
         return expected_goals * self.goals_scored.get(position, 0) + expected_assists * self.assists
@@ -60,4 +65,5 @@ def load_scoring_rules(config: AppConfig) -> ScoringRules:
         short_play=scoring.get("short_play", 1),
         yellow_cards=scoring.get("yellow_cards", -1),
         red_cards=scoring.get("red_cards", -3),
+        saves=scoring.get("saves", 1),
     )

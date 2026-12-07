@@ -70,6 +70,7 @@ CREATE TABLE IF NOT EXISTS player_gw_history (
     opponent_team INTEGER,
     kickoff_time TEXT,
     value INTEGER,
+    saves INTEGER,
     PRIMARY KEY (player_id, gameweek)
 );
 

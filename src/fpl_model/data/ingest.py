@@ -334,6 +334,7 @@ def _ingest_element_summaries(
                 "opponent_team": h.get("opponent_team"),
                 "kickoff_time": h.get("kickoff_time"),
                 "value": h.get("value"),
+                "saves": h.get("saves"),
             }
             for h in summary.get("history", [])
         ]

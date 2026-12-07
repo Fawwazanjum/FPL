@@ -24,6 +24,9 @@ _COLUMN_MIGRATIONS: dict[str, list[tuple[str, str]]] = {
         ("defensive_contribution", "INTEGER"),
         ("bonus", "INTEGER"),
     ],
+    "player_gw_history": [
+        ("saves", "INTEGER"),
+    ],
 }
 
 

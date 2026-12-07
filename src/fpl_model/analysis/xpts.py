@@ -22,7 +22,7 @@ from fpl_model.analysis.rate_blend import blend_rate, multi_season_prior_rate
 from fpl_model.analysis.team_strength import TeamStrengthResult
 from fpl_model.config import AppConfig, FormWeights
 from fpl_model.constants import DEFCON_TRACKED_SEASON_LABELS, ELEMENT_TYPE_ID_TO_POSITION
-from fpl_model.data.scoring_rules import DEFCON_THRESHOLD, ScoringRules
+from fpl_model.data.scoring_rules import DEFCON_THRESHOLD, SAVES_PER_POINT, ScoringRules
 from fpl_model.report.news_overrides import MidweekAppearance, NewsOverride
 from fpl_model.storage import repository
 
@@ -53,6 +53,13 @@ ATTACK_OWN_TEAM_FORM_SENSITIVITY = 0.08
 ATTACK_MULTIPLIER_MIN, ATTACK_MULTIPLIER_MAX = 0.5, 1.8
 MIN_MINUTES_FACTOR = 0.15
 SEASON_GAMES = 38
+# Used only to translate a past-season minutes SHARE into an implied
+# zero-minutes-game rate when no per-gameweek history exists for that season
+# (see _minutes_reliability's zero_rate) — a player who is actually selected
+# tends to play most of the match (late game-management subs aside), so a low
+# season-long share more plausibly means "frequently an unused sub" than
+# "always on for a brief, consistent cameo."
+MATCH_SHARE_IF_SELECTED = 0.85
 DOUBTFUL_DEFAULT_CHANCE = 0.5
 # A player whose minutes swing wildly game-to-game (impact sub some weeks,
 # full 90 others, an unused bench spot in between) can carry the SAME average
@@ -132,6 +139,7 @@ class XptsBreakdown:
     conceded_penalty: float
     bonus_pts: float
     card_penalty: float
+    save_pts: float
     total: float
     reasoning: str
     minutes_stdev: float
@@ -249,6 +257,32 @@ def _bonus_rate_per90(
     recent_rate = recent_bonus / (recent_minutes / 90) if recent_minutes > 0 else 0.0
 
     blend = blend_rate(last_rate, season_rate, recent_rate, n, weights)
+    return blend.blended_rate
+
+
+def _save_rate_per90(conn: sqlite3.Connection, player_id: int, weights: FormWeights, n: int) -> float:
+    """Blended saves-per-90 for goalkeepers — the FPL scoring line (1 point
+    per SAVES_PER_POINT saves) that was previously missing entirely from this
+    model (see memory: fpl-model-project, 2026-12-07 diagnostic: GKP bias when
+    played was by far the largest of any position, ~1 full point).
+
+    No multi-season prior leg here (unlike attacking/bonus rate) — saves
+    isn't tracked in player_history_past, and adding it there is out of scope
+    for this fix; this-season + recent is enough signal for a goalkeeper who's
+    played any real minutes, and a new/untested keeper just reads as 0 via the
+    same fallback _bonus_rate_per90 uses when no prior exists."""
+    all_rows = repository.get_player_gw_history_all(conn, player_id)
+    played_rows = [r for r in all_rows if (r["minutes"] or 0) > 0]
+    season_minutes = sum((r["minutes"] or 0) for r in played_rows)
+    season_saves = sum((r["saves"] or 0) for r in played_rows)
+    season_rate = season_saves / (season_minutes / 90) if season_minutes > 0 else 0.0
+
+    recent_rows = played_rows[-6:]
+    recent_minutes = sum((r["minutes"] or 0) for r in recent_rows)
+    recent_saves = sum((r["saves"] or 0) for r in recent_rows)
+    recent_rate = recent_saves / (recent_minutes / 90) if recent_minutes > 0 else 0.0
+
+    blend = blend_rate(0.0, season_rate, recent_rate, n, weights)
     return blend.blended_rate
 
 
@@ -415,7 +449,7 @@ def _minutes_reliability(
     player_id: int,
     history_past_seasons: dict[str, sqlite3.Row],
     weights: FormWeights,
-) -> tuple[float, int]:
+) -> tuple[float, int, float]:
     """Blended share (0-1) of available team minutes this player actually plays —
     a multi-season prior, this-season-to-date, and recent, blended with the
     same purple-patch/blip weighting used for scoring rates (form.py /
@@ -432,6 +466,18 @@ def _minutes_reliability(
     squad-rotation year no longer single-handedly anchors the prior — a
     genuinely nailed player with one down year mixed among better ones reads
     closer to their real pecking order, not their worst recent season.
+
+    Also returns a separately-blended zero_rate: the probability this player
+    gets literally 0 minutes in a given gameweek. This is NOT derivable from
+    the minutes-share alone — a share of 0.3 could mean "always on for ~27
+    minutes" or "unused 70% of games, a full 90 the other 30%", and those two
+    cases have very different implications for appearance_pts (see caller).
+    A 12-gameweek backtest (2026-12-07) found the model's own predicted-vs-
+    actual gap was overwhelmingly concentrated exactly where this
+    distinction matters (minutes_factor/p_full around 0.1-0.3): predicted
+    averaged ~1.3-1.8 pts there against an actual ~0.2-1.5, because
+    appearance_pts was treating that whole share as a guaranteed cameo
+    rather than mostly-zero games with occasional starts.
     """
     # One row per gameweek the player's team played, minutes=0 if unused — this
     # is exactly the signal needed (unlike attacking/bonus rates, which only
@@ -439,6 +485,7 @@ def _minutes_reliability(
     all_rows = repository.get_player_gw_history_all(conn, player_id)
     n_team_games = len(all_rows)
     season_share = sum((r["minutes"] or 0) for r in all_rows) / (n_team_games * 90) if n_team_games > 0 else 0.0
+    season_zero_rate = sum(1 for r in all_rows if (r["minutes"] or 0) == 0) / n_team_games if n_team_games > 0 else 0.0
 
     last_share = multi_season_prior_rate(
         history_past_seasons, lambda row: min(1.0, row["minutes"] / (SEASON_GAMES * 90))
@@ -448,24 +495,40 @@ def _minutes_reliability(
         # this season's own share rather than a punitive 0, which would wrongly
         # drag down a player who's actually nailed on but has no history yet.
         last_share = season_share
-    elif n_team_games >= PRIOR_DIVERGENCE_MIN_GAMES and abs(season_share - last_share) >= PRIOR_DIVERGENCE_THRESHOLD:
-        # The multi-season prior no longer describes this player's actual
-        # role once there's a real this-season sample to check it against —
-        # most commonly a club change (FPL's history API doesn't expose a
-        # per-season team, so a transfer can't be detected directly; see
-        # memory: fpl-model-project, the Konsa case — an Aston Villa minutes
-        # prior doesn't describe an Arsenal squad role), but the same logic
-        # covers any other reason a player's old pattern stopped applying
-        # (new manager, recovering from a long injury, etc.) without needing
-        # to know the cause. Partial discount, not a full override — the
-        # prior still carries some information, just not full trust.
-        last_share = last_share + PRIOR_DIVERGENCE_DISCOUNT * (season_share - last_share)
+        last_zero_rate = season_zero_rate
+    else:
+        # Past-season history is a season-total row, not per-gameweek, so the
+        # true zero-rate isn't directly available — imply it from the share
+        # assuming that a player who IS selected plays most of the match
+        # (MATCH_SHARE_IF_SELECTED), rather than assuming they're never fully
+        # unused (which is what treating the share as a flat per-game average
+        # effectively does).
+        last_zero_rate = max(0.0, 1.0 - last_share / MATCH_SHARE_IF_SELECTED)
+        if n_team_games >= PRIOR_DIVERGENCE_MIN_GAMES and abs(season_share - last_share) >= PRIOR_DIVERGENCE_THRESHOLD:
+            # The multi-season prior no longer describes this player's actual
+            # role once there's a real this-season sample to check it against —
+            # most commonly a club change (FPL's history API doesn't expose a
+            # per-season team, so a transfer can't be detected directly; see
+            # memory: fpl-model-project, the Konsa case — an Aston Villa minutes
+            # prior doesn't describe an Arsenal squad role), but the same logic
+            # covers any other reason a player's old pattern stopped applying
+            # (new manager, recovering from a long injury, etc.) without needing
+            # to know the cause. Partial discount, not a full override — the
+            # prior still carries some information, just not full trust.
+            last_share = last_share + PRIOR_DIVERGENCE_DISCOUNT * (season_share - last_share)
+            last_zero_rate = last_zero_rate + PRIOR_DIVERGENCE_DISCOUNT * (season_zero_rate - last_zero_rate)
 
     recent_rows = all_rows[-4:]
     recent_share = sum((r["minutes"] or 0) for r in recent_rows) / (len(recent_rows) * 90) if recent_rows else season_share
+    recent_zero_rate = (
+        sum(1 for r in recent_rows if (r["minutes"] or 0) == 0) / len(recent_rows) if recent_rows else season_zero_rate
+    )
 
     blend = blend_rate(last_share, season_share, recent_share, n_team_games, weights)
-    return max(MIN_MINUTES_FACTOR, min(1.0, blend.blended_rate)), n_team_games
+    zero_blend = blend_rate(last_zero_rate, season_zero_rate, recent_zero_rate, n_team_games, weights)
+    minutes_factor = max(MIN_MINUTES_FACTOR, min(1.0, blend.blended_rate))
+    zero_rate = max(0.0, min(1.0, zero_blend.blended_rate))
+    return minutes_factor, n_team_games, zero_rate
 
 
 def _recent_minutes_share(conn: sqlite3.Connection, player_id: int, n: int = RECENT_MINUTES_SHARE_GAMES) -> float:
@@ -627,6 +690,7 @@ def compute_player_xpts_gw(
     defcon_threshold = DEFCON_THRESHOLD.get(position)
     defcon_rate = _poisson_p_at_least(defcon_per90, defcon_threshold) if defcon_threshold else 0.0
     card_rate = _card_rate_per90(conn, player_id, scoring)
+    save_rate = _save_rate_per90(conn, player_id, weights, n) if position == "GKP" else 0.0
 
     news_reasoning: list[str] = []
     if news_override is not None and news_override.role_direction in ROLE_DIRECTION_ATTACK_MULTIPLIER:
@@ -640,13 +704,14 @@ def compute_player_xpts_gw(
         output = f"{m.goals}G {m.assists}A" if (m.goals or m.assists) else "no goal involvement"
         news_reasoning.append(f"MIDWEEK ({comp}): {m.minutes} min, {output}{f' — {m.note}' if m.note else ''}")
 
-    minutes_factor, n_team_games = _minutes_reliability(conn, player_id, history_past_seasons, weights)
+    minutes_factor, n_team_games, zero_rate = _minutes_reliability(conn, player_id, history_past_seasons, weights)
     minutes_stdev, minutes_stdev_n = _minutes_stdev_this_season(conn, player_id)
 
     own_recent_share = _recent_minutes_share(conn, player_id)
     backup_boost = _positional_backup_boost(conn, player_id, team_id, snap["element_type"], own_recent_share)
     if backup_boost > 0:
         minutes_factor = min(1.0, minutes_factor + backup_boost)
+        zero_rate = max(0.0, zero_rate - backup_boost)
         if backup_boost >= BACKUP_BOOST_NOTABLE_THRESHOLD:
             news_reasoning.append(
                 f"involvement +{backup_boost:.0%} — a same-position teammate's reduced availability opens up minutes"
@@ -749,16 +814,33 @@ def compute_player_xpts_gw(
     # both handles blanks/doubles correctly and, as a bonus, means a double
     # gameweek now properly uses two different opponent adjustments instead of
     # doubling one flat rate.
-    appearance_pts = num_fixtures * p_available * (minutes_factor * scoring.long_play + (1 - minutes_factor) * scoring.short_play)
+    #
+    # minutes_factor alone used to be split directly into long-vs-short play
+    # (long_play*minutes_factor + short_play*(1-minutes_factor)), which
+    # implicitly assumed every player gets AT LEAST a short cameo every
+    # gameweek — fine for a rotation player who's genuinely on for ~20-40 min
+    # most weeks, but wrong for a fringe player whose low share mostly means
+    # unused entirely, not a reliable brief cameo. zero_rate (see
+    # _minutes_reliability) now explicitly carves out that "doesn't feature
+    # at all" probability so it scores 0 instead of short_play.
+    p_zero = zero_rate
+    p_play = max(0.0, 1.0 - p_zero)
+    p_long = min(minutes_factor, p_play)
+    p_short = max(0.0, p_play - p_long)
+    appearance_pts = num_fixtures * p_available * (p_long * scoring.long_play + p_short * scoring.short_play)
     clean_sheet_pts = scoring.clean_sheets.get(position, 0) * expected_clean_sheets
     defcon_pts = scoring.defensive_contribution_points.get(position, 0) * defcon_rate * num_fixtures
     bonus_rate_total = bonus_rate * num_fixtures
     card_rate_total = card_rate * num_fixtures
+    save_rate_total = (save_rate / SAVES_PER_POINT) * scoring.saves * num_fixtures
 
     total = appearance_pts + p_full * (
-        attacking_pts_full90 + clean_sheet_pts + defcon_pts + conceded_penalty + bonus_rate_total + card_rate_total
+        attacking_pts_full90 + clean_sheet_pts + defcon_pts + conceded_penalty
+        + bonus_rate_total + card_rate_total + save_rate_total
     )
 
+    if save_rate_total > 0.3:
+        reasoning_parts.append(f"save rate {save_rate:.1f}/90 (~{save_rate_total / max(p_full, 0.01):.1f} pts/game if played)")
     if attacking_pts_full90 > 1.0:
         reasoning_parts.append(f"strong attacking rate ({attacking_rate:.2f} pts/90)")
     if defcon_pts > 0.3:
@@ -810,6 +892,7 @@ def compute_player_xpts_gw(
         conceded_penalty=p_full * conceded_penalty,
         bonus_pts=p_full * bonus_rate_total,
         card_penalty=p_full * card_rate_total,
+        save_pts=p_full * save_rate_total,
         total=total,
         reasoning="; ".join(reasoning_parts),
         minutes_stdev=round(minutes_stdev, 1),
